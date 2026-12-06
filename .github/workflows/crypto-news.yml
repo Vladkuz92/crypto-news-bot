@@ -3,11 +3,18 @@ name: Crypto news to Telegram
 on:
   schedule:
     # Время в UTC. Бот сам проверяет берлинское время и постит только в
-    # 9:00, 12:00, 15:00, 16:30, 18:00 и 21:00. Два запуска на каждый слот —
+    # 9:00, 12:00, 15:00, 16:30, 18:00, 21:00 (новость + обсуждение)
+    # и 10:30, 13:30, 19:30 (короткий живой пост). Два запуска на каждый слот —
     # чтобы работало и зимой, и летом (переход на летнее время).
     - cron: "3 7,8,10,11,13,14,16,17,19,20 * * *"
-    - cron: "33 14,15 * * *"
+    - cron: "33 8,9,11,12,14,15,17,18 * * *"
   workflow_dispatch:   # кнопка «Run workflow» — опубликовать пост прямо сейчас
+    inputs:
+      style:
+        description: "Вид поста"
+        type: choice
+        options: [news, lively]
+        default: news
 
 permissions:
   contents: write
@@ -36,6 +43,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FORCE: ${{ github.event_name == 'workflow_dispatch' }}
           PYTHONUNBUFFERED: "1"
+          POST_STYLE: ${{ inputs.style || 'news' }}
         run: python bot.py
 
       - name: Запомнить опубликованные новости

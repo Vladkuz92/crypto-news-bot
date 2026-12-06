@@ -26,6 +26,9 @@ import requests
 TIMEZONE = ZoneInfo(os.getenv("TIMEZONE", "Europe/Berlin"))
 # Время постов (по Берлину). Формат ЧЧ:ММ через запятую.
 POST_TIMES = os.getenv("POST_TIMES", "9:00,12:00,15:00,16:30,18:00,21:00").split(",")
+# Короткие живые посты с иронией (стиль «HODL»): картинка + текст, без ссылки и хештегов.
+LIVELY_TIMES = os.getenv("LIVELY_TIMES", "10:30,13:30,19:30").split(",")
+MANUAL_STYLE = os.getenv("POST_STYLE", "news")  # для ручного запуска: news или lively
 SLOT_WINDOW_MIN = 55  # GitHub иногда запускает с опозданием — допускаем до 55 минут
 LANGUAGE = os.getenv("POST_LANGUAGE", "українською мовою")
 
@@ -83,17 +86,21 @@ def save_state(state):
 
 
 def current_slot():
-    """Возвращает метку слота, например '2026-12-06 09', или None, если сейчас не время поста."""
+    """Возвращает (метка слота, стиль поста) или (None, None), если сейчас не время поста."""
     now = dt.datetime.now(TIMEZONE)
     if FORCE:
-        return now.strftime("%Y-%m-%d %H:%M manual")
+        style = "lively" if MANUAL_STYLE == "lively" else "news"
+        return now.strftime("%Y-%m-%d %H:%M manual"), style
     minutes_now = now.hour * 60 + now.minute
-    for t in POST_TIMES:
-        h, m = (int(x) for x in t.strip().split(":"))
-        start = h * 60 + m
-        if start <= minutes_now < start + SLOT_WINDOW_MIN:
-            return now.strftime("%Y-%m-%d ") + f"{h:02d}:{m:02d}"
-    return None
+    for times, style in ((POST_TIMES, "news"), (LIVELY_TIMES, "lively")):
+        for t in times:
+            if not t.strip():
+                continue
+            h, m = (int(x) for x in t.strip().split(":"))
+            start = h * 60 + m
+            if start <= minutes_now < start + SLOT_WINDOW_MIN:
+                return now.strftime("%Y-%m-%d ") + f"{h:02d}:{m:02d}", style
+    return None, None
 
 
 # ----------------------------- НОВОСТИ -----------------------------
@@ -184,7 +191,46 @@ def normalize_link(link):
 
 # ----------------------------- GEMINI -----------------------------
 
-def build_prompt(items, recent_titles):
+NEWS_TASK = """Напиши пост {lang} з двох частин:
+1) "news" — сама новина СУХОЮ, ОФІЦІЙНОЮ мовою, як в інформаційному агентстві:
+   2-4 речення, лише факти — що сталося, хто, коли, які цифри. Без емоцій і оцінок.
+2) "discussion" — обговорення ЖИВОЮ розмовною мовою, ніби автор каналу пояснює другові:
+   2 короткі абзаци (розділи їх порожнім рядком), 4-6 речень разом — що ця новина
+   означає і що вона може принести далі звичайним людям та інвесторам, на що звернути увагу.
+   Не обіцяй прибутків і не давай прямих порад «купуй/продавай».
+Без вигаданих фактів — лише те, що є в новинах (можна використати кілька новин про цю історію).
+Поверни ТІЛЬКИ JSON такого вигляду:
+{{
+  "index": <номер головної новини>,
+  "related": [<номери інших новин про ту саму історію>],
+  "emoji": "<одне доречне емодзі>",
+  "headline": "<короткий заголовок, до 90 символів>",
+  "news": "<суха новина>",
+  "discussion": "<обговорення>",
+  "hashtags": ["#Bitcoin", "..."]  // 1-3 хештеги
+}}"""
+
+LIVELY_TASK = """Цього разу напиши КОРОТКИЙ ЖИВИЙ пост {lang} — як автор популярного крипто-каналу,
+що ділиться новиною з підписниками від себе. Краще обери історію з емоцією: скандал, паніка,
+фейк, курйоз, різкий рух ціни, гучна заява відомої людини.
+Стиль:
+- заголовок — коротка яскрава фраза з іронією або інтригою, в кінці одне доречне емодзі;
+- далі 4-6 ДУЖЕ коротких абзаців по 1-2 речення, розділених порожнім рядком;
+- спочатку суть простими словами, потім реакція автора: легкий гумор, іронія, здивування
+  (наприклад «Ох, як же ринок…»), можна 1-2 емодзі в тексті, але без перебору;
+- остання фраза — проста жива концовка від себе (наприклад, що будеш стежити далі).
+Без хештегів, без посилань, без закликів купувати/продавати і без вигаданих фактів —
+лише те, що є в новинах. Не копіюй чужі пости — пиши своїми словами.
+Поверни ТІЛЬКИ JSON такого вигляду:
+{{
+  "index": <номер головної новини>,
+  "related": [<номери інших новин про ту саму історію>],
+  "headline": "<заголовок з емодзі в кінці, до 80 символів>",
+  "body": "<короткі абзаци, розділені порожнім рядком>"
+}}"""
+
+
+def build_prompt(items, recent_titles, style="news"):
     lines = []
     for i, it in enumerate(items):
         age = f"{it['age_h']:.0f} год. тому" if it["age_h"] is not None else "нещодавно"
@@ -206,24 +252,7 @@ def build_prompt(items, recent_titles):
 Новини:
 {chr(10).join(lines)}
 
-Напиши пост {LANGUAGE} з двох частин:
-1) "news" — сама новина СУХОЮ, ОФІЦІЙНОЮ мовою, як в інформаційному агентстві:
-   2-4 речення, лише факти — що сталося, хто, коли, які цифри. Без емоцій і оцінок.
-2) "discussion" — обговорення ЖИВОЮ розмовною мовою, ніби автор каналу пояснює другові:
-   2 короткі абзаци (розділи їх порожнім рядком), 4-6 речень разом — що ця новина
-   означає і що вона може принести далі звичайним людям та інвесторам, на що звернути увагу.
-   Не обіцяй прибутків і не давай прямих порад «купуй/продавай».
-Без вигаданих фактів — лише те, що є в новинах (можна використати кілька новин про цю історію).
-Поверни ТІЛЬКИ JSON такого вигляду:
-{{
-  "index": <номер головної новини>,
-  "related": [<номери інших новин про ту саму історію>],
-  "emoji": "<одне доречне емодзі>",
-  "headline": "<короткий заголовок, до 90 символів>",
-  "news": "<суха новина>",
-  "discussion": "<обговорення>",
-  "hashtags": ["#Bitcoin", "..."]  // 1-3 хештеги
-}}"""
+{(LIVELY_TASK if style == "lively" else NEWS_TASK).format(lang=LANGUAGE)}"""
 
 
 def list_gemini_models():
@@ -287,7 +316,7 @@ def ask_gemini(prompt):
                 text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
                 text = re.sub(r"^```(?:json)?|```$", "", text.strip()).strip()
                 result = json.loads(text)
-                if not str(result.get("news") or "").strip():
+                if not str(result.get("news") or result.get("body") or "").strip():
                     raise ValueError("в ответе нет текста новости")
                 print(f"[ok] Gemini ({model}) ответил")
                 return result
@@ -304,8 +333,10 @@ def ask_gemini(prompt):
 
 # ----------------------------- TELEGRAM -----------------------------
 
-def format_post(choice, item):
+def format_post(choice, item, style="news"):
     esc = lambda s: html.escape(str(s or "").strip())
+    if style == "lively":
+        return f"<b>{esc(choice.get('headline'))}</b>\n\n{esc(choice.get('body'))}"
     tags = " ".join(t if str(t).startswith("#") else f"#{t}" for t in choice.get("hashtags", [])[:3])
     parts = [
         f"{esc(choice.get('emoji') or '📰')} <b>{esc(choice.get('headline'))}</b>",
@@ -341,11 +372,12 @@ def send_to_telegram(text, image=""):
 # ----------------------------- ГЛАВНОЕ -----------------------------
 
 def main():
-    slot = current_slot()
+    slot, style = current_slot()
     if not slot:
         print("Сейчас не время для поста — выходим.")
         return
     state = load_state()
+    print(f"Слот: {slot}, стиль: {'живой короткий' if style == 'lively' else 'новость + обсуждение'}")
     if slot in state["slots"]:
         print(f"В слоте {slot} пост уже был — выходим.")
         return
@@ -373,7 +405,7 @@ def main():
     if not GEMINI_KEY:
         sys.exit("Не задан GEMINI_API_KEY")
     try:
-        choice = ask_gemini(build_prompt(items, recent_titles))
+        choice = ask_gemini(build_prompt(items, recent_titles, style))
         if not isinstance(choice.get("index"), int) or not 0 <= choice["index"] < len(items):
             raise ValueError(f"неверный номер новости: {choice.get('index')}")
     except Exception as e:
@@ -382,7 +414,7 @@ def main():
         return
 
     item = items[choice["index"]]
-    text = format_post(choice, item)
+    text = format_post(choice, item, style)
     print("\n----- ПОСТ -----\n" + text + "\n----------------\n")
 
     if DRY_RUN:
