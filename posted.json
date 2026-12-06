@@ -39,9 +39,25 @@
       "date": "2026-12-06",
       "link": "https://thedefiant.io/frontier/ai/openai-and-anthropic-say-ai-tests-found-cryptography-flaws",
       "headline": ""
+    },
+    {
+      "date": "2026-12-06",
+      "link": "https://incrypted.com/bytkoyn-mayner-peremestyl-4650-btc-na-241-mln-posle-pochty-17-let-bezdeyatelnosty/",
+      "headline": "Майнер епохи Сатоші перемістив 4650 BTC після 17 років сну"
+    },
+    {
+      "date": "2026-12-06",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-miner-wallets-10800-btc/",
+      "headline": ""
+    },
+    {
+      "date": "2026-12-06",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+      "headline": ""
     }
   ],
   "slots": [
-    "2026-12-06 16:38 manual"
+    "2026-12-06 16:38 manual",
+    "2026-12-06 16:50 manual"
   ]
 }
