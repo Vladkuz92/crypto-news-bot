@@ -84,12 +84,23 @@
       "date": "2026-12-06",
       "link": "https://cryptonews.com/exclusives/bitcoin-falls-40833-lowest-since-january-2024/",
       "headline": ""
+    },
+    {
+      "date": "2026-12-06",
+      "link": "https://incrypted.com/robert-kyyosaky-prodal-vse-kryptovalyuty-yz-za-uhrozy-yy/",
+      "headline": "Автор «Багатого тата» злякався штучного інтелекту 😱"
+    },
+    {
+      "date": "2026-12-06",
+      "link": "https://www.newsbtc.com/bitcoin-news/robert-kiyosaki-sells-crypto-ai-fears/",
+      "headline": ""
     }
   ],
   "slots": [
     "2026-12-06 16:38 manual",
     "2026-12-06 16:50 manual",
     "2026-12-06 17:00 manual",
-    "2026-12-06 17:05 manual"
+    "2026-12-06 17:05 manual",
+    "2026-12-06 17:10 manual"
   ]
 }
