@@ -54,10 +54,21 @@
       "date": "2026-12-06",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
       "headline": ""
+    },
+    {
+      "date": "2026-12-06",
+      "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "headline": "Ethereum Foundation рекомендує вивести кошти з Tornado Cash через вразливість"
+    },
+    {
+      "date": "2026-12-06",
+      "link": "https://thedefiant.io/news/security/ethereum-foundation-urges-tornado-cash-withdrawals",
+      "headline": ""
     }
   ],
   "slots": [
     "2026-12-06 16:38 manual",
-    "2026-12-06 16:50 manual"
+    "2026-12-06 16:50 manual",
+    "2026-12-06 17:00 manual"
   ]
 }
