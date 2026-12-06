@@ -2,7 +2,7 @@
 Крипто-новостной бот для Telegram-канала.
 
 Каждый запуск:
-  1. Проверяет, наступило ли время поста (9, 13, 17, 21 по Берлину).
+  1. Проверяет, наступило ли время поста (9:00, 12:00, 15:00, 16:30, 18:00, 21:00 по Берлину).
   2. Собирает свежие новости (последние 24 часа) из RSS крупных крипто-сайтов.
   3. Нейросеть Gemini выбирает ОДНУ самую обсуждаемую историю,
      которой ещё не было в канале, и пишет короткий пост на украинском.
@@ -24,7 +24,9 @@ import requests
 # ----------------------------- НАСТРОЙКИ -----------------------------
 
 TIMEZONE = ZoneInfo(os.getenv("TIMEZONE", "Europe/Berlin"))
-POST_HOURS = {int(h) for h in os.getenv("POST_HOURS", "9,13,17,21").split(",")}
+# Время постов (по Берлину). Формат ЧЧ:ММ через запятую.
+POST_TIMES = os.getenv("POST_TIMES", "9:00,12:00,15:00,16:30,18:00,21:00").split(",")
+SLOT_WINDOW_MIN = 55  # GitHub иногда запускает с опозданием — допускаем до 55 минут
 LANGUAGE = os.getenv("POST_LANGUAGE", "українською мовою")
 
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
@@ -86,8 +88,12 @@ def current_slot():
     now = dt.datetime.now(TIMEZONE)
     if FORCE:
         return now.strftime("%Y-%m-%d %H:%M manual")
-    if now.hour in POST_HOURS:
-        return now.strftime("%Y-%m-%d %H")
+    minutes_now = now.hour * 60 + now.minute
+    for t in POST_TIMES:
+        h, m = (int(x) for x in t.strip().split(":"))
+        start = h * 60 + m
+        if start <= minutes_now < start + SLOT_WINDOW_MIN:
+            return now.strftime("%Y-%m-%d ") + f"{h:02d}:{m:02d}"
     return None
 
 
