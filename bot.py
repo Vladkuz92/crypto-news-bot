@@ -439,6 +439,9 @@ def summary_prompt(today_titles, items):
 Обери 4-6 НАЙЯСКРАВІШИХ подій дня (в першу чергу — ті, що були в каналі, плюс найгучніші з інших).
 Для кожної напиши ОДИН короткий живий рядок з легкою іронією чи емоцією, на початку — доречне емодзі.
 Лише факти з цих матеріалів, нічого не вигадуй. Без посилань і хештегів.
+ЗАБОРОНЕНО писати будь-які суми, ціни, відсотки та інші числа (долари, BTC, %, мільйони тощо) —
+лише суть події та емоція. Наприклад, замість «перемістив 4650 BTC на $241 млн» пиши
+«перемістив величезну суму біткоїнів».
 Також напиши одну коротку живу фразу-завершення дня (наприклад, побажання на вечір або «завтра буде ще цікавіше»).
 Поверни ТІЛЬКИ JSON:
 {{"items": ["<емодзі + рядок>", "..."], "outro": "<фраза-завершення>"}}"""
@@ -473,7 +476,9 @@ def build_summary(state, items):
     today_titles = [p["headline"] for p in state["posted"] if p.get("date") == today and p.get("headline")]
     try:
         digest = ask_gemini(summary_prompt(today_titles, items), "items")
-        points = [esc(p) for p in digest.get("items", [])[:6] if str(p).strip()]
+        # страховка: строки с суммами/процентами выбрасываем, даже если ИИ их всё-таки написал
+        money = re.compile(r"\$|%|€|\d[\d\s.,]*\s*(млн|млрд|тис|трлн|BTC|ETH|USD|USDT|дол)", re.I)
+        points = [esc(p) for p in digest.get("items", [])[:6] if str(p).strip() and not money.search(str(p))]
         if points:
             lines.append("✨ <b>Найяскравіше за день:</b>\n\n" + "\n\n".join(points))
         if str(digest.get("outro") or "").strip():
