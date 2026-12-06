@@ -1,4 +1,47 @@
 {
-  "posted": [],
-  "slots": []
+  "posted": [
+    {
+      "date": "2026-12-06",
+      "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+      "headline": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI"
+    },
+    {
+      "date": "2026-12-06",
+      "link": "https://cryptoslate.com/openai-and-anthropic-report-cryptographic-weaknesses-did-the-nsa-know-first/",
+      "headline": ""
+    },
+    {
+      "date": "2026-12-06",
+      "link": "https://forklog.com/news/bitkoin-otygral-chast-poter-na-fone-zayavleniya-anthropic-i-openai-o-kriptografii",
+      "headline": ""
+    },
+    {
+      "date": "2026-12-06",
+      "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": ""
+    },
+    {
+      "date": "2026-12-06",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+      "headline": ""
+    },
+    {
+      "date": "2026-12-06",
+      "link": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
+      "headline": ""
+    },
+    {
+      "date": "2026-12-06",
+      "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+      "headline": ""
+    },
+    {
+      "date": "2026-12-06",
+      "link": "https://thedefiant.io/frontier/ai/openai-and-anthropic-say-ai-tests-found-cryptography-flaws",
+      "headline": ""
+    }
+  ],
+  "slots": [
+    "2026-12-06 16:38 manual"
+  ]
 }
