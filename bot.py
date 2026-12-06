@@ -187,10 +187,44 @@ def image_from_entry(entry):
     return html.unescape(found.group(1)) if found and found.group(1).startswith("http") else ""
 
 
+def decode_google_link(url):
+    """Раскрывает ссылку Google News (news.google.com/rss/articles/…) в настоящий адрес статьи.
+    Google прячет адрес: берём подпись со страницы новости и спрашиваем у Google сам адрес."""
+    found = re.search(r"/articles/([^/?#]+)", url)
+    if not found:
+        return ""
+    gid = found.group(1)
+    for page_url in (f"https://news.google.com/articles/{gid}", f"https://news.google.com/rss/articles/{gid}"):
+        try:
+            page = requests.get(page_url, headers=BROWSER_HEADERS, timeout=20).text
+            sig = re.search(r'data-n-a-sg="([^"]+)"', page)
+            ts = re.search(r'data-n-a-ts="([^"]+)"', page)
+            if not sig or not ts:
+                continue
+            inner = ('["garturlreq",[["X","X",["X","X"],null,null,1,1,"US:en",null,1,null,null,null,null,null,0,1],'
+                     f'"X","X",1,[1,1,1],1,1,null,0,0,null,0],"{gid}",{ts.group(1)},"{sig.group(1)}"]')
+            r = requests.post("https://news.google.com/_/DotsSplashUi/data/batchexecute",
+                              headers={**BROWSER_HEADERS,
+                                       "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"},
+                              data={"f.req": json.dumps([[["Fbv4je", inner]]])}, timeout=20)
+            r.raise_for_status()
+            chunk = r.text.split("\n\n", 1)[1]
+            data = json.loads(chunk)
+            real = json.loads(data[0][2])[1]
+            if isinstance(real, str) and real.startswith("http") and "news.google.com" not in real:
+                return real
+        except Exception as e:
+            print(f"[!] Не удалось раскрыть ссылку Google News ({page_url[:40]}…): {e}")
+    return ""
+
+
 def resolve_google_link(url):
     """Google News даёт ссылку-переадресацию — пробуем узнать настоящий адрес статьи."""
     if "news.google.com" not in url:
         return url
+    real = decode_google_link(url)
+    if real:
+        return real
     try:
         r = requests.get(url, headers=BROWSER_HEADERS, timeout=20, allow_redirects=True)
         if "news.google.com" not in r.url:
@@ -241,13 +275,16 @@ def fetch_news(feeds=None, max_age_hours=MAX_AGE_HOURS):
                 src_tag = entry.get("source") or {}
                 real_source = src_tag.get("title") or source
                 summary = title  # у Google News описание — это просто заголовок
+                image = ""       # картинка в ленте Google — это значок Google, берём из самой статьи
+            else:
+                image = image_from_entry(entry)
             items.append({
                 "source": real_source,
                 "title": title,
                 "link": link,
                 "summary": summary,
                 "rss_text": clean_text(content or entry.get("summary") or "", ARTICLE_CHARS),
-                "image": image_from_entry(entry),
+                "image": image,
                 "age_h": age_h,
             })
             count += 1

@@ -14,6 +14,10 @@ on:
         type: choice
         options: [news, ukraine, lively, summary]
         default: news
+      dry_run:
+        description: "Пробный запуск: показать пост в логе, в канал НЕ публиковать"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -41,6 +45,7 @@ jobs:
           TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FORCE: ${{ github.event_name == 'workflow_dispatch' }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
           PYTHONUNBUFFERED: "1"
           POST_STYLE: ${{ inputs.style || 'news' }}
         run: python bot.py
