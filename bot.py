@@ -1,12 +1,18 @@
 """
-Крипто-новостной бот для Telegram-канала.
+Крипто-новостной бот для Telegram-канала World Crypto News.
 
-Каждый запуск:
-  1. Проверяет, наступило ли время поста (9:00, 12:00, 15:00, 16:30, 18:00, 21:00 по Берлину).
-  2. Собирает свежие новости (последние 24 часа) из RSS крупных крипто-сайтов.
-  3. Нейросеть Gemini выбирает ОДНУ самую обсуждаемую историю,
-     которой ещё не было в канале, и пишет короткий пост на украинском.
-  4. Публикует пост в канал и запоминает его в posted.json, чтобы не повторяться.
+Расписание (по Берлину):
+  📰 9:00, 12:00, 16:30, 21:00         — новость: сухой факт + живое обсуждение
+  😁 10:30, 13:30, 15:00, 18:00, 19:30  — короткий живой пост с иронией
+  🌙 21:30                              — итог дня: цена BTC, индекс страха и жадности,
+                                          креативный перечень самых ярких новостей дня
+
+Как работает пост-новость:
+  1. Собирает свежие новости (последние 24 часа) из RSS крупных крипто-сайтов.
+  2. Gemini выбирает ОДНУ самую обсуждаемую историю, которой ещё не было в канале.
+  3. Бот открывает саму статью и даёт Gemini её полный текст — так меньше неточностей.
+  4. Gemini пишет пост на украинском; бот публикует его с картинкой из статьи
+     и запоминает в posted.json, чтобы не повторяться.
 """
 
 import datetime as dt
@@ -24,11 +30,17 @@ import requests
 # ----------------------------- НАСТРОЙКИ -----------------------------
 
 TIMEZONE = ZoneInfo(os.getenv("TIMEZONE", "Europe/Berlin"))
-# Время постов (по Берлину). Формат ЧЧ:ММ через запятую.
-POST_TIMES = os.getenv("POST_TIMES", "9:00,12:00,15:00,16:30,18:00,21:00").split(",")
-# Короткие живые посты с иронией (стиль «HODL»): картинка + текст, без ссылки и хештегов.
-LIVELY_TIMES = os.getenv("LIVELY_TIMES", "10:30,13:30,19:30").split(",")
-MANUAL_STYLE = os.getenv("POST_STYLE", "news")  # для ручного запуска: news или lively
+
+
+def _times(name, default):
+    return [t.strip() for t in os.getenv(name, default).split(",") if t.strip()]
+
+
+# Время постов (по Берлину), формат ЧЧ:ММ через запятую.
+NEWS_TIMES = _times("NEWS_TIMES", "9:00,12:00,16:30,21:00")
+LIVELY_TIMES = _times("LIVELY_TIMES", "10:30,13:30,15:00,18:00,19:30")
+SUMMARY_TIMES = _times("SUMMARY_TIMES", "21:30")
+MANUAL_STYLE = os.getenv("POST_STYLE", "news")  # для ручного запуска: news, lively или summary
 SLOT_WINDOW_MIN = 55  # GitHub иногда запускает с опозданием — допускаем до 55 минут
 LANGUAGE = os.getenv("POST_LANGUAGE", "українською мовою")
 
@@ -38,7 +50,7 @@ GEMINI_KEY = os.getenv("GEMINI_API_KEY", "")
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "")  # можно задать вручную; иначе бот выберет сам
 GEMINI_API = "https://generativelanguage.googleapis.com/v1beta"
 PREFERRED_MODELS = [m.strip() for m in os.getenv("PREFERRED_MODELS", "gemini-3.6-flash").split(",") if m.strip()]
-GEMINI_TIME_BUDGET = 8 * 60  # не дольше 8 минут на все попытки
+GEMINI_TIME_BUDGET = 6 * 60  # не дольше 6 минут на один запрос к ИИ
 
 FORCE = os.getenv("FORCE", "false").lower() == "true"     # запуск вручную — постить сразу
 DRY_RUN = os.getenv("DRY_RUN", "false").lower() == "true"  # не отправлять, только показать
@@ -46,6 +58,7 @@ DRY_RUN = os.getenv("DRY_RUN", "false").lower() == "true"  # не отправл
 STATE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "posted.json")
 MAX_AGE_HOURS = 24
 MAX_ITEMS_FOR_AI = 80
+ARTICLE_CHARS = 6000  # сколько текста статьи отдаём ИИ
 
 FEEDS = {
     "CoinDesk": "https://www.coindesk.com/arc/outboundfeeds/rss/",
@@ -63,6 +76,21 @@ FEEDS = {
 }
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; CryptoNewsBot/1.0)"}
+BROWSER_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                  "(KHTML, like Gecko) Chrome/140.0 Safari/537.36",
+    "Accept-Language": "en-US,en;q=0.9,uk;q=0.8",
+}
+
+MONTHS_UK = ["січня", "лютого", "березня", "квітня", "травня", "червня",
+             "липня", "серпня", "вересня", "жовтня", "листопада", "грудня"]
+FNG_UK = {
+    "extreme fear": ("Екстремальний страх", "😱"),
+    "fear": ("Страх", "😨"),
+    "neutral": ("Нейтрально", "😐"),
+    "greed": ("Жадібність", "🤑"),
+    "extreme greed": ("Екстремальна жадібність", "🚀"),
+}
 
 
 # ----------------------------- СОСТОЯНИЕ -----------------------------
@@ -80,27 +108,27 @@ def load_state():
 
 def save_state(state):
     state["posted"] = state["posted"][-400:]
-    state["slots"] = state["slots"][-50:]
+    state["slots"] = state["slots"][-60:]
     with open(STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(state, f, ensure_ascii=False, indent=2)
 
 
 def current_slot():
-    """Возвращает (метка слота, стиль поста) или (None, None), если сейчас не время поста."""
+    """Возвращает (метка слота, вид поста) или (None, None), если сейчас не время поста.
+    Если подходят несколько слотов (например 21:00 и 21:30), берётся самый поздний."""
     now = dt.datetime.now(TIMEZONE)
     if FORCE:
-        style = "lively" if MANUAL_STYLE == "lively" else "news"
+        style = MANUAL_STYLE if MANUAL_STYLE in ("news", "lively", "summary") else "news"
         return now.strftime("%Y-%m-%d %H:%M manual"), style
     minutes_now = now.hour * 60 + now.minute
-    for times, style in ((POST_TIMES, "news"), (LIVELY_TIMES, "lively")):
+    best = None
+    for times, style in ((NEWS_TIMES, "news"), (LIVELY_TIMES, "lively"), (SUMMARY_TIMES, "summary")):
         for t in times:
-            if not t.strip():
-                continue
-            h, m = (int(x) for x in t.strip().split(":"))
+            h, m = (int(x) for x in t.split(":"))
             start = h * 60 + m
-            if start <= minutes_now < start + SLOT_WINDOW_MIN:
-                return now.strftime("%Y-%m-%d ") + f"{h:02d}:{m:02d}", style
-    return None, None
+            if start <= minutes_now < start + SLOT_WINDOW_MIN and (best is None or start > best[0]):
+                best = (start, now.strftime("%Y-%m-%d ") + f"{h:02d}:{m:02d}", style)
+    return (best[1], best[2]) if best else (None, None)
 
 
 # ----------------------------- НОВОСТИ -----------------------------
@@ -130,22 +158,6 @@ def image_from_entry(entry):
     return html.unescape(found.group(1)) if found and found.group(1).startswith("http") else ""
 
 
-def image_from_page(url):
-    """Если в RSS картинки нет — берём главную картинку со страницы статьи (og:image)."""
-    try:
-        page = requests.get(url, headers=HEADERS, timeout=15).text[:300000]
-    except Exception as e:
-        print(f"[!] Не удалось открыть статью для картинки: {e}")
-        return ""
-    for prop in ("og:image", "twitter:image"):
-        for pattern in (rf'<meta[^>]+(?:property|name)=["\']{prop}["\'][^>]+content=["\']([^"\']+)',
-                        rf'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\']{prop}["\']'):
-            found = re.search(pattern, page, re.I)
-            if found and found.group(1).startswith("http"):
-                return html.unescape(found.group(1))
-    return ""
-
-
 def fetch_news():
     now = dt.datetime.now(dt.timezone.utc)
     items = []
@@ -172,11 +184,13 @@ def fetch_news():
                     continue
             else:
                 age_h = None
+            content = " ".join(c.get("value", "") for c in entry.get("content") or [])
             items.append({
                 "source": source,
                 "title": title,
                 "link": link,
                 "summary": clean_text(entry.get("summary") or entry.get("description")),
+                "rss_text": clean_text(content or entry.get("summary") or "", ARTICLE_CHARS),
                 "image": image_from_entry(entry),
                 "age_h": age_h,
             })
@@ -189,71 +203,38 @@ def normalize_link(link):
     return link.split("?")[0].rstrip("/").lower()
 
 
+def load_article(url):
+    """Открывает статью: возвращает (полный текст, картинка og:image)."""
+    try:
+        r = requests.get(url, headers=BROWSER_HEADERS, timeout=20)
+        r.raise_for_status()
+        page = r.text[:800000]
+    except Exception as e:
+        print(f"[!] Не удалось открыть статью: {e}")
+        return "", ""
+
+    image = ""
+    for prop in ("og:image", "twitter:image"):
+        for pattern in (rf'<meta[^>]+(?:property|name)=["\']{prop}["\'][^>]+content=["\']([^"\']+)',
+                        rf'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\']{prop}["\']'):
+            found = re.search(pattern, page, re.I)
+            if found and found.group(1).startswith("http"):
+                image = html.unescape(found.group(1))
+                break
+        if image:
+            break
+
+    body = re.sub(r"(?is)<(script|style|noscript|nav|header|footer|aside|form)[^>]*>.*?</\1>", " ", page)
+    article = re.search(r"(?is)<article[^>]*>(.*?)</article>", body)
+    if article:
+        body = article.group(1)
+    paragraphs = [clean_text(p, 2000) for p in re.findall(r"(?is)<p[^>]*>(.*?)</p>", body)]
+    paragraphs = [p for p in paragraphs if len(p) > 40]
+    text = "\n".join(paragraphs)[:ARTICLE_CHARS]
+    return text, image
+
+
 # ----------------------------- GEMINI -----------------------------
-
-NEWS_TASK = """Напиши пост {lang} з двох частин:
-1) "news" — сама новина СУХОЮ, ОФІЦІЙНОЮ мовою, як в інформаційному агентстві:
-   2-4 речення, лише факти — що сталося, хто, коли, які цифри. Без емоцій і оцінок.
-2) "discussion" — обговорення ЖИВОЮ розмовною мовою, ніби автор каналу пояснює другові:
-   2 короткі абзаци (розділи їх порожнім рядком), 4-6 речень разом — що ця новина
-   означає і що вона може принести далі звичайним людям та інвесторам, на що звернути увагу.
-   Не обіцяй прибутків і не давай прямих порад «купуй/продавай».
-Без вигаданих фактів — лише те, що є в новинах (можна використати кілька новин про цю історію).
-Поверни ТІЛЬКИ JSON такого вигляду:
-{{
-  "index": <номер головної новини>,
-  "related": [<номери інших новин про ту саму історію>],
-  "emoji": "<одне доречне емодзі>",
-  "headline": "<короткий заголовок, до 90 символів>",
-  "news": "<суха новина>",
-  "discussion": "<обговорення>",
-  "hashtags": ["#Bitcoin", "..."]  // 1-3 хештеги
-}}"""
-
-LIVELY_TASK = """Цього разу напиши КОРОТКИЙ ЖИВИЙ пост {lang} — як автор популярного крипто-каналу,
-що ділиться новиною з підписниками від себе. Краще обери історію з емоцією: скандал, паніка,
-фейк, курйоз, різкий рух ціни, гучна заява відомої людини.
-Стиль:
-- заголовок — коротка яскрава фраза з іронією або інтригою, в кінці одне доречне емодзі;
-- далі 4-6 ДУЖЕ коротких абзаців по 1-2 речення, розділених порожнім рядком;
-- спочатку суть простими словами, потім реакція автора: легкий гумор, іронія, здивування
-  (наприклад «Ох, як же ринок…»), можна 1-2 емодзі в тексті, але без перебору;
-- остання фраза — проста жива концовка від себе (наприклад, що будеш стежити далі).
-Без хештегів, без посилань, без закликів купувати/продавати і без вигаданих фактів —
-лише те, що є в новинах. Не копіюй чужі пости — пиши своїми словами.
-Поверни ТІЛЬКИ JSON такого вигляду:
-{{
-  "index": <номер головної новини>,
-  "related": [<номери інших новин про ту саму історію>],
-  "headline": "<заголовок з емодзі в кінці, до 80 символів>",
-  "body": "<короткі абзаци, розділені порожнім рядком>"
-}}"""
-
-
-def build_prompt(items, recent_titles, style="news"):
-    lines = []
-    for i, it in enumerate(items):
-        age = f"{it['age_h']:.0f} год. тому" if it["age_h"] is not None else "нещодавно"
-        lines.append(f"[{i}] ({it['source']}, {age}) {it['title']} — {it['summary'][:200]}")
-    recent = "\n".join(f"- {t}" for t in recent_titles) or "- (поки нічого)"
-
-    return f"""Ти — редактор популярного Telegram-каналу про криптовалюти.
-
-Нижче — свіжі новини з різних крипто-сайтів за останню добу.
-Обери ОДНУ історію, яку зараз найбільше обговорюють: її пишуть кілька різних джерел,
-вона важлива для ринку або просто дуже цікава читачам (ціни BTC/ETH, ETF, регулювання,
-великі зломи, рішення великих компаній, тренди, мем-коїни, що вибухнули, тощо).
-Уникай рекламних, дрібних і суто технічних новин.
-
-ДУЖЕ ВАЖЛИВО: не обирай історію, яка вже була в каналі (навіть якщо про неї пише інше джерело).
-Вже опубліковано:
-{recent}
-
-Новини:
-{chr(10).join(lines)}
-
-{(LIVELY_TASK if style == "lively" else NEWS_TASK).format(lang=LANGUAGE)}"""
-
 
 def list_gemini_models():
     """Спрашивает у Google, какие модели доступны прямо сейчас, и сортирует их: лучшие — первыми."""
@@ -293,12 +274,17 @@ def list_gemini_models():
     return names
 
 
-def ask_gemini(prompt):
-    """Пробует модели по очереди; при перегрузке Google ждёт и повторяет."""
-    models = list_gemini_models()
+_MODELS_CACHE = []
+
+
+def ask_gemini(prompt, required_field):
+    """Пробует модели по очереди; при перегрузке Google ждёт и повторяет. Возвращает JSON-ответ."""
+    if not _MODELS_CACHE:
+        _MODELS_CACHE.extend(list_gemini_models())
+    models = _MODELS_CACHE
     body = {
         "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.6, "responseMimeType": "application/json"},
+        "generationConfig": {"temperature": 0.7, "responseMimeType": "application/json"},
     }
     deadline = time.time() + GEMINI_TIME_BUDGET
     last_error = None
@@ -316,9 +302,12 @@ def ask_gemini(prompt):
                 text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
                 text = re.sub(r"^```(?:json)?|```$", "", text.strip()).strip()
                 result = json.loads(text)
-                if not str(result.get("news") or result.get("body") or "").strip():
-                    raise ValueError("в ответе нет текста новости")
+                if not result.get(required_field) and result.get(required_field) != 0:
+                    raise ValueError(f"в ответе нет поля «{required_field}»")
                 print(f"[ok] Gemini ({model}) ответил")
+                # удачную модель ставим первой для следующих запросов
+                models.remove(model)
+                models.insert(0, model)
                 return result
             except Exception as e:
                 last_error = e
@@ -331,13 +320,179 @@ def ask_gemini(prompt):
     raise RuntimeError(f"Gemini не ответил: {last_error}")
 
 
+def news_list(items):
+    lines = []
+    for i, it in enumerate(items):
+        age = f"{it['age_h']:.0f} год. тому" if it["age_h"] is not None else "нещодавно"
+        lines.append(f"[{i}] ({it['source']}, {age}) {it['title']} — {it['summary'][:200]}")
+    return "\n".join(lines)
+
+
+def pick_prompt(items, recent_titles, style):
+    recent = "\n".join(f"- {t}" for t in recent_titles) or "- (поки нічого)"
+    if style == "lively":
+        what = ("історію з емоцією, яку зараз обговорюють: скандал, паніка, фейк, курйоз, "
+                "різкий рух ціни, гучна заява відомої людини")
+    else:
+        what = ("історію, яку зараз найбільше обговорюють: її пишуть кілька різних джерел, вона важлива "
+                "для ринку або дуже цікава читачам (ціни BTC/ETH, ETF, регулювання, великі зломи, "
+                "рішення великих компаній, тренди)")
+    return f"""Ти — редактор популярного Telegram-каналу про криптовалюти.
+Нижче — свіжі новини з різних крипто-сайтів за останню добу.
+Обери ОДНУ {what}. Уникай рекламних, дрібних і суто технічних новин.
+
+ДУЖЕ ВАЖЛИВО: не обирай історію, яка вже була в каналі (навіть якщо про неї пише інше джерело).
+Вже опубліковано:
+{recent}
+
+Новини:
+{news_list(items)}
+
+Поверни ТІЛЬКИ JSON:
+{{"index": <номер головної новини>, "related": [<номери інших новин про ту саму історію>]}}"""
+
+
+NEWS_TASK = """Напиши пост {lang} з двох частин:
+1) "news" — сама новина СУХОЮ, ОФІЦІЙНОЮ мовою, як в інформаційному агентстві:
+   2-4 речення, лише факти — що сталося, хто, коли, які цифри. Без емоцій і оцінок.
+2) "discussion" — обговорення ЖИВОЮ розмовною мовою, ніби автор каналу пояснює другові:
+   2 короткі абзаци (розділи їх порожнім рядком), 4-6 речень разом — що ця новина
+   означає і що вона може принести далі звичайним людям та інвесторам, на що звернути увагу.
+   Не обіцяй прибутків і не давай прямих порад «купуй/продавай».
+Поверни ТІЛЬКИ JSON такого вигляду:
+{{
+  "emoji": "<одне доречне емодзі>",
+  "headline": "<короткий заголовок, до 90 символів>",
+  "news": "<суха новина>",
+  "discussion": "<обговорення>",
+  "hashtags": ["#Bitcoin", "..."]
+}}
+(hashtags — 1-3 хештеги)"""
+
+LIVELY_TASK = """Напиши КОРОТКИЙ ЖИВИЙ пост {lang} — як автор популярного крипто-каналу,
+що ділиться новиною з підписниками від себе.
+Стиль:
+- заголовок — коротка яскрава фраза з іронією або інтригою, в кінці одне доречне емодзі;
+- далі 4-6 ДУЖЕ коротких абзаців по 1-2 речення, розділених порожнім рядком;
+- спочатку суть простими словами, потім реакція автора: легкий гумор, іронія, здивування
+  (наприклад «Ох, як же ринок…»), можна 1-2 емодзі в тексті, але без перебору;
+- остання фраза — проста жива концовка від себе (наприклад, що будеш стежити далі).
+Без хештегів, без посилань, без закликів купувати/продавати. Не копіюй чужі пости — пиши своїми словами.
+Поверни ТІЛЬКИ JSON такого вигляду:
+{{
+  "headline": "<заголовок з емодзі в кінці, до 80 символів>",
+  "body": "<короткі абзаци, розділені порожнім рядком>"
+}}"""
+
+
+def write_prompt(main_item, related, article_text, style):
+    others = "\n".join(f"- ({it['source']}) {it['title']} — {it['summary'][:200]}" for it in related[:4])
+    task = (LIVELY_TASK if style == "lively" else NEWS_TASK).format(lang=LANGUAGE)
+    return f"""Ти — автор популярного українського Telegram-каналу про криптовалюти.
+
+Головна новина ({main_item['source']}): {main_item['title']}
+Короткий опис: {main_item['summary']}
+
+Текст статті:
+{article_text or '(текст статті недоступний — спирайся на заголовок і опис)'}
+
+Інші джерела про цю ж історію:
+{others or '- (немає)'}
+
+ВАЖЛИВО: використовуй лише факти з цих матеріалів. Нічого не вигадуй —
+ні цифр, ні цитат, ні подробиць, яких тут немає.
+
+{task}"""
+
+
+# ----------------------------- ИТОГ ДНЯ -----------------------------
+
+def get_btc():
+    r = requests.get("https://api.coingecko.com/api/v3/simple/price",
+                     params={"ids": "bitcoin", "vs_currencies": "usd", "include_24hr_change": "true"},
+                     headers=HEADERS, timeout=20)
+    r.raise_for_status()
+    data = r.json()["bitcoin"]
+    return float(data["usd"]), float(data.get("usd_24h_change") or 0)
+
+
+def get_fear_greed():
+    r = requests.get("https://api.alternative.me/fng/", params={"limit": 2}, headers=HEADERS, timeout=20)
+    r.raise_for_status()
+    rows = r.json()["data"]
+    today = rows[0]
+    yesterday = int(rows[1]["value"]) if len(rows) > 1 else None
+    return int(today["value"]), today["value_classification"], yesterday
+
+
+def summary_prompt(today_titles, items):
+    published = "\n".join(f"- {t}" for t in today_titles) or "- (сьогодні ще нічого)"
+    return f"""Ти — автор популярного українського Telegram-каналу про криптовалюти.
+Зроби вечірній підсумок дня {LANGUAGE}.
+
+Що сьогодні вийшло в нашому каналі:
+{published}
+
+Інші свіжі новини за добу:
+{news_list(items[:50])}
+
+Обери 4-6 НАЙЯСКРАВІШИХ подій дня (в першу чергу — ті, що були в каналі, плюс найгучніші з інших).
+Для кожної напиши ОДИН короткий живий рядок з легкою іронією чи емоцією, на початку — доречне емодзі.
+Лише факти з цих матеріалів, нічого не вигадуй. Без посилань і хештегів.
+Також напиши одну коротку живу фразу-завершення дня (наприклад, побажання на вечір або «завтра буде ще цікавіше»).
+Поверни ТІЛЬКИ JSON:
+{{"items": ["<емодзі + рядок>", "..."], "outro": "<фраза-завершення>"}}"""
+
+
+def build_summary(state, items):
+    now = dt.datetime.now(TIMEZONE)
+    esc = lambda s: html.escape(str(s or "").strip())
+    lines = [f"🌙 <b>Підсумки дня · {now.day} {MONTHS_UK[now.month - 1]}</b>"]
+
+    market = []
+    try:
+        price, change = get_btc()
+        arrow = "🟢 ▲" if change >= 0 else "🔴 ▼"
+        market.append(f"💰 <b>Біткоїн:</b> ${price:,.0f}".replace(",", " ")
+                      + f"  {arrow} {abs(change):.1f}% за добу")
+    except Exception as e:
+        print(f"[!] Не удалось получить цену BTC: {e}")
+    try:
+        value, cls, yesterday = get_fear_greed()
+        name, emoji = FNG_UK.get(cls.lower(), (cls, "📊"))
+        line = f"{emoji} <b>Індекс страху і жадібності:</b> {value} — {name}"
+        if yesterday is not None:
+            line += f" (вчора {yesterday})"
+        market.append(line)
+    except Exception as e:
+        print(f"[!] Не удалось получить индекс страха и жадности: {e}")
+    if market:
+        lines.append("\n".join(market))
+
+    today = now.strftime("%Y-%m-%d")
+    today_titles = [p["headline"] for p in state["posted"] if p.get("date") == today and p.get("headline")]
+    try:
+        digest = ask_gemini(summary_prompt(today_titles, items), "items")
+        points = [esc(p) for p in digest.get("items", [])[:6] if str(p).strip()]
+        if points:
+            lines.append("✨ <b>Найяскравіше за день:</b>\n\n" + "\n\n".join(points))
+        if str(digest.get("outro") or "").strip():
+            lines.append(esc(digest["outro"]))
+    except Exception as e:
+        print(f"[!] ИИ не ответил, итог будет без перечня новостей: {e}")
+
+    if len(lines) == 1:
+        return ""
+    return "\n\n".join(lines)
+
+
 # ----------------------------- TELEGRAM -----------------------------
 
 def format_post(choice, item, style="news"):
     esc = lambda s: html.escape(str(s or "").strip())
     if style == "lively":
         return f"<b>{esc(choice.get('headline'))}</b>\n\n{esc(choice.get('body'))}"
-    tags = " ".join(t if str(t).startswith("#") else f"#{t}" for t in choice.get("hashtags", [])[:3])
+    tags = " ".join(t if str(t).startswith("#") else f"#{t}" for t in (choice.get("hashtags") or [])[:3])
     parts = [
         f"{esc(choice.get('emoji') or '📰')} <b>{esc(choice.get('headline'))}</b>",
         esc(choice.get("news")),
@@ -350,7 +505,7 @@ def format_post(choice, item, style="news"):
 
 
 def send_to_telegram(text, image=""):
-    """Картинка статьи показывается НАД текстом; превью-баннер сайта не показывается."""
+    """Картинка показывается НАД текстом; превью-баннер сайта не показывается."""
     if image:
         preview = {"url": image, "show_above_text": True, "prefer_large_media": True}
     else:
@@ -369,65 +524,94 @@ def send_to_telegram(text, image=""):
     print("[ok] Пост опубликован в канале")
 
 
+def publish(text, image):
+    print("\n----- ПОСТ -----\n" + text + "\n----------------\n")
+    print(f"[ok] Картинка: {image or 'нет'}")
+    if DRY_RUN:
+        print("DRY_RUN: в Telegram не отправляем.")
+        return False
+    send_to_telegram(text, image)
+    return True
+
+
 # ----------------------------- ГЛАВНОЕ -----------------------------
+
+STYLE_NAMES = {"news": "новость + обсуждение", "lively": "живой короткий", "summary": "итог дня"}
+
 
 def main():
     slot, style = current_slot()
     if not slot:
         print("Сейчас не время для поста — выходим.")
         return
+    print(f"Слот: {slot}, вид: {STYLE_NAMES[style]}")
     state = load_state()
-    print(f"Слот: {slot}, стиль: {'живой короткий' if style == 'lively' else 'новость + обсуждение'}")
     if slot in state["slots"]:
         print(f"В слоте {slot} пост уже был — выходим.")
         return
 
     if not DRY_RUN and (not TELEGRAM_TOKEN or not TELEGRAM_CHANNEL):
         sys.exit("Не заданы TELEGRAM_BOT_TOKEN или TELEGRAM_CHANNEL")
+    if not GEMINI_KEY:
+        sys.exit("Не задан GEMINI_API_KEY")
 
+    all_items = fetch_news()
+
+    # ---- итог дня ----
+    if style == "summary":
+        text = build_summary(state, all_items)
+        if not text:
+            print("[!] Не удалось собрать итог дня — пропускаем.")
+            return
+        fng_image = "https://alternative.me/crypto/fear-and-greed-index.png?d=" + \
+                    dt.datetime.now(TIMEZONE).strftime("%Y%m%d")
+        if publish(text, fng_image):
+            state["slots"].append(slot)
+            save_state(state)
+        return
+
+    # ---- обычный или живой пост ----
     posted_links = {normalize_link(p["link"]) for p in state["posted"]}
-    items = [it for it in fetch_news() if normalize_link(it["link"]) not in posted_links]
-    # убираем дубли ссылок
-    seen, unique = set(), []
-    for it in items:
+    seen, items = set(), []
+    for it in all_items:
         key = normalize_link(it["link"])
-        if key not in seen:
+        if key not in seen and key not in posted_links:
             seen.add(key)
-            unique.append(it)
-    items = sorted(unique, key=lambda x: x["age_h"] if x["age_h"] is not None else 99)[:MAX_ITEMS_FOR_AI]
-
+            items.append(it)
+    items = sorted(items, key=lambda x: x["age_h"] if x["age_h"] is not None else 99)[:MAX_ITEMS_FOR_AI]
     if not items:
         print("Новых новостей не нашлось — пропускаем этот раз.")
         return
 
-    recent_titles = [p["headline"] for p in state["posted"] if p.get("headline")][-15:]
-
-    if not GEMINI_KEY:
-        sys.exit("Не задан GEMINI_API_KEY")
+    recent_titles = [p["headline"] for p in state["posted"] if p.get("headline")][-20:]
     try:
-        choice = ask_gemini(build_prompt(items, recent_titles, style))
-        if not isinstance(choice.get("index"), int) or not 0 <= choice["index"] < len(items):
-            raise ValueError(f"неверный номер новости: {choice.get('index')}")
+        pick = ask_gemini(pick_prompt(items, recent_titles, style), "index")
+        index = pick.get("index")
+        if not isinstance(index, int) or not 0 <= index < len(items):
+            raise ValueError(f"неверный номер новости: {index}")
+        item = items[index]
+        related = [items[j] for j in pick.get("related", [])
+                   if isinstance(j, int) and 0 <= j < len(items) and j != index]
+        print(f"[ok] Выбрана новость: ({item['source']}) {item['title']}")
+
+        article_text, page_image = load_article(item["link"])
+        if len(article_text) < 300 and len(item.get("rss_text", "")) > len(article_text):
+            article_text = item["rss_text"]
+        print(f"[ok] Текст статьи: {len(article_text)} символов")
+
+        choice = ask_gemini(write_prompt(item, related, article_text, style),
+                            "body" if style == "lively" else "news")
     except Exception as e:
         # Без ИИ не публикуем (иначе пост вышел бы на английском) — ждём следующего раза.
         print(f"[!] ИИ не ответил, этот пост пропускаем: {e}")
         return
 
-    item = items[choice["index"]]
     text = format_post(choice, item, style)
-    print("\n----- ПОСТ -----\n" + text + "\n----------------\n")
-
-    if DRY_RUN:
-        print("DRY_RUN: в Telegram не отправляем.")
-
-    image = item.get("image") or image_from_page(item["link"])
-    print(f"[ok] Картинка: {image or 'не найдена'}")
-    if DRY_RUN:
+    image = item.get("image") or page_image
+    if not publish(text, image):
         return
-    send_to_telegram(text, image)
 
     today = dt.datetime.now(TIMEZONE).strftime("%Y-%m-%d")
-    related = [items[j] for j in choice.get("related", []) if isinstance(j, int) and 0 <= j < len(items)]
     for it in [item] + related:
         state["posted"].append({
             "date": today,
