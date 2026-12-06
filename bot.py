@@ -2,7 +2,9 @@
 Крипто-новостной бот для Telegram-канала World Crypto News.
 
 Расписание (по Берлину):
-  📰 9:00, 12:00, 16:30, 21:00         — новость: сухой факт + живое обсуждение
+  📰 9:00, 16:30, 21:00                — новость: сухой факт + живое обсуждение
+  🇺🇦 12:00                             — новость для украинцев: законы Украины и ЕС (MiCA),
+                                          биржи, налоги, платёжные инструменты
   😁 10:30, 13:30, 15:00, 18:00, 19:30  — короткий живой пост с иронией
   🌙 21:30                              — итог дня: цена BTC, индекс страха и жадности,
                                           креативный перечень самых ярких новостей дня
@@ -37,7 +39,9 @@ def _times(name, default):
 
 
 # Время постов (по Берлину), формат ЧЧ:ММ через запятую.
-NEWS_TIMES = _times("NEWS_TIMES", "9:00,12:00,16:30,21:00")
+NEWS_TIMES = _times("NEWS_TIMES", "9:00,16:30,21:00")
+# Новости для украинцев: законы Украины и ЕС (MiCA), биржи, налоги, платёжные инструменты
+UKRAINE_TIMES = _times("UKRAINE_TIMES", "12:00")
 LIVELY_TIMES = _times("LIVELY_TIMES", "10:30,13:30,15:00,18:00,19:30")
 SUMMARY_TIMES = _times("SUMMARY_TIMES", "21:30")
 MANUAL_STYLE = os.getenv("POST_STYLE", "news")  # для ручного запуска: news, lively или summary
@@ -74,6 +78,30 @@ FEEDS = {
     "ForkLog": "https://forklog.com/feed",
     "Incrypted": "https://incrypted.com/feed/",
 }
+
+def _gnews(query):
+    from urllib.parse import quote_plus
+    return f"https://news.google.com/rss/search?q={quote_plus(query + ' when:3d')}&hl=uk&gl=UA&ceid=UA:uk"
+
+
+# Источники для «украинского» слота. True — брать только новости с крипто-словами (общие ленты).
+UKRAINE_FEEDS = {
+    "Google News: закони і податки": (_gnews(
+        "віртуальні активи OR криптовалюти податок OR криптовалюта закон OR НКЦПФР криптовалюта "
+        "OR НБУ криптовалюта OR MiCA"), False),
+    "Google News: біржі і платежі": (_gnews(
+        "криптобіржа OR криптокартка OR Binance Україна OR WhiteBIT OR Bybit Україна OR OKX Україна "
+        "OR купити криптовалюту гривні"), False),
+    "Cointelegraph MiCA": ("https://cointelegraph.com/rss/tag/mica", False),
+    "Cointelegraph Regulation": ("https://cointelegraph.com/rss/tag/regulation", False),
+    "Економічна правда": ("https://www.epravda.com.ua/rss/", True),
+}
+UKRAINE_MAX_AGE_HOURS = 72
+CRYPTO_WORDS = re.compile(r"крипт|біткоїн|біткойн|віртуальн\w* актив|блокчейн|стейблкоїн|токен|MiCA|"
+                          r"bitcoin|crypto|binance|whitebit", re.I)
+UKRAINE_WORDS = re.compile(r"україн|украин|ukrain|нбу|нкцпфр|податк|податок|mica|esma|\beu\b|європ|"
+                           r"єс\b|europe|euro|binance|whitebit|bybit|okx|monobank|приватбанк|"
+                           r"p2p|карт|card|tax|regulat|licen|ліценз|закон", re.I)
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; CryptoNewsBot/1.0)"}
 BROWSER_HEADERS = {
@@ -118,11 +146,12 @@ def current_slot():
     Если подходят несколько слотов (например 21:00 и 21:30), берётся самый поздний."""
     now = dt.datetime.now(TIMEZONE)
     if FORCE:
-        style = MANUAL_STYLE if MANUAL_STYLE in ("news", "lively", "summary") else "news"
+        style = MANUAL_STYLE if MANUAL_STYLE in ("news", "lively", "summary", "ukraine") else "news"
         return now.strftime("%Y-%m-%d %H:%M manual"), style
     minutes_now = now.hour * 60 + now.minute
     best = None
-    for times, style in ((NEWS_TIMES, "news"), (LIVELY_TIMES, "lively"), (SUMMARY_TIMES, "summary")):
+    for times, style in ((NEWS_TIMES, "news"), (UKRAINE_TIMES, "ukraine"),
+                         (LIVELY_TIMES, "lively"), (SUMMARY_TIMES, "summary")):
         for t in times:
             h, m = (int(x) for x in t.split(":"))
             start = h * 60 + m
@@ -158,10 +187,29 @@ def image_from_entry(entry):
     return html.unescape(found.group(1)) if found and found.group(1).startswith("http") else ""
 
 
-def fetch_news():
+def resolve_google_link(url):
+    """Google News даёт ссылку-переадресацию — пробуем узнать настоящий адрес статьи."""
+    if "news.google.com" not in url:
+        return url
+    try:
+        r = requests.get(url, headers=BROWSER_HEADERS, timeout=20, allow_redirects=True)
+        if "news.google.com" not in r.url:
+            return r.url
+        for pattern in (r'data-n-au="(https?://[^"]+)"', r'<a[^>]+href="(https?://(?!news\.google|www\.google)[^"]+)"'):
+            found = re.search(pattern, r.text)
+            if found:
+                return html.unescape(found.group(1))
+    except Exception as e:
+        print(f"[!] Не удалось раскрыть ссылку Google News: {e}")
+    return url
+
+
+def fetch_news(feeds=None, max_age_hours=MAX_AGE_HOURS):
+    """feeds: {имя: url} или {имя: (url, только_крипто_новости)}."""
     now = dt.datetime.now(dt.timezone.utc)
     items = []
-    for source, url in FEEDS.items():
+    for source, cfg in (feeds or FEEDS).items():
+        url, crypto_only = cfg if isinstance(cfg, tuple) else (cfg, False)
         try:
             resp = requests.get(url, headers=HEADERS, timeout=20)
             resp.raise_for_status()
@@ -180,16 +228,24 @@ def fetch_news():
             if stamp:
                 published = dt.datetime(*stamp[:6], tzinfo=dt.timezone.utc)
                 age_h = (now - published).total_seconds() / 3600
-                if age_h > MAX_AGE_HOURS or age_h < -2:
+                if age_h > max_age_hours or age_h < -2:
                     continue
             else:
                 age_h = None
             content = " ".join(c.get("value", "") for c in entry.get("content") or [])
+            summary = clean_text(entry.get("summary") or entry.get("description"))
+            if crypto_only and not CRYPTO_WORDS.search(title + " " + summary):
+                continue
+            real_source = source
+            if "news.google.com" in url:
+                src_tag = entry.get("source") or {}
+                real_source = src_tag.get("title") or source
+                summary = title  # у Google News описание — это просто заголовок
             items.append({
-                "source": source,
+                "source": real_source,
                 "title": title,
                 "link": link,
-                "summary": clean_text(entry.get("summary") or entry.get("description")),
+                "summary": summary,
                 "rss_text": clean_text(content or entry.get("summary") or "", ARTICLE_CHARS),
                 "image": image_from_entry(entry),
                 "age_h": age_h,
@@ -330,6 +386,26 @@ def news_list(items):
 
 def pick_prompt(items, recent_titles, style):
     recent = "\n".join(f"- {t}" for t in recent_titles) or "- (поки нічого)"
+    if style == "ukraine":
+        return f"""Ти — редактор українського Telegram-каналу про криптовалюти.
+Обери ОДНУ свіжу новину, найважливішу саме для УКРАЇНЦІВ (в Україні та в ЄС), на одну з тем:
+- законодавство України про криптовалюти та віртуальні активи (Рада, НБУ, НКЦПФР, Мінфін);
+- регулювання в Європі: MiCA, ESMA, ліцензії, заборони, вимоги до бірж і стейблкоїнів;
+- правила роботи бірж для українців (Binance, WhiteBIT, Bybit, OKX тощо): верифікація, обмеження, P2P, виведення;
+- податки на криптовалюту в Україні та країнах ЄС;
+- зручні платіжні інструменти: криптокартки, купівля/продаж за гривню чи євро, перекази.
+Новина має бути саме про ці теми, а не просто про ціни. Уникай реклами.
+Якщо жодна новина не підходить — поверни {{"index": -1, "related": []}}.
+
+ДУЖЕ ВАЖЛИВО: не обирай історію, яка вже була в каналі.
+Вже опубліковано:
+{recent}
+
+Новини:
+{news_list(items)}
+
+Поверни ТІЛЬКИ JSON:
+{{"index": <номер новини або -1>, "related": [<номери інших новин про ту саму історію>]}}"""
     if style == "lively":
         what = ("історію з емоцією, яку зараз обговорюють: скандал, паніка, фейк, курйоз, "
                 "різкий рух ціни, гучна заява відомої людини")
@@ -398,9 +474,19 @@ LIVELY_TASK = """Напиши КОРОТКИЙ ЖИВИЙ пост {lang} — я
   (наприклад "#Bitcoin", "#ETF", "#Regulation", "#Hack", "#DeFi", "#Whales", "#Stablecoins")."""
 
 
+UKRAINE_EXTRA = """
+ОСОБЛИВІСТЬ: це рубрика для українців. В обговоренні простими словами поясни,
+що ця новина означає САМЕ для українців (в Україні або тих, хто живе в ЄС):
+чи змінюється щось для їхніх бірж, карток, податків, документів; що варто перевірити чи зробити.
+Не давай юридичних чи податкових порад як остаточних — радь уточнювати деталі в офіційних джерелах.
+У "hashtags" додай доречні теги, наприклад "#Ukraine", "#MiCA", "#CryptoTax", "#Regulation", "#Exchanges"."""
+
+
 def write_prompt(main_item, related, article_text, style):
     others = "\n".join(f"- ({it['source']}) {it['title']} — {it['summary'][:200]}" for it in related[:4])
     task = (LIVELY_TASK if style == "lively" else NEWS_TASK).format(lang=LANGUAGE)
+    if style == "ukraine":
+        task += UKRAINE_EXTRA
     return f"""Ти — автор популярного українського Telegram-каналу про криптовалюти.
 
 Головна новина ({main_item['source']}): {main_item['title']}
@@ -534,8 +620,11 @@ def format_post(choice, item, style="news"):
     tags = tag_line(choice.get("tickers"), choice.get("hashtags"))
     if style == "lively":
         return f"<b>{esc(choice.get('headline'))}</b>\n\n{esc(choice.get('body'))}\n\n{esc(tags)}"
+    emoji = choice.get("emoji") or "📰"
+    if style == "ukraine":
+        emoji = "🇺🇦"
     parts = [
-        f"{esc(choice.get('emoji') or '📰')} <b>{esc(choice.get('headline'))}</b>",
+        f"{esc(emoji)} <b>{esc(choice.get('headline'))}</b>".strip(),
         esc(choice.get("news")),
         f"💬 {esc(choice.get('discussion'))}" if str(choice.get("discussion") or "").strip() else "",
         f'🔗 <a href="{html.escape(item["link"], quote=True)}">Джерело: {esc(item["source"])}</a>',
@@ -577,7 +666,8 @@ def publish(text, image):
 
 # ----------------------------- ГЛАВНОЕ -----------------------------
 
-STYLE_NAMES = {"news": "новость + обсуждение", "lively": "живой короткий", "summary": "итог дня"}
+STYLE_NAMES = {"news": "новость + обсуждение", "lively": "живой короткий", "summary": "итог дня",
+               "ukraine": "новость для украинцев"}
 
 
 def main():
@@ -597,6 +687,10 @@ def main():
         sys.exit("Не задан GEMINI_API_KEY")
 
     all_items = fetch_news()
+    if style == "ukraine":
+        ua_items = fetch_news(UKRAINE_FEEDS, UKRAINE_MAX_AGE_HOURS)
+        relevant = [it for it in all_items if UKRAINE_WORDS.search(it["title"] + " " + it["summary"])]
+        print(f"[ok] Для украинской рубрики: {len(ua_items)} из спец-лент + {len(relevant)} подходящих из общих")
 
     # ---- итог дня ----
     if style == "summary":
@@ -611,26 +705,46 @@ def main():
             save_state(state)
         return
 
-    # ---- обычный или живой пост ----
+    # ---- обычный, украинский или живой пост ----
     posted_links = {normalize_link(p["link"]) for p in state["posted"]}
-    seen, items = set(), []
-    for it in all_items:
-        key = normalize_link(it["link"])
-        if key not in seen and key not in posted_links:
-            seen.add(key)
-            items.append(it)
-    items = sorted(items, key=lambda x: x["age_h"] if x["age_h"] is not None else 99)[:MAX_ITEMS_FOR_AI]
-    if not items:
-        print("Новых новостей не нашлось — пропускаем этот раз.")
-        return
+    posted_titles = {p.get("source_title", "").lower() for p in state["posted"]}
 
+    def prepare(raw):
+        seen, out = set(), []
+        for it in raw:
+            key = normalize_link(it["link"])
+            if key not in seen and key not in posted_links and it["title"].lower() not in posted_titles:
+                seen.add(key)
+                out.append(it)
+        return sorted(out, key=lambda x: x["age_h"] if x["age_h"] is not None else 99)[:MAX_ITEMS_FOR_AI]
+
+    items = prepare(all_items)
     recent_titles = [p["headline"] for p in state["posted"] if p.get("headline")][-20:]
     try:
-        pick = ask_gemini(pick_prompt(items, recent_titles, style), "index")
+        pick = None
+        if style == "ukraine":
+            ua_pool = prepare(ua_items + relevant)
+            if ua_pool:
+                pick = ask_gemini(pick_prompt(ua_pool, recent_titles, "ukraine"), "index")
+                if isinstance(pick.get("index"), int) and 0 <= pick["index"] < len(ua_pool):
+                    items = ua_pool
+                else:
+                    pick = None
+            if pick is None:
+                print("[..] Свежих новостей для украинцев нет — публикую обычную новость")
+                style = "news"
+        if not items:
+            print("Новых новостей не нашлось — пропускаем этот раз.")
+            return
+        if pick is None:
+            pick = ask_gemini(pick_prompt(items, recent_titles, style), "index")
         index = pick.get("index")
         if not isinstance(index, int) or not 0 <= index < len(items):
             raise ValueError(f"неверный номер новости: {index}")
         item = items[index]
+        if "news.google.com" in item["link"]:
+            item["link"] = resolve_google_link(item["link"])
+            print(f"[ok] Настоящая ссылка: {item['link']}")
         related = [items[j] for j in pick.get("related", [])
                    if isinstance(j, int) and 0 <= j < len(items) and j != index]
         print(f"[ok] Выбрана новость: ({item['source']}) {item['title']}")
@@ -658,6 +772,7 @@ def main():
             "date": today,
             "link": it["link"],
             "headline": choice.get("headline") if it is item else "",
+            "source_title": it["title"],
         })
     state["slots"].append(slot)
     save_state(state)
