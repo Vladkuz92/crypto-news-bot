@@ -365,9 +365,14 @@ NEWS_TASK = """Напиши пост {lang} з двох частин:
   "headline": "<короткий заголовок, до 90 символів>",
   "news": "<суха новина>",
   "discussion": "<обговорення>",
+  "tickers": ["BTC", "..."],
   "hashtags": ["#Bitcoin", "..."]
 }}
-(hashtags — 1-3 хештеги)"""
+ТЕГИ (англійською, щоб розуміли трейдери з усього світу):
+- "tickers": тікери монет, про які РЕАЛЬНО йдеться в новині (наприклад "BTC", "ETH", "SOL"), 0-4 штуки,
+  без знака $; якщо конкретної монети немає — порожній список;
+- "hashtags": 2-4 тематичні хештеги англійською в стилі CamelCase без пробілів
+  (наприклад "#Bitcoin", "#ETF", "#Regulation", "#Hack", "#DeFi", "#Whales", "#Stablecoins")."""
 
 LIVELY_TASK = """Напиши КОРОТКИЙ ЖИВИЙ пост {lang} — як автор популярного крипто-каналу,
 що ділиться новиною з підписниками від себе.
@@ -377,12 +382,20 @@ LIVELY_TASK = """Напиши КОРОТКИЙ ЖИВИЙ пост {lang} — я
 - спочатку суть простими словами, потім реакція автора: легкий гумор, іронія, здивування
   (наприклад «Ох, як же ринок…»), можна 1-2 емодзі в тексті, але без перебору;
 - остання фраза — проста жива концовка від себе (наприклад, що будеш стежити далі).
-Без хештегів, без посилань, без закликів купувати/продавати. Не копіюй чужі пости — пиши своїми словами.
+Без хештегів і тікерів у самому тексті, без посилань, без закликів купувати/продавати.
+Не копіюй чужі пости — пиши своїми словами.
 Поверни ТІЛЬКИ JSON такого вигляду:
 {{
   "headline": "<заголовок з емодзі в кінці, до 80 символів>",
-  "body": "<короткі абзаци, розділені порожнім рядком>"
-}}"""
+  "body": "<короткі абзаци, розділені порожнім рядком>",
+  "tickers": ["BTC", "..."],
+  "hashtags": ["#Bitcoin", "..."]
+}}
+ТЕГИ (англійською, щоб розуміли трейдери з усього світу):
+- "tickers": тікери монет, про які РЕАЛЬНО йдеться в новині (наприклад "BTC", "ETH", "SOL"), 0-4 штуки,
+  без знака $; якщо конкретної монети немає — порожній список;
+- "hashtags": 2-4 тематичні хештеги англійською в стилі CamelCase без пробілів
+  (наприклад "#Bitcoin", "#ETF", "#Regulation", "#Hack", "#DeFi", "#Whales", "#Stablecoins")."""
 
 
 def write_prompt(main_item, related, article_text, style):
@@ -488,16 +501,39 @@ def build_summary(state, items):
 
     if len(lines) == 1:
         return ""
+    lines.append(html.escape(tag_line(["BTC"], ["#CryptoMarket", "#FearAndGreed"])))
     return "\n\n".join(lines)
 
 
 # ----------------------------- TELEGRAM -----------------------------
 
+CHANNEL_TAG = os.getenv("CHANNEL_HASHTAG", "#CryptoNews")
+
+
+def tag_line(tickers, hashtags):
+    """Строка тегов в конце поста: $BTC $ETH #Bitcoin #ETF #CryptoNews (только латиница)."""
+    seen, out = set(), []
+    for t in (tickers or [])[:4]:
+        t = re.sub(r"[^A-Za-z0-9]", "", str(t)).upper()
+        if 1 < len(t) <= 6 and not t.isdigit() and t not in seen:
+            seen.add(t)
+            out.append(f"${t}")
+    channel = re.sub(r"[^A-Za-z0-9_]", "", CHANNEL_TAG)
+    seen.add(channel.lower())
+    for h in list(hashtags or [])[:4]:
+        h = re.sub(r"[^A-Za-z0-9_]", "", str(h))
+        if len(h) > 1 and not h.isdigit() and h.lower() not in seen:
+            seen.add(h.lower())
+            out.append(f"#{h}")
+    out.append(f"#{channel}")
+    return " ".join(out)
+
+
 def format_post(choice, item, style="news"):
     esc = lambda s: html.escape(str(s or "").strip())
+    tags = tag_line(choice.get("tickers"), choice.get("hashtags"))
     if style == "lively":
-        return f"<b>{esc(choice.get('headline'))}</b>\n\n{esc(choice.get('body'))}"
-    tags = " ".join(t if str(t).startswith("#") else f"#{t}" for t in (choice.get("hashtags") or [])[:3])
+        return f"<b>{esc(choice.get('headline'))}</b>\n\n{esc(choice.get('body'))}\n\n{esc(tags)}"
     parts = [
         f"{esc(choice.get('emoji') or '📰')} <b>{esc(choice.get('headline'))}</b>",
         esc(choice.get("news")),
