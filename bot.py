@@ -34,6 +34,7 @@ TELEGRAM_CHANNEL = os.getenv("TELEGRAM_CHANNEL", "")  # например @my_cry
 GEMINI_KEY = os.getenv("GEMINI_API_KEY", "")
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "")  # можно задать вручную; иначе бот выберет сам
 GEMINI_API = "https://generativelanguage.googleapis.com/v1beta"
+PREFERRED_MODELS = [m.strip() for m in os.getenv("PREFERRED_MODELS", "gemini-3.6-flash").split(",") if m.strip()]
 GEMINI_TIME_BUDGET = 8 * 60  # не дольше 8 минут на все попытки
 
 FORCE = os.getenv("FORCE", "false").lower() == "true"     # запуск вручную — постить сразу
@@ -104,6 +105,40 @@ def clean_text(raw, limit=300):
     return text[:limit]
 
 
+IMG_RE = re.compile(r"<img[^>]+src=[\"']([^\"']+)", re.I)
+
+
+def image_from_entry(entry):
+    """Ищет картинку новости прямо в RSS."""
+    for key in ("media_content", "media_thumbnail"):
+        for media in entry.get(key) or []:
+            url = media.get("url", "")
+            if url.startswith("http") and media.get("medium", "image") == "image":
+                return url
+    for enc in entry.get("enclosures") or []:
+        if str(enc.get("type", "")).startswith("image") and enc.get("href", "").startswith("http"):
+            return enc["href"]
+    raw = " ".join([entry.get("summary") or ""] + [c.get("value", "") for c in entry.get("content") or []])
+    found = IMG_RE.search(raw)
+    return html.unescape(found.group(1)) if found and found.group(1).startswith("http") else ""
+
+
+def image_from_page(url):
+    """Если в RSS картинки нет — берём главную картинку со страницы статьи (og:image)."""
+    try:
+        page = requests.get(url, headers=HEADERS, timeout=15).text[:300000]
+    except Exception as e:
+        print(f"[!] Не удалось открыть статью для картинки: {e}")
+        return ""
+    for prop in ("og:image", "twitter:image"):
+        for pattern in (rf'<meta[^>]+(?:property|name)=["\']{prop}["\'][^>]+content=["\']([^"\']+)',
+                        rf'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\']{prop}["\']'):
+            found = re.search(pattern, page, re.I)
+            if found and found.group(1).startswith("http"):
+                return html.unescape(found.group(1))
+    return ""
+
+
 def fetch_news():
     now = dt.datetime.now(dt.timezone.utc)
     items = []
@@ -135,6 +170,7 @@ def fetch_news():
                 "title": title,
                 "link": link,
                 "summary": clean_text(entry.get("summary") or entry.get("description")),
+                "image": image_from_entry(entry),
                 "age_h": age_h,
             })
             count += 1
@@ -215,7 +251,13 @@ def list_gemini_models():
         unstable = any(w in name for w in ("preview", "exp"))
         return (unstable, "lite" in name, re.search(r"-\d{3}$", name) is not None, -v)
 
-    names = sorted(set(names), key=rank)[:5]
+    names = sorted(set(names), key=rank)
+    # Модели, которые у нас стабильно отвечают, — в начало очереди
+    for preferred in reversed(PREFERRED_MODELS):
+        if preferred in names:
+            names.remove(preferred)
+            names.insert(0, preferred)
+    names = names[:5]
     if not names:  # если список получить не вышло — пробуем известные имена
         names = ["gemini-flash-latest", "gemini-flash-lite-latest"]
     print(f"[ok] Модели Gemini по порядку: {', '.join(names)}")
@@ -276,13 +318,21 @@ def format_post(choice, item):
     return "\n\n".join(p for p in parts if p)
 
 
-def send_to_telegram(text):
-    r = requests.post(
-        f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendMessage",
-        json={"chat_id": TELEGRAM_CHANNEL, "text": text, "parse_mode": "HTML"},
-        timeout=30,
-    )
-    data = r.json()
+def send_to_telegram(text, image=""):
+    """Картинка статьи показывается НАД текстом; превью-баннер сайта не показывается."""
+    if image:
+        preview = {"url": image, "show_above_text": True, "prefer_large_media": True}
+    else:
+        preview = {"is_disabled": True}
+    payload = {"chat_id": TELEGRAM_CHANNEL, "text": text, "parse_mode": "HTML",
+               "link_preview_options": preview}
+    data = requests.post(f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendMessage",
+                         json=payload, timeout=30).json()
+    if not data.get("ok") and image:
+        print(f"[!] С картинкой не получилось ({data.get('description')}), отправляю без неё")
+        payload["link_preview_options"] = {"is_disabled": True}
+        data = requests.post(f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendMessage",
+                             json=payload, timeout=30).json()
     if not data.get("ok"):
         raise RuntimeError(f"Telegram ответил ошибкой: {data}")
     print("[ok] Пост опубликован в канале")
@@ -337,9 +387,12 @@ def main():
 
     if DRY_RUN:
         print("DRY_RUN: в Telegram не отправляем.")
-        return
 
-    send_to_telegram(text)
+    image = item.get("image") or image_from_page(item["link"])
+    print(f"[ok] Картинка: {image or 'не найдена'}")
+    if DRY_RUN:
+        return
+    send_to_telegram(text, image)
 
     today = dt.datetime.now(TIMEZONE).strftime("%Y-%m-%d")
     related = [items[j] for j in choice.get("related", []) if isinstance(j, int) and 0 <= j < len(items)]
