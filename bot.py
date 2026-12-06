@@ -32,11 +32,9 @@ LANGUAGE = os.getenv("POST_LANGUAGE", "українською мовою")
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
 TELEGRAM_CHANNEL = os.getenv("TELEGRAM_CHANNEL", "")  # например @my_crypto_channel
 GEMINI_KEY = os.getenv("GEMINI_API_KEY", "")
-GEMINI_MODELS = [m for m in [os.getenv("GEMINI_MODEL", "")] if m] + [
-    "gemini-flash-latest",
-    "gemini-2.5-flash",
-    "gemini-2.0-flash",
-]
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "")  # можно задать вручную; иначе бот выберет сам
+GEMINI_API = "https://generativelanguage.googleapis.com/v1beta"
+GEMINI_TIME_BUDGET = 8 * 60  # не дольше 8 минут на все попытки
 
 FORCE = os.getenv("FORCE", "false").lower() == "true"     # запуск вручную — постить сразу
 DRY_RUN = os.getenv("DRY_RUN", "false").lower() == "true"  # не отправлять, только показать
@@ -192,58 +190,74 @@ def build_prompt(items, recent_titles):
 }}"""
 
 
+def list_gemini_models():
+    """Спрашивает у Google, какие модели доступны прямо сейчас, и сортирует их: лучшие — первыми."""
+    if GEMINI_MODEL:
+        return [GEMINI_MODEL]
+    names = []
+    try:
+        r = requests.get(f"{GEMINI_API}/models", params={"key": GEMINI_KEY, "pageSize": 200}, timeout=30)
+        r.raise_for_status()
+        for m in r.json().get("models", []):
+            name = m.get("name", "").replace("models/", "")
+            if "generateContent" not in m.get("supportedGenerationMethods", []):
+                continue
+            if "flash" not in name or any(bad in name for bad in (
+                    "image", "tts", "audio", "live", "embed", "thinking", "learnlm", "robotics", "computer")):
+                continue
+            names.append(name)
+    except Exception as e:
+        print(f"[!] Не удалось получить список моделей Gemini: {e}")
+
+    def rank(name):
+        version = re.search(r"gemini-(\d+(?:\.\d+)?)", name)
+        v = float(version.group(1)) if version else (50.0 if "latest" in name else 0.0)
+        unstable = any(w in name for w in ("preview", "exp"))
+        return (unstable, "lite" in name, re.search(r"-\d{3}$", name) is not None, -v)
+
+    names = sorted(set(names), key=rank)[:5]
+    if not names:  # если список получить не вышло — пробуем известные имена
+        names = ["gemini-flash-latest", "gemini-flash-lite-latest"]
+    print(f"[ok] Модели Gemini по порядку: {', '.join(names)}")
+    return names
+
+
 def ask_gemini(prompt):
+    """Пробует модели по очереди; при перегрузке Google ждёт и повторяет."""
+    models = list_gemini_models()
+    body = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"temperature": 0.6, "responseMimeType": "application/json"},
+    }
+    deadline = time.time() + GEMINI_TIME_BUDGET
     last_error = None
-    for model in GEMINI_MODELS:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        body = {
-            "contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {"temperature": 0.6, "responseMimeType": "application/json"},
-        }
-        for attempt in range(2):
+    for round_no in range(1, 5):
+        for model in list(models):
+            if time.time() > deadline:
+                raise RuntimeError(f"Gemini не ответил вовремя: {last_error}")
             try:
-                r = requests.post(url, params={"key": GEMINI_KEY}, json=body, timeout=90)
-                if r.status_code in (404, 400) and "not found" in r.text.lower():
+                r = requests.post(f"{GEMINI_API}/models/{model}:generateContent",
+                                  params={"key": GEMINI_KEY}, json=body, timeout=60)
+                if r.status_code == 404:
+                    models.remove(model)
                     raise LookupError(f"модель {model} недоступна")
                 r.raise_for_status()
                 text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
                 text = re.sub(r"^```(?:json)?|```$", "", text.strip()).strip()
+                result = json.loads(text)
+                if not str(result.get("news") or "").strip():
+                    raise ValueError("в ответе нет текста новости")
                 print(f"[ok] Gemini ({model}) ответил")
-                return json.loads(text)
-            except LookupError as e:
-                last_error = e
-                break  # пробуем следующую модель
+                return result
             except Exception as e:
                 last_error = e
-                print(f"[!] Gemini {model}, попытка {attempt + 1}: {e}")
-                time.sleep(5)
+                print(f"[!] Gemini {model}, круг {round_no}: {e}")
+        if not models:
+            break
+        pause = 20 + 10 * round_no
+        print(f"[..] Google перегружен — ждём {pause} сек и пробуем снова")
+        time.sleep(pause)
     raise RuntimeError(f"Gemini не ответил: {last_error}")
-
-
-# ----------------------------- ЗАПАСНОЙ ВАРИАНТ -----------------------------
-
-STOP = set("the a an of to in on for and or with as at by is are be from after over new its it this that "
-           "says said will could may has have how why what crypto price news".split())
-
-
-def keywords(title):
-    return {w for w in re.findall(r"[a-zа-яіїєґ0-9]+", title.lower()) if len(w) > 2 and w not in STOP}
-
-
-def fallback_pick(items):
-    """Без ИИ: берём новость, похожую на которую пишут больше всего разных сайтов."""
-    best, best_score, best_related = 0, -1, []
-    for i, it in enumerate(items):
-        kw = keywords(it["title"])
-        related = [j for j, other in enumerate(items)
-                   if j != i and len(kw & keywords(other["title"])) >= 2]
-        sources = {items[j]["source"] for j in related} | {it["source"]}
-        score = len(sources) * 10 - (it["age_h"] or 0)
-        if score > best_score:
-            best, best_score, best_related = i, score, related
-    it = items[best]
-    return {"index": best, "related": best_related, "emoji": "📰",
-            "headline": it["title"], "body": it["summary"], "hashtags": ["#crypto"]}
 
 
 # ----------------------------- TELEGRAM -----------------------------
@@ -253,7 +267,7 @@ def format_post(choice, item):
     tags = " ".join(t if str(t).startswith("#") else f"#{t}" for t in choice.get("hashtags", [])[:3])
     parts = [
         f"{esc(choice.get('emoji') or '📰')} <b>{esc(choice.get('headline'))}</b>",
-        esc(choice.get("news") or choice.get("body")),
+        esc(choice.get("news")),
         f"💬 {esc(choice.get('discussion'))}" if str(choice.get("discussion") or "").strip() else "",
         f'🔗 <a href="{html.escape(item["link"], quote=True)}">Джерело: {esc(item["source"])}</a>',
     ]
@@ -306,17 +320,16 @@ def main():
 
     recent_titles = [p["headline"] for p in state["posted"] if p.get("headline")][-15:]
 
-    choice = None
-    if GEMINI_KEY:
-        try:
-            choice = ask_gemini(build_prompt(items, recent_titles))
-            if not isinstance(choice.get("index"), int) or not 0 <= choice["index"] < len(items):
-                raise ValueError(f"неверный номер новости: {choice.get('index')}")
-        except Exception as e:
-            print(f"[!] Не получилось с ИИ, беру запасной вариант: {e}")
-            choice = None
-    if choice is None:
-        choice = fallback_pick(items)
+    if not GEMINI_KEY:
+        sys.exit("Не задан GEMINI_API_KEY")
+    try:
+        choice = ask_gemini(build_prompt(items, recent_titles))
+        if not isinstance(choice.get("index"), int) or not 0 <= choice["index"] < len(items):
+            raise ValueError(f"неверный номер новости: {choice.get('index')}")
+    except Exception as e:
+        # Без ИИ не публикуем (иначе пост вышел бы на английском) — ждём следующего раза.
+        print(f"[!] ИИ не ответил, этот пост пропускаем: {e}")
+        return
 
     item = items[choice["index"]]
     text = format_post(choice, item)
