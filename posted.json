@@ -94,6 +94,24 @@
       "date": "2026-12-06",
       "link": "https://www.newsbtc.com/bitcoin-news/robert-kiyosaki-sells-crypto-ai-fears/",
       "headline": ""
+    },
+    {
+      "date": "2026-12-07",
+      "link": "https://incrypted.com/bytkoyn-probyl-48-000-kurs-vyros-na-20-ot-lokalnoho-dna/",
+      "headline": "Биткоїн відновився вище $48 000 після відскоку від локального дна",
+      "source_title": "Биткоин пробил $48 000: курс вырос на 20% от локального дна"
+    },
+    {
+      "date": "2026-12-07",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
+      "headline": "",
+      "source_title": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000"
+    },
+    {
+      "date": "2026-12-07",
+      "link": "https://thedefiant.io/news/markets/bitcoin-rebounds-above-47-000-ether-rises-nearly-17",
+      "headline": "",
+      "source_title": "Bitcoin Rebounds Above $47,000, Ether Rises Nearly 17%"
     }
   ],
   "slots": [
@@ -102,6 +120,7 @@
     "2026-12-06 17:00 manual",
     "2026-12-06 17:05 manual",
     "2026-12-06 17:10 manual",
-    "2026-12-06 17:26 manual"
+    "2026-12-06 17:26 manual",
+    "2026-12-07 09:25 manual"
   ]
 }
