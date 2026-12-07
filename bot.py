@@ -45,7 +45,7 @@ UKRAINE_TIMES = _times("UKRAINE_TIMES", "12:00")
 LIVELY_TIMES = _times("LIVELY_TIMES", "10:30,13:30,15:00,18:00,19:30")
 SUMMARY_TIMES = _times("SUMMARY_TIMES", "21:30")
 MANUAL_STYLE = os.getenv("POST_STYLE", "news")  # для ручного запуска: news, lively или summary
-SLOT_WINDOW_MIN = 55  # GitHub иногда запускает с опозданием — допускаем до 55 минут
+SLOT_WINDOW_MIN = 90  # GitHub часто опаздывает — пост выходит, если опоздание до 1,5 часа (берётся самый поздний слот)
 LANGUAGE = os.getenv("POST_LANGUAGE", "українською мовою")
 
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")

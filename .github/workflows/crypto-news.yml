@@ -7,12 +7,12 @@ on:
     # Два запуска на каждый слот — чтобы работало и зимой, и летом (переход на летнее время).
     - cron: "3 7,8,10,11,13,14,16,17,19,20 * * *"
     - cron: "33 8,9,11,12,14,15,17,18,19,20 * * *"
-  workflow_dispatch:   # кнопка «Run workflow» — опубликовать пост прямо сейчас
+  workflow_dispatch:   # кнопка «Run workflow»; style=auto — «будильник» cron-job.org: постит по расписанию, как schedule
     inputs:
       style:
         description: "Вид поста"
         type: choice
-        options: [news, ukraine, lively, summary]
+        options: [auto, news, ukraine, lively, summary]
         default: news
       dry_run:
         description: "Пробный запуск: показать пост в логе, в канал НЕ публиковать"
@@ -44,7 +44,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          FORCE: ${{ github.event_name == 'workflow_dispatch' }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.style != 'auto' }}
           DRY_RUN: ${{ inputs.dry_run || false }}
           PYTHONUNBUFFERED: "1"
           POST_STYLE: ${{ inputs.style || 'news' }}
