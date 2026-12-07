@@ -130,6 +130,42 @@
       "link": "https://thedefiant.io/news/security/binance-moves-340-526-btc-to-limit-quantum-exposure",
       "headline": "",
       "source_title": "Binance Moves 340,526 BTC to Limit Quantum Exposure"
+    },
+    {
+      "date": "2026-12-07",
+      "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
+      "headline": "Злиття Tesla та SpaceX скасовано, а біткоїни залишилися 🚀",
+      "source_title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?"
+    },
+    {
+      "date": "2026-12-07",
+      "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse"
+    },
+    {
+      "date": "2026-12-07",
+      "link": "https://bitcoinmagazine.com/news/tesla-tsla-calls-off-spacex-spcx-merger",
+      "headline": "",
+      "source_title": "Tesla (TSLA) Calls Off SpaceX (SPCX) Merger as Musk Spends Weekend Defending Bitcoin"
+    },
+    {
+      "date": "2026-12-07",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
+      "headline": "",
+      "source_title": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end"
+    },
+    {
+      "date": "2026-12-07",
+      "link": "https://forklog.com/news/tesla-i-spacex-prekratili-peregovory-ob-obedinenii",
+      "headline": "",
+      "source_title": "Tesla и SpaceX прекратили переговоры об объединении"
+    },
+    {
+      "date": "2026-12-07",
+      "link": "https://thedefiant.io/frontier/technology/tesla-and-spacex-end-merger-talks-without-an-agreement",
+      "headline": "",
+      "source_title": "Tesla and SpaceX End Merger Talks Without an Agreement"
     }
   ],
   "slots": [
@@ -141,6 +177,7 @@
     "2026-12-06 17:26 manual",
     "2026-12-07 09:25 manual",
     "2026-12-07 09:00",
-    "2026-12-07 13:30"
+    "2026-12-07 13:30",
+    "2026-12-07 19:30"
   ]
 }
