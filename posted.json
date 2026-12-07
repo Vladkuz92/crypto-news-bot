@@ -112,6 +112,24 @@
       "link": "https://thedefiant.io/news/markets/bitcoin-rebounds-above-47-000-ether-rises-nearly-17",
       "headline": "",
       "source_title": "Bitcoin Rebounds Above $47,000, Ether Rises Nearly 17%"
+    },
+    {
+      "date": "2026-12-07",
+      "link": "https://www.newsbtc.com/bitcoin-news/binance-bitcoin-quantum-risk/",
+      "headline": "Binance ховає $15,8 мільярда від квантових комп'ютерів 🤖",
+      "source_title": "Binance Moves $15.8 Billion in Bitcoin. How Real Is the Quantum Threat?"
+    },
+    {
+      "date": "2026-12-07",
+      "link": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M"
+    },
+    {
+      "date": "2026-12-07",
+      "link": "https://thedefiant.io/news/security/binance-moves-340-526-btc-to-limit-quantum-exposure",
+      "headline": "",
+      "source_title": "Binance Moves 340,526 BTC to Limit Quantum Exposure"
     }
   ],
   "slots": [
@@ -122,6 +140,7 @@
     "2026-12-06 17:10 manual",
     "2026-12-06 17:26 manual",
     "2026-12-07 09:25 manual",
-    "2026-12-07 09:00"
+    "2026-12-07 09:00",
+    "2026-12-07 13:30"
   ]
 }
