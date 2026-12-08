@@ -208,6 +208,54 @@
       "link": "https://thedefiant.io/news/cefi/strategy-sells-common-stock-to-fund-293m-strc-buyback",
       "headline": "",
       "source_title": "Strategy Sells Common Stock to Fund $293M STRC Buyback"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://forklog.com/news/blackrock-strategy-i-coinbase-profinansiruyut-postkvantovyj-perehod-bitkoina",
+      "headline": "BlackRock та Coinbase підтримали постквантовий захист Біткоїна",
+      "source_title": "BlackRock, Strategy и Coinbase профинансируют переход биткоина на постквантовую криптографию"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://forklog.com/news/razrabotchiki-bitkoina-predstavili-plan-postkvantovogo-obnovleniya-seti",
+      "headline": "",
+      "source_title": "Разработчики биткоина представили план постквантового обновления сети"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://cryptoslate.com/bitcoins-quantum-security-push-moves-from-developer-proposals-to-wall-streets-infrastructure/",
+      "headline": "",
+      "source_title": "Bitcoin’s quantum security push moves from developer proposals to Wall Street’s infrastructure"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
+      "headline": "",
+      "source_title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
+      "headline": "",
+      "source_title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://thedefiant.io/news/security/bitcoin-developers-unveil-post-quantum-upgrade-design",
+      "headline": "",
+      "source_title": "Bitcoin Developers Unveil Post-Quantum Upgrade Design"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks"
     }
   ],
   "slots": [
@@ -222,6 +270,7 @@
     "2026-12-07 13:30",
     "2026-12-07 19:30",
     "2026-12-07 21:00",
-    "2026-12-07 21:30"
+    "2026-12-07 21:30",
+    "2026-12-08 09:00"
   ]
 }
