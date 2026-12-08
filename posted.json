@@ -346,6 +346,36 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
       "headline": "SEC раптово втратила інтерес до проєкту Трампа 🪄",
       "source_title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+      "headline": "SEC запропонувала нові правила кастодіального зберігання криптоактивів для брокерів",
+      "source_title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://bitcoinist.com/sec-crypto-rules-broker-dealers/",
+      "headline": "",
+      "source_title": "SEC Crypto Rules Set to Change How Wall Street Safeguards Your Bitcoin"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://thedefiant.io/converge/regulation/sec-proposes-crypto-custody-rules-for-broker-dealers",
+      "headline": "",
+      "source_title": "SEC Proposes Crypto Custody Rules for Broker-Dealers"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers",
+      "headline": "",
+      "source_title": "SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks"
     }
   ],
   "slots": [
@@ -368,6 +398,7 @@
     "2026-12-08 15:00",
     "2026-12-08 16:30",
     "2026-12-08 18:00",
-    "2026-12-08 19:30"
+    "2026-12-08 19:30",
+    "2026-12-08 21:00"
   ]
 }
