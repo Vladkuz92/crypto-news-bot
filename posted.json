@@ -328,6 +328,18 @@
       "link": "https://thedefiant.io/news/defi/ethena-says-planned-tether-deal-includes-token-option",
       "headline": "",
       "source_title": "Ethena Says Planned Tether Deal Includes Token Option"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://forklog.com/news/yuga-labs-perezapustit-apechain-posle-vzloma-blokchejna-pochti-na-10-mln",
+      "headline": "OpenAI рятує ApeChain після злому на $10 мільйонів 🤖",
+      "source_title": "Yuga Labs перезапустит ApeChain после взлома блокчейна почти на $10 млн"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks"
     }
   ],
   "slots": [
@@ -348,6 +360,7 @@
     "2026-12-08 12:00",
     "2026-12-08 13:30",
     "2026-12-08 15:00",
-    "2026-12-08 16:30"
+    "2026-12-08 16:30",
+    "2026-12-08 18:00"
   ]
 }
