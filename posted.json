@@ -304,6 +304,30 @@
       "link": "https://forklog.com/hakery-poluchili-dannye-pokupatelej-bitkey-cherez-servis-dostavki",
       "headline": "",
       "source_title": "Хакеры получили данные покупателей Bitkey через сервис доставки"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://incrypted.com/tether-obyavyla-ob-ynvestytsyyakh-v-ethena-labs-token-ena-vyros-na-8/",
+      "headline": "Tether інвестує в Ethena Labs: токен ENA зріс на 8%",
+      "source_title": "Tether объявила об инвестициях в Ethena Labs: токен ENA вырос на 8%"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://forklog.com/tether-namerena-investirovat-v-ethena-labs",
+      "headline": "",
+      "source_title": "Tether намерена инвестировать в Ethena Labs"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+      "headline": "",
+      "source_title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://thedefiant.io/news/defi/ethena-says-planned-tether-deal-includes-token-option",
+      "headline": "",
+      "source_title": "Ethena Says Planned Tether Deal Includes Token Option"
     }
   ],
   "slots": [
@@ -323,6 +347,7 @@
     "2026-12-08 10:30",
     "2026-12-08 12:00",
     "2026-12-08 13:30",
-    "2026-12-08 15:00"
+    "2026-12-08 15:00",
+    "2026-12-08 16:30"
   ]
 }
