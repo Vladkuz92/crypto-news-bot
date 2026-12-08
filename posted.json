@@ -286,6 +286,24 @@
       "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252",
+      "headline": "Купив біткоїн-гаманець — тримай витік пошти 📦",
+      "source_title": "Block’s Bitkey says attacker accessed 8,708 customer email addresses through AfterShip APIs"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
+      "headline": "",
+      "source_title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach"
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://forklog.com/hakery-poluchili-dannye-pokupatelej-bitkey-cherez-servis-dostavki",
+      "headline": "",
+      "source_title": "Хакеры получили данные покупателей Bitkey через сервис доставки"
     }
   ],
   "slots": [
@@ -304,6 +322,7 @@
     "2026-12-08 09:00",
     "2026-12-08 10:30",
     "2026-12-08 12:00",
-    "2026-12-08 13:30"
+    "2026-12-08 13:30",
+    "2026-12-08 15:00"
   ]
 }
