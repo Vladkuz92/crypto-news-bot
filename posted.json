@@ -484,6 +484,30 @@
       "link": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665",
       "headline": "Binance закрила дірку, через яку всі бачили ваші угоди 🙈",
       "source_title": "Binance patches security flaw that let outsiders see users’ trades and positions in real time"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points",
+      "headline": "ФРС США підвищила ставку до 4,25%: Bitcoin опустився нижче $50 000",
+      "source_title": "Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://thedefiant.io/frontier/ai/warsh-says-super-intelligence-is-shaping-the-us-economy",
+      "headline": "",
+      "source_title": "Warsh Says ‘Super Intelligence’ Is Shaping the US Economy"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+      "headline": "",
+      "source_title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Fed raises rates by 25 basis points, projects further hikes in 2027"
     }
   ],
   "slots": [
@@ -515,6 +539,7 @@
     "2026-12-09 15:00",
     "2026-12-09 16:30",
     "2026-12-09 18:00",
-    "2026-12-09 19:30"
+    "2026-12-09 19:30",
+    "2026-12-09 21:00"
   ]
 }
