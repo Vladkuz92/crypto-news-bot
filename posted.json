@@ -406,6 +406,12 @@
       "link": "https://thedefiant.io/converge/cefi/gamestop-reports-no-bitcoin-at-end-of-third-quarter",
       "headline": "",
       "source_title": "GameStop Reports No Bitcoin at End of Third Quarter"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+      "headline": "«Заткніться вже»: криптоспільнота розпекла очільника Cloudflare 🤫",
+      "source_title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning"
     }
   ],
   "slots": [
@@ -431,6 +437,7 @@
     "2026-12-08 19:30",
     "2026-12-08 21:00",
     "2026-12-08 21:30",
-    "2026-12-09 09:00"
+    "2026-12-09 09:00",
+    "2026-12-09 10:30"
   ]
 }
