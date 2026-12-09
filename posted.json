@@ -424,6 +424,42 @@
       "link": "https://incrypted.com/vo-frantsyy-predlozhyly-sazhat-v-tjurmu-na-srok-do-5-let-za-yspolzovanye-mykserov/",
       "headline": "Франція пропонує до 5 років в'язниці за використання криптоміксерів 🇫🇷",
       "source_title": "Во Франции предложили сажать в тюрьму на срок до 5 лет за использование миксеров"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://forklog.com/news/issledovateli-google-smodelirovali-kvantovuyu-ataku-na-klyuchi-bitkoina-za-21-sekundu",
+      "headline": "Дослідники Google смоделювали квантову атаку на ключі Біткоїна за 21 секунду",
+      "source_title": "Исследователи Google смоделировали квантовую атаку на ключи биткоина за 21 секунду"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://incrypted.com/google-quantum-ai-otsenyla-vozmozhnost-kvantovoy-ataky-na-bytkoyn-za-21-sekundu/",
+      "headline": "",
+      "source_title": "Google Quantum AI оценила возможность квантовой атаки на биткоин за 21 секунду"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://bitcoinmagazine.com/news/google-researchers-estimate-13-quantum",
+      "headline": "",
+      "source_title": "Google Researchers Say Cracking a Bitcoin Key in 21 Seconds Would Take 13 Quantum Computers That Don’t Exist Yet"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://bitcoinist.com/bitcoin-quantum-threat-21-seconds/",
+      "headline": "",
+      "source_title": "Bitcoin Quantum Threat: Future Machines Could Crack Keys in 21 Seconds"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://thedefiant.io/news/security/bitcoin-group-sees-no-immediate-threat-in-quantum-study",
+      "headline": "",
+      "source_title": "Bitcoin Group Sees No Immediate Threat in Quantum Study"
     }
   ],
   "slots": [
@@ -452,6 +488,7 @@
     "2026-12-09 09:00",
     "2026-12-09 10:30",
     "2026-12-09 12:00",
-    "2026-12-09 15:00"
+    "2026-12-09 15:00",
+    "2026-12-09 16:30"
   ]
 }
