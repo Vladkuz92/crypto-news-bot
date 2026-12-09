@@ -478,6 +478,12 @@
       "link": "https://forklog.com/v-ssha-predlozhili-zakryt-voennym-rynki-predskazanij",
       "headline": "",
       "source_title": "В США предложили закрыть военным рынки предсказаний"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665",
+      "headline": "Binance закрила дірку, через яку всі бачили ваші угоди 🙈",
+      "source_title": "Binance patches security flaw that let outsiders see users’ trades and positions in real time"
     }
   ],
   "slots": [
@@ -508,6 +514,7 @@
     "2026-12-09 12:00",
     "2026-12-09 15:00",
     "2026-12-09 16:30",
-    "2026-12-09 18:00"
+    "2026-12-09 18:00",
+    "2026-12-09 19:30"
   ]
 }
