@@ -460,6 +460,24 @@
       "link": "https://thedefiant.io/news/security/bitcoin-group-sees-no-immediate-threat-in-quantum-study",
       "headline": "",
       "source_title": "Bitcoin Group Sees No Immediate Threat in Quantum Study"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
+      "headline": "Військовим у США закривають доступ до інсайдів на ринках передбачень 🎯",
+      "source_title": "Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://incrypted.com/v-ssha-predlozhyly-zapretyt-voennym-ynsajderskye-stavky-na-rynkah-predskazanyj/",
+      "headline": "",
+      "source_title": "В США предложили запретить военным инсайдерские ставки на рынках предсказаний"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://forklog.com/v-ssha-predlozhili-zakryt-voennym-rynki-predskazanij",
+      "headline": "",
+      "source_title": "В США предложили закрыть военным рынки предсказаний"
     }
   ],
   "slots": [
@@ -489,6 +507,7 @@
     "2026-12-09 10:30",
     "2026-12-09 12:00",
     "2026-12-09 15:00",
-    "2026-12-09 16:30"
+    "2026-12-09 16:30",
+    "2026-12-09 18:00"
   ]
 }
