@@ -508,6 +508,24 @@
       "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "Fed raises rates by 25 basis points, projects further hikes in 2027"
+    },
+    {
+      "date": "2026-12-10",
+      "link": "https://forklog.com/news/es-soglasoval-sozdanie-tsifrovogo-evro-lagard-nazvala-ego-luchshe-stejblkoinov",
+      "headline": "ЄС узгодив створення цифрового євро: деталі та терміни",
+      "source_title": "ЕС согласовал создание цифрового евро. Лагард назвала его лучше стейблкоинов"
+    },
+    {
+      "date": "2026-12-10",
+      "link": "https://thedefiant.io/converge/regulation/eu-reaches-deal-on-digital-euro-and-cash-safeguards",
+      "headline": "",
+      "source_title": "EU Reaches Deal on Digital Euro and Cash Safeguards"
+    },
+    {
+      "date": "2026-12-10",
+      "link": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance"
     }
   ],
   "slots": [
@@ -541,6 +559,7 @@
     "2026-12-09 18:00",
     "2026-12-09 19:30",
     "2026-12-09 21:00",
-    "2026-12-09 21:30"
+    "2026-12-09 21:30",
+    "2026-12-10 09:00"
   ]
 }
