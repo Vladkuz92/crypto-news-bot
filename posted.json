@@ -526,6 +526,18 @@
       "link": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance"
+    },
+    {
+      "date": "2026-12-10",
+      "link": "https://forklog.com/materinskaya-kompaniya-kraken-prisoedinilas-k-ukrainskoj-kriptoassotsiatsii",
+      "headline": "Материнська компанія Kraken приєдналася до асоціації «Віртуальні активи України»",
+      "source_title": "Материнская компания Kraken присоединилась к украинской криптоассоциации"
+    },
+    {
+      "date": "2026-12-10",
+      "link": "https://incrypted.com/materynskaya-kompanyya-kraken-prysoedynylas-k-assotsyatsyy-vyrtualnye-aktyvy-ukrayny/",
+      "headline": "",
+      "source_title": "Материнская компания Kraken присоединилась к ассоциации «Виртуальные активы Украины»"
     }
   ],
   "slots": [
@@ -560,6 +572,7 @@
     "2026-12-09 19:30",
     "2026-12-09 21:00",
     "2026-12-09 21:30",
-    "2026-12-10 09:00"
+    "2026-12-10 09:00",
+    "2026-12-10 12:00"
   ]
 }
