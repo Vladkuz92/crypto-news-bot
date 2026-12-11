@@ -634,6 +634,18 @@
       "link": "https://forklog.com/news/investitsii-sbi-v-xrp-kaznachejstvo-evernorth-obestsenilis-na-111-mln",
       "headline": "",
       "source_title": "Инвестиции SBI в XRP-казначейство Evernorth обесценились на $111 млн"
+    },
+    {
+      "date": "2026-12-11",
+      "link": "https://thedefiant.io/news/blockchains/ethereum-s-staking-exit-queue-tops-1-5-million-eth",
+      "headline": "Хтось забув вимкнути світло в стейкінгу Ethereum 🚪",
+      "source_title": "Ethereum’s Staking Exit Queue Tops 1.5 Million ETH"
+    },
+    {
+      "date": "2026-12-11",
+      "link": "https://www.newsbtc.com/altcoin-news/ethereum-staking-exit-queue/",
+      "headline": "",
+      "source_title": "Ethereum Staking: 1.5 Million ETH Is Now Waiting to Exit"
     }
   ],
   "slots": [
@@ -676,6 +688,7 @@
     "2026-12-11 13:30",
     "2026-12-11 15:00",
     "2026-12-11 16:30",
-    "2026-12-11 18:00"
+    "2026-12-11 18:00",
+    "2026-12-11 19:30"
   ]
 }
