@@ -592,6 +592,12 @@
       "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "Ledger users urged to update devices over Bitcoin Taproot flaw"
+    },
+    {
+      "date": "2026-12-11",
+      "link": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+      "headline": "Хтось згадав пароль після 10 років сплячки 😴",
+      "source_title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years"
     }
   ],
   "slots": [
@@ -630,6 +636,7 @@
     "2026-12-10 12:00",
     "2026-12-10 21:30",
     "2026-12-11 09:00",
-    "2026-12-11 10:30"
+    "2026-12-11 10:30",
+    "2026-12-11 13:30"
   ]
 }
