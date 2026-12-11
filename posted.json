@@ -598,6 +598,12 @@
       "link": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
       "headline": "Хтось згадав пароль після 10 років сплячки 😴",
       "source_title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years"
+    },
+    {
+      "date": "2026-12-11",
+      "link": "https://forklog.com/news/hakery-vzlomali-nestle-i-potrebovali-80-mln-v-bitkoine-ili-monero",
+      "headline": "Хакери вимагають у Nestle $80 млн у біткоїні чи Monero 🍫",
+      "source_title": "Хакеры взломали Nestle и потребовали $80 млн в биткоине или Monero"
     }
   ],
   "slots": [
@@ -637,6 +643,7 @@
     "2026-12-10 21:30",
     "2026-12-11 09:00",
     "2026-12-11 10:30",
-    "2026-12-11 13:30"
+    "2026-12-11 13:30",
+    "2026-12-11 15:00"
   ]
 }
