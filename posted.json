@@ -622,6 +622,18 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
       "headline": "",
       "source_title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins"
+    },
+    {
+      "date": "2026-12-11",
+      "link": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+      "headline": "Японські гіганти теж уміють «купувати на хаях» 📉",
+      "source_title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value"
+    },
+    {
+      "date": "2026-12-11",
+      "link": "https://forklog.com/news/investitsii-sbi-v-xrp-kaznachejstvo-evernorth-obestsenilis-na-111-mln",
+      "headline": "",
+      "source_title": "Инвестиции SBI в XRP-казначейство Evernorth обесценились на $111 млн"
     }
   ],
   "slots": [
@@ -663,6 +675,7 @@
     "2026-12-11 10:30",
     "2026-12-11 13:30",
     "2026-12-11 15:00",
-    "2026-12-11 16:30"
+    "2026-12-11 16:30",
+    "2026-12-11 18:00"
   ]
 }
