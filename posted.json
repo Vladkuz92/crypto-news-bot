@@ -604,6 +604,24 @@
       "link": "https://forklog.com/news/hakery-vzlomali-nestle-i-potrebovali-80-mln-v-bitkoine-ili-monero",
       "headline": "Хакери вимагають у Nestle $80 млн у біткоїні чи Monero 🍫",
       "source_title": "Хакеры взломали Nestle и потребовали $80 млн в биткоине или Monero"
+    },
+    {
+      "date": "2026-12-11",
+      "link": "https://forklog.com/news/fdic-utverdila-pravila-vypuska-stejblkoinov-dochernimi-kompaniyami-bankov",
+      "headline": "FDIC затвердила правила випуску стейблкоїнів для дочірніх структур банків",
+      "source_title": "FDIC утвердила правила выпуска стейблкоинов дочерними компаниями банков"
+    },
+    {
+      "date": "2026-12-11",
+      "link": "https://cryptoslate.com/the-genius-act-has-opened-an-unexpected-opportunity-for-banks-issuing-stablecoins/",
+      "headline": "",
+      "source_title": "The GENIUS Act has opened an unexpected opportunity for banks issuing stablecoins"
+    },
+    {
+      "date": "2026-12-11",
+      "link": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+      "headline": "",
+      "source_title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins"
     }
   ],
   "slots": [
@@ -644,6 +662,7 @@
     "2026-12-11 09:00",
     "2026-12-11 10:30",
     "2026-12-11 13:30",
-    "2026-12-11 15:00"
+    "2026-12-11 15:00",
+    "2026-12-11 16:30"
   ]
 }
