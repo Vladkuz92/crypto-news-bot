@@ -646,6 +646,24 @@
       "link": "https://www.newsbtc.com/altcoin-news/ethereum-staking-exit-queue/",
       "headline": "",
       "source_title": "Ethereum Staking: 1.5 Million ETH Is Now Waiting to Exit"
+    },
+    {
+      "date": "2026-12-11",
+      "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+      "headline": "Goldman Sachs відкликає заявку на запуск Bitcoin Premium Income ETF",
+      "source_title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition"
+    },
+    {
+      "date": "2026-12-11",
+      "link": "https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin",
+      "headline": "",
+      "source_title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch"
+    },
+    {
+      "date": "2026-12-11",
+      "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook"
     }
   ],
   "slots": [
@@ -689,6 +707,7 @@
     "2026-12-11 15:00",
     "2026-12-11 16:30",
     "2026-12-11 18:00",
-    "2026-12-11 19:30"
+    "2026-12-11 19:30",
+    "2026-12-11 21:00"
   ]
 }
