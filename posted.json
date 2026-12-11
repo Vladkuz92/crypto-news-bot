@@ -538,6 +538,24 @@
       "link": "https://incrypted.com/materynskaya-kompanyya-kraken-prysoedynylas-k-assotsyatsyy-vyrtualnye-aktyvy-ukrayny/",
       "headline": "",
       "source_title": "Материнская компания Kraken присоединилась к ассоциации «Виртуальные активы Украины»"
+    },
+    {
+      "date": "2026-12-11",
+      "link": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+      "headline": "Суд у Вашингтоні визнав стейкінг Coinbase не цінним папером",
+      "source_title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle"
+    },
+    {
+      "date": "2026-12-11",
+      "link": "https://thedefiant.io/news/regulation/washington-judge-rules-for-coinbase-in-staking-case",
+      "headline": "",
+      "source_title": "Washington Judge Rules for Coinbase in Staking Case"
+    },
+    {
+      "date": "2026-12-11",
+      "link": "https://www.newsbtc.com/crypto-news/coinbase-staking-washington-ruling/",
+      "headline": "",
+      "source_title": "Coinbase Claims Major Legal Victory in 3-Year Crypto Staking Fight"
     }
   ],
   "slots": [
@@ -574,6 +592,7 @@
     "2026-12-09 21:30",
     "2026-12-10 09:00",
     "2026-12-10 12:00",
-    "2026-12-10 21:30"
+    "2026-12-10 21:30",
+    "2026-12-11 09:00"
   ]
 }
