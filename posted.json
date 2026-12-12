@@ -664,6 +664,18 @@
       "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook"
+    },
+    {
+      "date": "2026-12-12",
+      "link": "https://thedefiant.io/news/hacks/hylo-offers-10-bounty-to-recover-funds-from-exploit",
+      "headline": "Протокол Hylo зазнав атаки на $5,19 млн та пропонує 10% винагороди хакеру",
+      "source_title": "Hylo Offers 10% Bounty to Recover Funds From Exploit"
+    },
+    {
+      "date": "2026-12-12",
+      "link": "https://thedefiant.io/news/hacks/hyusd-falls-to-84-cents-after-hylo-announces-emergency-pause",
+      "headline": "",
+      "source_title": "hyUSD Falls to 84 Cents After Hylo Announces Emergency Pause"
     }
   ],
   "slots": [
@@ -709,6 +721,7 @@
     "2026-12-11 18:00",
     "2026-12-11 19:30",
     "2026-12-11 21:00",
-    "2026-12-11 21:30"
+    "2026-12-11 21:30",
+    "2026-12-12 09:00"
   ]
 }
