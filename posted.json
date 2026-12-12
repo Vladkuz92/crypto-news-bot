@@ -694,6 +694,12 @@
       "link": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
       "headline": "",
       "source_title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff"
+    },
+    {
+      "date": "2026-12-12",
+      "link": "https://thedefiant.io/news/defi/metamask-to-end-validator-and-pooled-staking-jan-31",
+      "headline": "Лисичка передумала: MetaMask згортає стейкінг 🦊",
+      "source_title": "MetaMask to End Validator and Pooled Staking Jan. 31"
     }
   ],
   "slots": [
@@ -742,6 +748,7 @@
     "2026-12-11 21:30",
     "2026-12-12 09:00",
     "2026-12-12 10:30",
-    "2026-12-12 12:00"
+    "2026-12-12 12:00",
+    "2026-12-12 13:30"
   ]
 }
