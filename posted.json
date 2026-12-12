@@ -718,6 +718,12 @@
       "link": "https://thedefiant.io/news/people/ton-core-leaders-and-foundation-vp-to-step-away",
       "headline": "Керівники TON Core та віцепрезидент Foundation залишають посади",
       "source_title": "TON Core Leaders and Foundation VP to Step Away"
+    },
+    {
+      "date": "2026-12-12",
+      "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "Штучний інтелект обере крипту замість фіату? 🤖",
+      "source_title": "Coinbase chief Armstrong says crypto will become preferred currency of AI"
     }
   ],
   "slots": [
@@ -769,6 +775,7 @@
     "2026-12-12 12:00",
     "2026-12-12 13:30",
     "2026-12-12 15:00",
-    "2026-12-12 16:30"
+    "2026-12-12 16:30",
+    "2026-12-12 18:00"
   ]
 }
