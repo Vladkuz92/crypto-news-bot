@@ -724,6 +724,12 @@
       "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "Штучний інтелект обере крипту замість фіату? 🤖",
       "source_title": "Coinbase chief Armstrong says crypto will become preferred currency of AI"
+    },
+    {
+      "date": "2026-12-12",
+      "link": "https://thedefiant.io/news/cefi/crypto-app-bamboo-freezes-withdrawals-as-administrators-step-in",
+      "headline": "Ще один крипто-сервіс сказав «па-па» виведенням коштів 🥶",
+      "source_title": "Crypto App Bamboo Freezes Withdrawals as Administrators Step In"
     }
   ],
   "slots": [
@@ -776,6 +782,7 @@
     "2026-12-12 13:30",
     "2026-12-12 15:00",
     "2026-12-12 16:30",
-    "2026-12-12 18:00"
+    "2026-12-12 18:00",
+    "2026-12-12 19:30"
   ]
 }
