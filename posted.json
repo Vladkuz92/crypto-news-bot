@@ -730,6 +730,12 @@
       "link": "https://thedefiant.io/news/cefi/crypto-app-bamboo-freezes-withdrawals-as-administrators-step-in",
       "headline": "Ще один крипто-сервіс сказав «па-па» виведенням коштів 🥶",
       "source_title": "Crypto App Bamboo Freezes Withdrawals as Administrators Step In"
+    },
+    {
+      "date": "2026-12-12",
+      "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+      "headline": "Bitcoin-ETF перервали шеститижневу серію відтоків із припливом у $571 млн",
+      "source_title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses"
     }
   ],
   "slots": [
@@ -783,6 +789,7 @@
     "2026-12-12 15:00",
     "2026-12-12 16:30",
     "2026-12-12 18:00",
-    "2026-12-12 19:30"
+    "2026-12-12 19:30",
+    "2026-12-12 21:00"
   ]
 }
