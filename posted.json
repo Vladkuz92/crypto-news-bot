@@ -748,6 +748,18 @@
       "link": "https://cryptonews.com/news/maxine-waters-financial-services-gavel-153-107/",
       "headline": "Максін Вотерс повертається: Трампу приготуватися 🍿",
       "source_title": "Maxine Waters wins Financial Services chair nod 153-107, vows Trump crypto scrutiny"
+    },
+    {
+      "date": "2026-12-13",
+      "link": "https://forklog.com/razrabotchiki-conflux-gotovyat-ekstrennyj-hardfork-posle-sboya-v-blokchejne",
+      "headline": "Conflux готує екстрений хардфорк через збій у виробництві блоків",
+      "source_title": "Разработчики Conflux готовят экстренный хардфорк после сбоя в блокчейне"
+    },
+    {
+      "date": "2026-12-13",
+      "link": "https://thedefiant.io/news/blockchains/conflux-plans-emergency-hard-fork-after-block-disruption",
+      "headline": "",
+      "source_title": "Conflux Plans Emergency Hard Fork After Block Disruption"
     }
   ],
   "slots": [
@@ -805,6 +817,7 @@
     "2026-12-12 21:00",
     "2026-12-12 21:30",
     "2026-12-13 09:00",
-    "2026-12-13 10:30"
+    "2026-12-13 10:30",
+    "2026-12-13 12:00"
   ]
 }
