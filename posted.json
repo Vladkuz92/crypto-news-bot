@@ -736,6 +736,12 @@
       "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
       "headline": "Bitcoin-ETF перервали шеститижневу серію відтоків із припливом у $571 млн",
       "source_title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses"
+    },
+    {
+      "date": "2026-12-13",
+      "link": "https://thedefiant.io/news/regulation/kremlin-backed-a7-took-in-10-4-billion-in-usdt-ft-says",
+      "headline": "Підконтрольна Кремлю A7 отримала $10,4 млрд у USDT за пів року",
+      "source_title": "Kremlin-Backed A7 Took In $10.4 Billion in USDT, FT Says"
     }
   ],
   "slots": [
@@ -791,6 +797,7 @@
     "2026-12-12 18:00",
     "2026-12-12 19:30",
     "2026-12-12 21:00",
-    "2026-12-12 21:30"
+    "2026-12-12 21:30",
+    "2026-12-13 09:00"
   ]
 }
