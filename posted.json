@@ -760,6 +760,12 @@
       "link": "https://thedefiant.io/news/blockchains/conflux-plans-emergency-hard-fork-after-block-disruption",
       "headline": "",
       "source_title": "Conflux Plans Emergency Hard Fork After Block Disruption"
+    },
+    {
+      "date": "2026-12-13",
+      "link": "https://forklog.com/majner-zabral-23-2-btc-na-1-1-mln-iz-za-oshibki-pri-perevode",
+      "headline": "Хтось втратив $1,1 млн через помилку: майнер забрав 23,2 BTC 💸",
+      "source_title": "Майнер забрал 23,2 BTC на $1,1 млн из-за ошибки при переводе"
     }
   ],
   "slots": [
@@ -818,6 +824,7 @@
     "2026-12-12 21:30",
     "2026-12-13 09:00",
     "2026-12-13 10:30",
-    "2026-12-13 12:00"
+    "2026-12-13 12:00",
+    "2026-12-13 13:30"
   ]
 }
