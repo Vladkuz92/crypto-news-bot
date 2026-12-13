@@ -742,6 +742,12 @@
       "link": "https://thedefiant.io/news/regulation/kremlin-backed-a7-took-in-10-4-billion-in-usdt-ft-says",
       "headline": "Підконтрольна Кремлю A7 отримала $10,4 млрд у USDT за пів року",
       "source_title": "Kremlin-Backed A7 Took In $10.4 Billion in USDT, FT Says"
+    },
+    {
+      "date": "2026-12-13",
+      "link": "https://cryptonews.com/news/maxine-waters-financial-services-gavel-153-107/",
+      "headline": "Максін Вотерс повертається: Трампу приготуватися 🍿",
+      "source_title": "Maxine Waters wins Financial Services chair nod 153-107, vows Trump crypto scrutiny"
     }
   ],
   "slots": [
@@ -798,6 +804,7 @@
     "2026-12-12 19:30",
     "2026-12-12 21:00",
     "2026-12-12 21:30",
-    "2026-12-13 09:00"
+    "2026-12-13 09:00",
+    "2026-12-13 10:30"
   ]
 }
