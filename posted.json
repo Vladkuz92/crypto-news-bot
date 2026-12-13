@@ -772,6 +772,12 @@
       "link": "https://cryptoslate.com/xrp-ledger-lending-validator-vote/",
       "headline": "Запуск лендингу в XRP Ledger відклали через ризик подвійного списання",
       "source_title": "XRP Ledger came days away from activating lending software that could double-charge borrowers"
+    },
+    {
+      "date": "2026-12-13",
+      "link": "https://cryptonews.com/news/gamestop-bitcoin-exit-q3-filing/",
+      "headline": "GameStop повністю продав усі 3 858 BTC за $328,7 млн у третьому кварталі",
+      "source_title": "GameStop confirms full Bitcoin exit in Q3 filing: 3,858 BTC sold for $328.7M"
     }
   ],
   "slots": [
@@ -832,6 +838,7 @@
     "2026-12-13 10:30",
     "2026-12-13 12:00",
     "2026-12-13 13:30",
-    "2026-12-13 15:00"
+    "2026-12-13 15:00",
+    "2026-12-13 18:00"
   ]
 }
