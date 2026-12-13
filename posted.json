@@ -778,6 +778,18 @@
       "link": "https://cryptonews.com/news/gamestop-bitcoin-exit-q3-filing/",
       "headline": "GameStop повністю продав усі 3 858 BTC за $328,7 млн у третьому кварталі",
       "source_title": "GameStop confirms full Bitcoin exit in Q3 filing: 3,858 BTC sold for $328.7M"
+    },
+    {
+      "date": "2026-12-13",
+      "link": "https://cryptonews.com/news/ledger-key-flaw-widens-seven-apps/",
+      "headline": "Ledger розширив попередження про вразливість на ще сім додатків",
+      "source_title": "Ledger Widens Key-Flaw Warning to Seven More Apps Including Kaspa and Qtum"
+    },
+    {
+      "date": "2026-12-13",
+      "link": "https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/",
+      "headline": "",
+      "source_title": "A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet"
     }
   ],
   "slots": [
@@ -839,6 +851,7 @@
     "2026-12-13 12:00",
     "2026-12-13 13:30",
     "2026-12-13 15:00",
-    "2026-12-13 18:00"
+    "2026-12-13 18:00",
+    "2026-12-13 19:30"
   ]
 }
