@@ -814,10 +814,15 @@
       "link": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
       "headline": "",
       "source_title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’"
+    },
+    {
+      "date": "2026-12-14",
+      "link": "https://thedefiant.io/news/tokens/crypto-com-exchange-to-delist-wbtc-at-10-p-m-et-dec-17",
+      "headline": "Crypto.com вилучає WBTC з лістингу 17 грудня",
+      "source_title": "Crypto.com Exchange to Delist WBTC at 10 p.m. ET Dec. 17"
     }
   ],
   "slots": [
-    "2026-12-06 17:00 manual",
     "2026-12-06 17:05 manual",
     "2026-12-06 17:10 manual",
     "2026-12-06 17:26 manual",
@@ -876,6 +881,7 @@
     "2026-12-13 18:00",
     "2026-12-13 19:30",
     "2026-12-13 21:00",
-    "2026-12-13 21:30"
+    "2026-12-13 21:30",
+    "2026-12-14 09:00"
   ]
 }
