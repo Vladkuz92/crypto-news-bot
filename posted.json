@@ -820,10 +820,39 @@
       "link": "https://thedefiant.io/news/tokens/crypto-com-exchange-to-delist-wbtc-at-10-p-m-et-dec-17",
       "headline": "Crypto.com вилучає WBTC з лістингу 17 грудня",
       "source_title": "Crypto.com Exchange to Delist WBTC at 10 p.m. ET Dec. 17"
+    },
+    {
+      "date": "2026-12-14",
+      "link": "https://www.newsbtc.com/crypto-news/trezor-data-breach-114000-customers/",
+      "headline": "Витік даних Trezor торкнувся 114,133 клієнтів через партнера Skladon",
+      "source_title": "Trezor Data Breach Hits 114,133 Customers: Are Crypto Wallets Safe?"
+    },
+    {
+      "date": "2026-12-14",
+      "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
+      "headline": "",
+      "source_title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed"
+    },
+    {
+      "date": "2026-12-14",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-14-trezor-shipping-partner-leak-widens-include-114000-customers-455151",
+      "headline": "",
+      "source_title": "Trezor shipping partner leak widens to include 114,000 customers"
+    },
+    {
+      "date": "2026-12-14",
+      "link": "https://bitcoinmagazine.com/news/trezor-says-skladon-leaked-two-datsets",
+      "headline": "",
+      "source_title": "Trezor Says Skladon Leaked Two More Datasets Covering 114,133 Customers"
+    },
+    {
+      "date": "2026-12-14",
+      "link": "https://thedefiant.io/news/security/trezor-says-skladon-breach-exposed-114-133-customers-data",
+      "headline": "",
+      "source_title": "Trezor Says Skladon Breach Exposed 114,133 Customers’ Data"
     }
   ],
   "slots": [
-    "2026-12-06 17:05 manual",
     "2026-12-06 17:10 manual",
     "2026-12-06 17:26 manual",
     "2026-12-07 09:25 manual",
@@ -882,6 +911,7 @@
     "2026-12-13 19:30",
     "2026-12-13 21:00",
     "2026-12-13 21:30",
-    "2026-12-14 09:00"
+    "2026-12-14 09:00",
+    "2026-12-14 21:00"
   ]
 }
