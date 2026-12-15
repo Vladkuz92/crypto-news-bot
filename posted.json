@@ -988,10 +988,15 @@
       "link": "https://www.newsbtc.com/bitcoin-news/tether-bitcoin-gold-reserves/",
       "headline": "",
       "source_title": "Tether’s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://forklog.com/news/sud-kajmanovyh-ostrovov-peredal-materinskuyu-kompaniyu-bitmart-pod-kontrol-likvidatorov",
+      "headline": "Суд Кайманових островів передав BitMart під контроль ліквідаторів",
+      "source_title": "Суд Каймановых островов передал материнскую компанию BitMart под контроль ликвидаторов"
     }
   ],
   "slots": [
-    "2026-12-07 21:30",
     "2026-12-08 09:00",
     "2026-12-08 10:30",
     "2026-12-08 12:00",
@@ -1050,6 +1055,7 @@
     "2026-12-15 13:30",
     "2026-12-15 15:00",
     "2026-12-15 16:30",
-    "2026-12-15 18:00"
+    "2026-12-15 18:00",
+    "2026-12-15 19:30"
   ]
 }
