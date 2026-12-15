@@ -958,10 +958,27 @@
       "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://thedefiant.io/news/security/binance-hack-drives-record-9-62b-in-losses-certik-says",
+      "headline": "Збитки від криптохакерів у 2026 році склали рекордні 9,62 млрд доларів",
+      "source_title": "Binance Hack Drives Record $9.62B in Losses, CertiK Says"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+      "headline": "",
+      "source_title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK"
     }
   ],
   "slots": [
-    "2026-12-07 19:30",
     "2026-12-07 21:00",
     "2026-12-07 21:30",
     "2026-12-08 09:00",
@@ -1020,6 +1037,7 @@
     "2026-12-15 09:00",
     "2026-12-15 10:30",
     "2026-12-15 13:30",
-    "2026-12-15 15:00"
+    "2026-12-15 15:00",
+    "2026-12-15 16:30"
   ]
 }
