@@ -916,10 +916,21 @@
       "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-46-000-as-ether-slips-under-1-400",
       "headline": "",
       "source_title": "Bitcoin Falls Below $46,000 as Ether Slips Under $1,400"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
+      "headline": "Стрімер Clavicular відмовився розкривати особу творця Bitcoin",
+      "source_title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't."
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://cryptoslate.com/clavicular-promised-to-solve-bitcoins-biggest-mystery-and-now-refuses-to-reveal-his-findings/",
+      "headline": "",
+      "source_title": "Clavicular promised to solve Bitcoin’s biggest mystery and now refuses to reveal his findings"
     }
   ],
   "slots": [
-    "2026-12-07 09:00",
     "2026-12-07 13:30",
     "2026-12-07 19:30",
     "2026-12-07 21:00",
@@ -978,6 +989,7 @@
     "2026-12-14 21:00",
     "2026-12-14 21:30",
     "2026-12-15 09:00",
-    "2026-12-15 10:30"
+    "2026-12-15 10:30",
+    "2026-12-15 13:30"
   ]
 }
