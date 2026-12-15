@@ -874,10 +874,51 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
       "headline": "",
       "source_title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://incrypted.com/obem-lykvydatsyy-prevysyl-700-mln-na-fone-padenyya-bytkoyna-nyzhe-44-000/",
+      "headline": "Обсяг ліквідацій перевищив $700 млн на тлі падіння Bitcoin нижче $44 000",
+      "source_title": "Объем ликвидаций превысил $700 млн на фоне падения биткоина ниже $44 000"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+      "headline": "",
+      "source_title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Bitcoin falls below $45K as tech sell-off spreads to Asia"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://forklog.com/news/bitkoin-upal-nizhe-44-000-na-fone-ukrepleniya-dollara",
+      "headline": "",
+      "source_title": "Биткоин упал ниже $44 000 на фоне укрепления доллара"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-futures-selling-pressure/",
+      "headline": "",
+      "source_title": "Bitcoin Price Crashes Below $45,000, Wiping Out Most of December’s Gains"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000",
+      "headline": "",
+      "source_title": "Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-46-000-as-ether-slips-under-1-400",
+      "headline": "",
+      "source_title": "Bitcoin Falls Below $46,000 as Ether Slips Under $1,400"
     }
   ],
   "slots": [
-    "2026-12-07 09:25 manual",
     "2026-12-07 09:00",
     "2026-12-07 13:30",
     "2026-12-07 19:30",
@@ -936,6 +977,7 @@
     "2026-12-14 09:00",
     "2026-12-14 21:00",
     "2026-12-14 21:30",
-    "2026-12-15 09:00"
+    "2026-12-15 09:00",
+    "2026-12-15 10:30"
   ]
 }
