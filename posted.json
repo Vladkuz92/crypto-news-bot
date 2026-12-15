@@ -850,10 +850,33 @@
       "link": "https://thedefiant.io/news/security/trezor-says-skladon-breach-exposed-114-133-customers-data",
       "headline": "",
       "source_title": "Trezor Says Skladon Breach Exposed 114,133 Customers’ Data"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "OCC розпочала ліцензування емітентів стейблкоїнів перед набранням чинності GENIUS Act",
+      "source_title": "US regulator kicks off stablecoin licensing under new federal rules"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
+      "headline": "",
+      "source_title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://thedefiant.io/converge/regulation/occ-opens-stablecoin-licensing-ahead-of-jan-18-rule",
+      "headline": "",
+      "source_title": "OCC Opens Stablecoin Licensing Ahead of Jan. 18 Rule"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+      "headline": "",
+      "source_title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers"
     }
   ],
   "slots": [
-    "2026-12-06 17:26 manual",
     "2026-12-07 09:25 manual",
     "2026-12-07 09:00",
     "2026-12-07 13:30",
@@ -912,6 +935,7 @@
     "2026-12-13 21:30",
     "2026-12-14 09:00",
     "2026-12-14 21:00",
-    "2026-12-14 21:30"
+    "2026-12-14 21:30",
+    "2026-12-15 09:00"
   ]
 }
