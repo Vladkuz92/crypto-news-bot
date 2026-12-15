@@ -994,10 +994,27 @@
       "link": "https://forklog.com/news/sud-kajmanovyh-ostrovov-peredal-materinskuyu-kompaniyu-bitmart-pod-kontrol-likvidatorov",
       "headline": "Суд Кайманових островів передав BitMart під контроль ліквідаторів",
       "source_title": "Суд Каймановых островов передал материнскую компанию BitMart под контроль ликвидаторов"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+      "headline": "SEC дозволила WisdomTree випускати акції ETF безпосередньо у блокчейні",
+      "source_title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+      "headline": "",
+      "source_title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://thedefiant.io/converge/regulation/sec-staff-give-wisdomtree-s-tokenized-etf-no-action-relief",
+      "headline": "",
+      "source_title": "SEC Staff Give WisdomTree’s Tokenized ETF No-Action Relief"
     }
   ],
   "slots": [
-    "2026-12-08 09:00",
     "2026-12-08 10:30",
     "2026-12-08 12:00",
     "2026-12-08 13:30",
@@ -1056,6 +1073,7 @@
     "2026-12-15 15:00",
     "2026-12-15 16:30",
     "2026-12-15 18:00",
-    "2026-12-15 19:30"
+    "2026-12-15 19:30",
+    "2026-12-15 21:00"
   ]
 }
