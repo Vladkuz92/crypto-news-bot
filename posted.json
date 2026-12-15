@@ -928,10 +928,39 @@
       "link": "https://cryptoslate.com/clavicular-promised-to-solve-bitcoins-biggest-mystery-and-now-refuses-to-reveal-his-findings/",
       "headline": "",
       "source_title": "Clavicular promised to solve Bitcoin’s biggest mystery and now refuses to reveal his findings"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://forklog.com/news/ai/buterin-prizval-podnyat-planku-zashhity-ethereum-do-160-bit",
+      "headline": "Віталік Бутерін запропонував підвищити планку безпеки Ethereum до 160 біт",
+      "source_title": "Бутерин призвал поднять планку защиты Ethereum до 160 бит"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
+      "headline": "",
+      "source_title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://incrypted.com/buteryn-predlozhyl-povysyt-uroven-kryptografycheskoj-bezopasnosty-ethereum-do-160-byt/",
+      "headline": "",
+      "source_title": "Бутерин предложил повысить уровень криптографической безопасности Ethereum до 160 бит"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+      "headline": "",
+      "source_title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security"
     }
   ],
   "slots": [
-    "2026-12-07 13:30",
     "2026-12-07 19:30",
     "2026-12-07 21:00",
     "2026-12-07 21:30",
@@ -990,6 +1019,7 @@
     "2026-12-14 21:30",
     "2026-12-15 09:00",
     "2026-12-15 10:30",
-    "2026-12-15 13:30"
+    "2026-12-15 13:30",
+    "2026-12-15 15:00"
   ]
 }
