@@ -1108,10 +1108,21 @@
       "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
       "headline": "",
       "source_title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://forklog.com/news/initia-ostanovila-blokchejn-posle-tretego-vzloma-za-dva-mesyatsa",
+      "headline": "Initia зупинила блокчейн після третього зламу за два місяці",
+      "source_title": "Initia остановила блокчейн после третьего взлома за два месяца"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+      "headline": "",
+      "source_title": "Initia hit with $3.5 million exploit in third attack in less than two months"
     }
   ],
   "slots": [
-    "2026-12-08 21:00",
     "2026-12-08 21:30",
     "2026-12-09 09:00",
     "2026-12-09 10:30",
@@ -1170,6 +1181,7 @@
     "2026-12-16 12:00",
     "2026-12-16 13:30",
     "2026-12-16 15:00",
-    "2026-12-16 16:30"
+    "2026-12-16 16:30",
+    "2026-12-16 18:00"
   ]
 }
