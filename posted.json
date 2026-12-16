@@ -1066,10 +1066,21 @@
       "link": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss_tag_mica&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "EU regulator urges crypto users to avoid unauthorized providers"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://forklog.com/metaplanet-perevela-na-coinbase-bitkoiny-na-381-mln",
+      "headline": "Metaplanet перевела 8410 BTC на Coinbase Prime",
+      "source_title": "Metaplanet перевела на Coinbase биткоины на $381 млн"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-linked-wallets-sent-8-410-btc-to-coinbase-prime-kairos-says",
+      "headline": "",
+      "source_title": "Metaplanet-Linked Wallets Sent 8,410 BTC to Coinbase Prime, Kairos Says"
     }
   ],
   "slots": [
-    "2026-12-08 16:30",
     "2026-12-08 18:00",
     "2026-12-08 19:30",
     "2026-12-08 21:00",
@@ -1128,6 +1139,7 @@
     "2026-12-15 21:30",
     "2026-12-16 09:00",
     "2026-12-16 10:30",
-    "2026-12-16 12:00"
+    "2026-12-16 12:00",
+    "2026-12-16 13:30"
   ]
 }
