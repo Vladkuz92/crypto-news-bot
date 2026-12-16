@@ -1030,10 +1030,27 @@
       "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
       "headline": "",
       "source_title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://incrypted.com/sud-ssha-nazval-datu-ohlashenyya-reshenyya-po-opravdanyyu-soosnovatelya-tornado-cash/",
+      "headline": "Суд США назвав дату рішення щодо виправдання співзасновника Tornado Cash",
+      "source_title": "Суд США назвал дату оглашения решения по оправданию сооснователя Tornado Cash"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://forklog.com/sud-naznachil-datu-resheniya-po-delu-romana-shtorma",
+      "headline": "",
+      "source_title": "Суд назначил дату решения по делу Романа Шторма"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
+      "headline": "",
+      "source_title": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm’s motion for acquittal"
     }
   ],
   "slots": [
-    "2026-12-08 13:30",
     "2026-12-08 15:00",
     "2026-12-08 16:30",
     "2026-12-08 18:00",
@@ -1092,6 +1109,7 @@
     "2026-12-15 19:30",
     "2026-12-15 21:00",
     "2026-12-15 21:30",
-    "2026-12-16 09:00"
+    "2026-12-16 09:00",
+    "2026-12-16 10:30"
   ]
 }
