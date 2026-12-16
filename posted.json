@@ -1120,10 +1120,15 @@
       "link": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
       "headline": "",
       "source_title": "Initia hit with $3.5 million exploit in third attack in less than two months"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://thedefiant.io/news/regulation/prosecutors-press-soldier-on-400-000-polymarket-profit",
+      "headline": "Прокурори розслідують заробіток військового на $400,000 на Polymarket",
+      "source_title": "Prosecutors Press Soldier on $400,000 Polymarket Profit"
     }
   ],
   "slots": [
-    "2026-12-08 21:30",
     "2026-12-09 09:00",
     "2026-12-09 10:30",
     "2026-12-09 12:00",
@@ -1182,6 +1187,7 @@
     "2026-12-16 13:30",
     "2026-12-16 15:00",
     "2026-12-16 16:30",
-    "2026-12-16 18:00"
+    "2026-12-16 18:00",
+    "2026-12-16 19:30"
   ]
 }
