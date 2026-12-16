@@ -1012,10 +1012,27 @@
       "link": "https://thedefiant.io/converge/regulation/sec-staff-give-wisdomtree-s-tokenized-etf-no-action-relief",
       "headline": "",
       "source_title": "SEC Staff Give WisdomTree’s Tokenized ETF No-Action Relief"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://incrypted.com/zcash-vnedryt-postkvantovuju-zashchytu-tranzaktsyj-v-ramkah-obnovlenyja-nu8/",
+      "headline": "Zcash впровадить постквантовий захист транзакцій у рамках оновлення NU8",
+      "source_title": "Zcash внедрит постквантовую защиту транзакций в рамках обновления NU8"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://cryptoslate.com/zcash-activates-quantum-protection-but-roughly-12-million-zec-may-need-to-move/",
+      "headline": "",
+      "source_title": "Zcash schedules opt-in quantum-resistant payments for its next upgrade"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+      "headline": "",
+      "source_title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How"
     }
   ],
   "slots": [
-    "2026-12-08 12:00",
     "2026-12-08 13:30",
     "2026-12-08 15:00",
     "2026-12-08 16:30",
@@ -1074,6 +1091,7 @@
     "2026-12-15 18:00",
     "2026-12-15 19:30",
     "2026-12-15 21:00",
-    "2026-12-15 21:30"
+    "2026-12-15 21:30",
+    "2026-12-16 09:00"
   ]
 }
