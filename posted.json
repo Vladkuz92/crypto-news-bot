@@ -1078,10 +1078,21 @@
       "link": "https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-linked-wallets-sent-8-410-btc-to-coinbase-prime-kairos-says",
       "headline": "",
       "source_title": "Metaplanet-Linked Wallets Sent 8,410 BTC to Coinbase Prime, Kairos Says"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "CEO Ava Labs заперечує звинувачення у просуванні ринків передбачень у Туреччині",
+      "source_title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://incrypted.com/v-turtsyy-arestovaly-devjat-chelovek-po-delu-o-rynkah-predskazanyj/",
+      "headline": "",
+      "source_title": "В Турции арестовали девять человек по делу о рынках предсказаний"
     }
   ],
   "slots": [
-    "2026-12-08 18:00",
     "2026-12-08 19:30",
     "2026-12-08 21:00",
     "2026-12-08 21:30",
@@ -1140,6 +1151,7 @@
     "2026-12-16 09:00",
     "2026-12-16 10:30",
     "2026-12-16 12:00",
-    "2026-12-16 13:30"
+    "2026-12-16 13:30",
+    "2026-12-16 15:00"
   ]
 }
