@@ -1048,10 +1048,27 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
       "headline": "",
       "source_title": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm’s motion for acquittal"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://forklog.com/esma-prizvalo-otkazatsya-ot-uslug-nelitsenzirovannyh-kriptoplatform",
+      "headline": "ESMA закликає відмовитися від послуг неліцензованих криптоплатформ",
+      "source_title": "ESMA призвало отказаться от услуг нелицензированных криптоплатформ"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://bitcoinist.com/eu-crypto-warning/",
+      "headline": "",
+      "source_title": "EU Crypto Warning: Your Exchange’s License May Not Protect You"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss_tag_mica&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "EU regulator urges crypto users to avoid unauthorized providers"
     }
   ],
   "slots": [
-    "2026-12-08 15:00",
     "2026-12-08 16:30",
     "2026-12-08 18:00",
     "2026-12-08 19:30",
@@ -1110,6 +1127,7 @@
     "2026-12-15 21:00",
     "2026-12-15 21:30",
     "2026-12-16 09:00",
-    "2026-12-16 10:30"
+    "2026-12-16 10:30",
+    "2026-12-16 12:00"
   ]
 }
