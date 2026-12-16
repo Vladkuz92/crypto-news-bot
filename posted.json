@@ -1126,10 +1126,21 @@
       "link": "https://thedefiant.io/news/regulation/prosecutors-press-soldier-on-400-000-polymarket-profit",
       "headline": "Прокурори розслідують заробіток військового на $400,000 на Polymarket",
       "source_title": "Prosecutors Press Soldier on $400,000 Polymarket Profit"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+      "headline": "Robinhood подала заявку на банківську ліцензію США для зберігання криптовалют",
+      "source_title": "Robinhood seeks OCC national trust bank charter to provide crypto custody"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://bitcoinist.com/robinhood-bank-charter-crypto-custody/",
+      "headline": "",
+      "source_title": "Robinhood Bank Charter Bid Could Challenge Crypto Custody Giants"
     }
   ],
   "slots": [
-    "2026-12-09 09:00",
     "2026-12-09 10:30",
     "2026-12-09 12:00",
     "2026-12-09 15:00",
@@ -1188,6 +1199,7 @@
     "2026-12-16 15:00",
     "2026-12-16 16:30",
     "2026-12-16 18:00",
-    "2026-12-16 19:30"
+    "2026-12-16 19:30",
+    "2026-12-16 21:00"
   ]
 }
