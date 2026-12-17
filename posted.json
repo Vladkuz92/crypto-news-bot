@@ -1210,10 +1210,15 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZWttT01lZ1N4R0NqSTZ6UExVX2dtOS1CbXFXTTlaSUdsc2pObVdFYnFjX2tGSTVNSG9hMEtESEI5ajFTLWNOYXd5NmRQYXptaDBTWnJIeG9wcTcyRFdTUzM3Nkh4c3BFMG9ITVFEdnlmSHIyLVZ4WHY1RGpKLUhQby1SVzItV0U1T2JLZC1CM29iZkcySnVLS2N1SVpqWFNKZDhEcnFpMHMxaVVqdUlnMUpJRQ?oc=5",
       "headline": "",
       "source_title": "Binance готується запустити українську криптобіржу: що зміниться для користувачів - Delo.ua"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://incrypted.com/oshibka-v-prigovore-na-5-let-i-smartfon-za-reshyotkoj-detali-rassledovaniya-v-otnoshenii-do-kvona/",
+      "headline": "До Квону виправили помилку у вироку та виявили смартфон у в'язниці",
+      "source_title": "Ошибка в приговоре на 5 лет и смартфон за решеткой: детали расследования в отношении До Квона"
     }
   ],
   "slots": [
-    "2026-12-09 18:00",
     "2026-12-09 19:30",
     "2026-12-09 21:00",
     "2026-12-09 21:30",
@@ -1272,6 +1277,7 @@
     "2026-12-16 21:30",
     "2026-12-17 09:00",
     "2026-12-17 10:30",
-    "2026-12-17 12:00"
+    "2026-12-17 12:00",
+    "2026-12-17 13:30"
   ]
 }
