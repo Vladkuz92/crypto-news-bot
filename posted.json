@@ -1138,10 +1138,27 @@
       "link": "https://bitcoinist.com/robinhood-bank-charter-crypto-custody/",
       "headline": "",
       "source_title": "Robinhood Bank Charter Bid Could Challenge Crypto Custody Giants"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://forklog.com/news/sec-utochnila-status-defi-kreditovaniya-po-zakonam-o-tsennyh-bumagah",
+      "headline": "SEC уточнила правовий статус DeFi-кредитування",
+      "source_title": "SEC уточнила статус DeFi-кредитования по законам о ценных бумагах"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "SEC staff says certain DeFi lending activities don’t require registration"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+      "headline": "",
+      "source_title": "SEC clarifies certain lending pools fall outside securities registration requirements"
     }
   ],
   "slots": [
-    "2026-12-09 12:00",
     "2026-12-09 15:00",
     "2026-12-09 16:30",
     "2026-12-09 18:00",
@@ -1200,6 +1217,7 @@
     "2026-12-16 18:00",
     "2026-12-16 19:30",
     "2026-12-16 21:00",
-    "2026-12-16 21:30"
+    "2026-12-16 21:30",
+    "2026-12-17 09:00"
   ]
 }
