@@ -1288,10 +1288,69 @@
       "link": "https://www.newsbtc.com/altcoin-news/ethereum-sp-global-blockchain-risk-assessment/",
       "headline": "",
       "source_title": "Ethereum Beats Solana and Base in S&P’s Risk Test, Scoring 12 Out of 12"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
+      "headline": "Bitcoin повернувся до ціни понад 45,000 доларів на фоні масових ліквідацій",
+      "source_title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://thedefiant.io/news/markets/bitcoin-jumps-8-4-but-stays-below-november-levels",
+      "headline": "",
+      "source_title": "Bitcoin Jumps 8.4% but Stays Below November Levels"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000",
+      "headline": "",
+      "source_title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+      "headline": "",
+      "source_title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://bitcoinist.com/bitcoin-price-500m-liquidation-wave/",
+      "headline": "",
+      "source_title": "Bitcoin Price Reclaims $45,000 After $500M Liquidation Wave"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://thedefiant.io/news/markets/bitcoin-rebounds-above-45-000-as-ether-jumps-11-6",
+      "headline": "",
+      "source_title": "Bitcoin Rebounds Above $45,000 as Ether Jumps 11.6%"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://bitcoinmagazine.com/news/us-jobless-claims-fall-to-181000",
+      "headline": "",
+      "source_title": "US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+      "headline": "",
+      "source_title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from",
+      "headline": "",
+      "source_title": "Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally"
     }
   ],
   "slots": [
-    "2026-12-10 12:00",
     "2026-12-10 21:30",
     "2026-12-11 09:00",
     "2026-12-11 10:30",
@@ -1350,6 +1409,7 @@
     "2026-12-17 15:00",
     "2026-12-17 16:30",
     "2026-12-17 18:00",
-    "2026-12-17 19:30"
+    "2026-12-17 19:30",
+    "2026-12-17 21:00"
   ]
 }
