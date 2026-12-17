@@ -1270,10 +1270,27 @@
       "link": "https://cryptoslate.com/drifts-comeback-fails-as-victims-of-its-285-million-hack-face-one-cent-on-the-dollar/",
       "headline": "Біржа Velocity закривається: постраждалі від злому Drift отримають лише 1%",
       "source_title": "Drift’s comeback fails as victims of its $285 million hack face one cent on the dollar"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+      "headline": "Ethereum очолив рейтинг надійності від S&P Global, а Base посів останнє місце",
+      "source_title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://forklog.com/ethereum-poluchil-luchshuyu-otsenku-v-analize-riskov-ot-s-amp-p",
+      "headline": "",
+      "source_title": "Ethereum получил лучшую оценку в анализе рисков от S&P"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://www.newsbtc.com/altcoin-news/ethereum-sp-global-blockchain-risk-assessment/",
+      "headline": "",
+      "source_title": "Ethereum Beats Solana and Base in S&P’s Risk Test, Scoring 12 Out of 12"
     }
   ],
   "slots": [
-    "2026-12-10 09:00",
     "2026-12-10 12:00",
     "2026-12-10 21:30",
     "2026-12-11 09:00",
@@ -1332,6 +1349,7 @@
     "2026-12-17 13:30",
     "2026-12-17 15:00",
     "2026-12-17 16:30",
-    "2026-12-17 18:00"
+    "2026-12-17 18:00",
+    "2026-12-17 19:30"
   ]
 }
