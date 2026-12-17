@@ -1264,10 +1264,15 @@
       "link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "Tokenized stocks find an unlikely growth engine in memecoins"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://cryptoslate.com/drifts-comeback-fails-as-victims-of-its-285-million-hack-face-one-cent-on-the-dollar/",
+      "headline": "Біржа Velocity закривається: постраждалі від злому Drift отримають лише 1%",
+      "source_title": "Drift’s comeback fails as victims of its $285 million hack face one cent on the dollar"
     }
   ],
   "slots": [
-    "2026-12-09 21:30",
     "2026-12-10 09:00",
     "2026-12-10 12:00",
     "2026-12-10 21:30",
@@ -1326,6 +1331,7 @@
     "2026-12-17 12:00",
     "2026-12-17 13:30",
     "2026-12-17 15:00",
-    "2026-12-17 16:30"
+    "2026-12-17 16:30",
+    "2026-12-17 18:00"
   ]
 }
