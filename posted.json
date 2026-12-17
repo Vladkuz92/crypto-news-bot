@@ -1216,10 +1216,33 @@
       "link": "https://incrypted.com/oshibka-v-prigovore-na-5-let-i-smartfon-za-reshyotkoj-detali-rassledovaniya-v-otnoshenii-do-kvona/",
       "headline": "До Квону виправили помилку у вироку та виявили смартфон у в'язниці",
       "source_title": "Ошибка в приговоре на 5 лет и смартфон за решеткой: детали расследования в отношении До Квона"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://incrypted.com/es-zapretyl-tranzaktsyy-s-kryptoplatformamy-kyrgyzstana-y-kucoin-v-ramkah-22-go-paketa-sanktsyj/",
+      "headline": "ЄС запровадив санкції проти криптоплатформ Киргизстану та біржі KuCoin",
+      "source_title": "ЕС запретил транзакции с криптоплатформами Кыргызстана и KuCoin в рамках 22-го пакета санкций"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://thedefiant.io/news/regulation/eu-targets-kucoin-and-kyrgyz-crypto-in-russia-sanctions",
+      "headline": "",
+      "source_title": "EU Targets KuCoin and Kyrgyz Crypto in Russia Sanctions"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://forklog.com/es-vpervye-rasprostranil-sanktsii-na-kriptorynok-kyrgyzstana",
+      "headline": "",
+      "source_title": "ЕС впервые распространил санкции на крипторынок Кыргызстана"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "EU adopts 22nd Russia sanctions package targeting crypto firms"
     }
   ],
   "slots": [
-    "2026-12-09 19:30",
     "2026-12-09 21:00",
     "2026-12-09 21:30",
     "2026-12-10 09:00",
@@ -1278,6 +1301,7 @@
     "2026-12-17 09:00",
     "2026-12-17 10:30",
     "2026-12-17 12:00",
-    "2026-12-17 13:30"
+    "2026-12-17 13:30",
+    "2026-12-17 15:00"
   ]
 }
