@@ -1156,10 +1156,21 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
       "headline": "",
       "source_title": "SEC clarifies certain lending pools fall outside securities registration requirements"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://forklog.com/news/dzhastin-drejk-prizval-polzovatelej-tornado-cash-srochno-vyvesti-sredstva",
+      "headline": "Джастін Дрейк закликав користувачів Tornado Cash терміново вивести кошти",
+      "source_title": "Джастин Дрейк призвал пользователей Tornado Cash срочно вывести средства"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’"
     }
   ],
   "slots": [
-    "2026-12-09 15:00",
     "2026-12-09 16:30",
     "2026-12-09 18:00",
     "2026-12-09 19:30",
@@ -1218,6 +1229,7 @@
     "2026-12-16 19:30",
     "2026-12-16 21:00",
     "2026-12-16 21:30",
-    "2026-12-17 09:00"
+    "2026-12-17 09:00",
+    "2026-12-17 10:30"
   ]
 }
