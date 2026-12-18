@@ -1570,10 +1570,21 @@
       "link": "https://forklog.com/krupnejshij-korporativnyj-derzhatel-sol-otchitalsya-ob-ubytke-v-548-mln",
       "headline": "",
       "source_title": "Крупнейший корпоративный держатель SOL отчитался об убытке в $548 млн"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://forklog.com/news/chetyre-spavshih-bolee-10-let-adresa-peremestili-bitkoiny-na-92-mln",
+      "headline": "Чотири біткоїн-адреси активували монети на 92 мільйони доларів",
+      "source_title": "Четыре «спавших» более 10 лет адреса переместили биткоины на $92 млн"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
+      "headline": "",
+      "source_title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade"
     }
   ],
   "slots": [
-    "2026-12-11 19:30",
     "2026-12-11 21:00",
     "2026-12-11 21:30",
     "2026-12-12 09:00",
@@ -1632,6 +1643,7 @@
     "2026-12-18 12:00",
     "2026-12-18 13:30",
     "2026-12-18 15:00",
-    "2026-12-18 16:30"
+    "2026-12-18 16:30",
+    "2026-12-18 18:00"
   ]
 }
