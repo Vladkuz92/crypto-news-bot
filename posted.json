@@ -1516,10 +1516,45 @@
       "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
       "headline": "",
       "source_title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
+      "headline": "ФБР попереджає про атаки північнокорейських хакерів на криптокомпанії",
+      "source_title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+      "headline": "",
+      "source_title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://incrypted.com/kryptoyndustryya-poteryala-rekordnye-10-mlrd-v-2026-hodu/",
+      "headline": "",
+      "source_title": "Криптоиндустрия потеряла рекордные $10 млрд в 2026 году: Chainalysis оценила роль ИИ и хакеров КНДР"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://forklog.com/news/v-2026-godu-hakery-pohitili-kriptovalyuty-na-rekordnye-10-mlrd",
+      "headline": "",
+      "source_title": "В 2026 году хакеры похитили криптовалюты на рекордные $10 млрд"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://thedefiant.io/news/security/fbi-warns-of-north-korean-job-scam-targeting-crypto-staff",
+      "headline": "",
+      "source_title": "FBI Warns of North Korean Job Scam Targeting Crypto Staff"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express"
     }
   ],
   "slots": [
-    "2026-12-11 16:30",
     "2026-12-11 18:00",
     "2026-12-11 19:30",
     "2026-12-11 21:00",
@@ -1578,6 +1613,7 @@
     "2026-12-18 09:00",
     "2026-12-18 10:30",
     "2026-12-18 12:00",
-    "2026-12-18 13:30"
+    "2026-12-18 13:30",
+    "2026-12-18 15:00"
   ]
 }
