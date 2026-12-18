@@ -1552,10 +1552,27 @@
       "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://incrypted.com/forward-industries-otchytalas-o-hodovom-ubytke-v-548-mln-y-planakh-sozdat-berkshire-hathaway-na-solana/",
+      "headline": "Forward Industries звітує про збиток $548 млн та плани на Berkshire Hathaway у Solana",
+      "source_title": "Forward Industries отчиталась о годовом убытке в $548 млн и планах создать «Berkshire Hathaway» на Solana"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://www.newsbtc.com/altcoin-news/forward-industries-solana-treasury-loss/",
+      "headline": "",
+      "source_title": "Forward Industries’ Solana Treasury Loses $518 Million in Just 72 Days"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://forklog.com/krupnejshij-korporativnyj-derzhatel-sol-otchitalsya-ob-ubytke-v-548-mln",
+      "headline": "",
+      "source_title": "Крупнейший корпоративный держатель SOL отчитался об убытке в $548 млн"
     }
   ],
   "slots": [
-    "2026-12-11 18:00",
     "2026-12-11 19:30",
     "2026-12-11 21:00",
     "2026-12-11 21:30",
@@ -1614,6 +1631,7 @@
     "2026-12-18 10:30",
     "2026-12-18 12:00",
     "2026-12-18 13:30",
-    "2026-12-18 15:00"
+    "2026-12-18 15:00",
+    "2026-12-18 16:30"
   ]
 }
