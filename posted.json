@@ -1582,10 +1582,27 @@
       "link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
       "headline": "",
       "source_title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
+      "headline": "Суперечка Justin Sun та Witkoff через стейблкоїн USD1 проєкту World Liberty",
+      "source_title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://www.newsbtc.com/altcoin-news/world-liberty-justin-sun-wlfi-lawsuit/",
+      "headline": "",
+      "source_title": "World Liberty’s $36,523 Fee Deal Won’t End Justin Sun’s WLFI Fight"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs"
     }
   ],
   "slots": [
-    "2026-12-11 21:00",
     "2026-12-11 21:30",
     "2026-12-12 09:00",
     "2026-12-12 10:30",
@@ -1644,6 +1661,7 @@
     "2026-12-18 13:30",
     "2026-12-18 15:00",
     "2026-12-18 16:30",
-    "2026-12-18 18:00"
+    "2026-12-18 18:00",
+    "2026-12-18 19:30"
   ]
 }
