@@ -1426,10 +1426,99 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUmRJQWVCN2ZYRko1YWlsbFdfcU0zdGlaUUo0aWlzUWpQSWJ5djVqckZfN1NWc1RPNHRJM3NudEZjM0JHdmtDeW03Z2FOdG92aHZOZ3pDNFFhRFhhWDlwWU5LMERmYnlQZVZueVp0SkxtRHNEcS1kQ2FXbXlkTVRYcUs0U2RzcTAxSmZDeWRiQTR0NjFBVTY5b0R4NWMzSjFmS0ZGTW9mejBtZ1lXMmhj?oc=5",
       "headline": "",
       "source_title": "В Україні вперше продали арештовану криптовалюту: куди спрямують кошти - Цензор.НЕТ"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://incrypted.com/kvantovaya-panyka-tolknula-bytkoyn-v-krayne-medvezhyu-zonu-jpmorgan/",
+      "headline": "JPMorgan зафіксував перехід біткоїна в зону вкрай ведмежих настроїв",
+      "source_title": "Квантовая паника толкнула биткоин в «крайне медвежью зону» — JPMorgan"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+      "headline": "",
+      "source_title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://cryptoslate.com/solana-is-racing-to-protect-crypto-exchange-deposits-from-future-quantum-attacks/",
+      "headline": "",
+      "source_title": "Solana is racing to protect crypto exchange deposits from future quantum attacks"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://incrypted.com/v-zodl-objasnyly-kak-obnovlenye-ironwood-zalozhylo-osnovu-dlja-perehoda-zcash-na-postkvantovuju-kryptografyju/",
+      "headline": "",
+      "source_title": "В ZODL объяснили, как обновление Ironwood заложило основу для перехода Zcash на постквантовую криптографию"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://forklog.com/base-nachala-gotovit-ekosistemu-k-perehodu-na-postkvantovye-podpisi",
+      "headline": "",
+      "source_title": "Base начала готовить экосистему к переходу на постквантовые подписи"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://forklog.com/news/circle-predlozhila-rasshirit-podderzhku-postkvantovyh-podpisej-v-ethereum",
+      "headline": "",
+      "source_title": "Circle предложила расширить поддержку постквантовых подписей в Ethereum"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://forklog.com/news/razrabotchiki-peresmotreli-plan-kvantovoj-zashhity-bitkoina-posle-kritiki",
+      "headline": "",
+      "source_title": "Разработчики пересмотрели план квантовой защиты биткоина после критики"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+      "headline": "",
+      "source_title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+      "headline": "",
+      "source_title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/",
+      "headline": "",
+      "source_title": "Zcash activates an opt-in quantum defense for its $8 billion public pool"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://thedefiant.io/news/security/bitcoin-s-waystone-proposal-drops-the-p-521-tripwire",
+      "headline": "",
+      "source_title": "Bitcoin’s Waystone Proposal Drops the P-521 Tripwire"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Base forms quantum security group with Coinbase, Ledger and Uniswap"
+    },
+    {
+      "date": "2026-12-18",
+      "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
+      "headline": "",
+      "source_title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears"
     }
   ],
   "slots": [
-    "2026-12-11 15:00",
     "2026-12-11 16:30",
     "2026-12-11 18:00",
     "2026-12-11 19:30",
@@ -1488,6 +1577,7 @@
     "2026-12-17 21:30",
     "2026-12-18 09:00",
     "2026-12-18 10:30",
-    "2026-12-18 12:00"
+    "2026-12-18 12:00",
+    "2026-12-18 13:30"
   ]
 }
