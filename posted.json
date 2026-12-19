@@ -1678,10 +1678,15 @@
       "link": "https://cryptoslate.com/bitcoin-miner-terawulf-100-million-electricity-bills/",
       "headline": "",
       "source_title": "Why Bitcoin miner TeraWulf is offering $100 million toward Kentucky power bills"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+      "headline": "Збитки від криптокрадіжок у 2026 році перевищили рекордні $10 млрд",
+      "source_title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It"
     }
   ],
   "slots": [
-    "2026-12-12 19:30",
     "2026-12-12 21:00",
     "2026-12-12 21:30",
     "2026-12-13 09:00",
@@ -1740,6 +1745,7 @@
     "2026-12-19 13:30",
     "2026-12-19 15:00",
     "2026-12-19 16:30",
-    "2026-12-19 18:00"
+    "2026-12-19 18:00",
+    "2026-12-19 19:30"
   ]
 }
