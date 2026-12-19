@@ -1684,10 +1684,21 @@
       "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
       "headline": "Збитки від криптокрадіжок у 2026 році перевищили рекордні $10 млрд",
       "source_title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+      "headline": "SEC дозволила компаніям Equiniti та Bullish конвертувати акції в токени",
+      "source_title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "SEC staff grants relief for Bullish, Equiniti stock tokenization"
     }
   ],
   "slots": [
-    "2026-12-12 21:00",
     "2026-12-12 21:30",
     "2026-12-13 09:00",
     "2026-12-13 10:30",
@@ -1746,6 +1757,7 @@
     "2026-12-19 15:00",
     "2026-12-19 16:30",
     "2026-12-19 18:00",
-    "2026-12-19 19:30"
+    "2026-12-19 19:30",
+    "2026-12-19 21:00"
   ]
 }
