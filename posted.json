@@ -1642,10 +1642,15 @@
       "link": "https://thedefiant.io/news/regulation/soldier-guilty-of-wire-fraud-in-maduro-polymarket-case",
       "headline": "",
       "source_title": "Soldier Guilty of Wire Fraud in Maduro Polymarket Case"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://thedefiant.io/news/hacks/gala-falls-up-to-23-on-okx-after-3-5-billion-tokens-are-minted",
+      "headline": "Токен GALA впав на 23 відсотки через випуск 3.5 мільярда нових монет",
+      "source_title": "GALA Falls Up to 23% on OKX After 3.5 Billion Tokens Are Minted"
     }
   ],
   "slots": [
-    "2026-12-12 15:00",
     "2026-12-12 16:30",
     "2026-12-12 18:00",
     "2026-12-12 19:30",
@@ -1704,6 +1709,7 @@
     "2026-12-19 09:00",
     "2026-12-19 10:30",
     "2026-12-19 12:00",
-    "2026-12-19 13:30"
+    "2026-12-19 13:30",
+    "2026-12-19 15:00"
   ]
 }
