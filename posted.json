@@ -1612,10 +1612,15 @@
       "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
       "headline": "",
       "source_title": "Coinbase Drops Identity Verification Provider After Customer Data Breach"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/",
+      "headline": "Tether знищила 474 млн USDT пов'язаних з Іраном після наказу суду США",
+      "source_title": "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation"
     }
   ],
   "slots": [
-    "2026-12-12 10:30",
     "2026-12-12 12:00",
     "2026-12-12 13:30",
     "2026-12-12 15:00",
@@ -1674,6 +1679,7 @@
     "2026-12-18 18:00",
     "2026-12-18 19:30",
     "2026-12-18 21:30",
-    "2026-12-19 09:00"
+    "2026-12-19 09:00",
+    "2026-12-19 10:30"
   ]
 }
