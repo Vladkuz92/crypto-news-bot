@@ -1618,10 +1618,21 @@
       "link": "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/",
       "headline": "Tether знищила 474 млн USDT пов'язаних з Іраном після наказу суду США",
       "source_title": "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://thedefiant.io/news/regulation/bybit-bars-transfers-with-kucoin-global-after-eu-sanctions",
+      "headline": "Bybit та Binance обмежили перекази з KuCoin через санкції ЄС",
+      "source_title": "Bybit Bars Transfers With KuCoin Global After EU Sanctions"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Binance restricts KuCoin transactions following EU sanctions"
     }
   ],
   "slots": [
-    "2026-12-12 12:00",
     "2026-12-12 13:30",
     "2026-12-12 15:00",
     "2026-12-12 16:30",
@@ -1680,6 +1691,7 @@
     "2026-12-18 19:30",
     "2026-12-18 21:30",
     "2026-12-19 09:00",
-    "2026-12-19 10:30"
+    "2026-12-19 10:30",
+    "2026-12-19 12:00"
   ]
 }
