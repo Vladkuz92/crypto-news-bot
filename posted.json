@@ -1600,10 +1600,21 @@
       "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://forklog.com/coinbase-otkazalas-ot-uslug-au10tix-posle-utechki-dannyh-klientov",
+      "headline": "Coinbase відмовилася від послуг Au10tix через витік даних клієнтів",
+      "source_title": "Coinbase отказалась от услуг Au10tix после утечки данных клиентов"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+      "headline": "",
+      "source_title": "Coinbase Drops Identity Verification Provider After Customer Data Breach"
     }
   ],
   "slots": [
-    "2026-12-12 09:00",
     "2026-12-12 10:30",
     "2026-12-12 12:00",
     "2026-12-12 13:30",
@@ -1662,6 +1673,7 @@
     "2026-12-18 16:30",
     "2026-12-18 18:00",
     "2026-12-18 19:30",
-    "2026-12-18 21:30"
+    "2026-12-18 21:30",
+    "2026-12-19 09:00"
   ]
 }
