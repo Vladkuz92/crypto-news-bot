@@ -1648,10 +1648,27 @@
       "link": "https://thedefiant.io/news/hacks/gala-falls-up-to-23-on-okx-after-3-5-billion-tokens-are-minted",
       "headline": "Токен GALA впав на 23 відсотки через випуск 3.5 мільярда нових монет",
       "source_title": "GALA Falls Up to 23% on OKX After 3.5 Billion Tokens Are Minted"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+      "headline": "Ethereum розробники відмовилися від 20 пропозицій Hegota заради квантової безпеки",
+      "source_title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+      "headline": "",
+      "source_title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://thedefiant.io/news/blockchains/ethereum-proposes-post-quantum-accounts-without-wallet-code",
+      "headline": "",
+      "source_title": "Ethereum Proposes Post-Quantum Accounts Without Wallet Code"
     }
   ],
   "slots": [
-    "2026-12-12 16:30",
     "2026-12-12 18:00",
     "2026-12-12 19:30",
     "2026-12-12 21:00",
@@ -1710,6 +1727,7 @@
     "2026-12-19 10:30",
     "2026-12-19 12:00",
     "2026-12-19 13:30",
-    "2026-12-19 15:00"
+    "2026-12-19 15:00",
+    "2026-12-19 16:30"
   ]
 }
