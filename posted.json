@@ -1630,10 +1630,21 @@
       "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "Binance restricts KuCoin transactions following EU sanctions"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://forklog.com/uchastnika-operatsii-protiv-maduro-priznali-vinovnym-po-delu-o-stavkah-na-polymarket",
+      "headline": "Учасника операції проти Мадуро визнали винним у справі про ставки на Polymarket",
+      "source_title": "Участника операции против Мадуро признали виновным по делу о ставках на Polymarket"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://thedefiant.io/news/regulation/soldier-guilty-of-wire-fraud-in-maduro-polymarket-case",
+      "headline": "",
+      "source_title": "Soldier Guilty of Wire Fraud in Maduro Polymarket Case"
     }
   ],
   "slots": [
-    "2026-12-12 13:30",
     "2026-12-12 15:00",
     "2026-12-12 16:30",
     "2026-12-12 18:00",
@@ -1692,6 +1703,7 @@
     "2026-12-18 21:30",
     "2026-12-19 09:00",
     "2026-12-19 10:30",
-    "2026-12-19 12:00"
+    "2026-12-19 12:00",
+    "2026-12-19 13:30"
   ]
 }
