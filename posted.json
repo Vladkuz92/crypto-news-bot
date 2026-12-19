@@ -1666,10 +1666,21 @@
       "link": "https://thedefiant.io/news/blockchains/ethereum-proposes-post-quantum-accounts-without-wallet-code",
       "headline": "",
       "source_title": "Ethereum Proposes Post-Quantum Accounts Without Wallet Code"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://thedefiant.io/frontier/infrastructure/terawulf-offers-100m-in-kentucky-power-bill-credits",
+      "headline": "TeraWulf виділить 100 мільйонів доларів на оплату рахунків мешканців Кентуккі",
+      "source_title": "TeraWulf Offers $100M in Kentucky Power Bill Credits"
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://cryptoslate.com/bitcoin-miner-terawulf-100-million-electricity-bills/",
+      "headline": "",
+      "source_title": "Why Bitcoin miner TeraWulf is offering $100 million toward Kentucky power bills"
     }
   ],
   "slots": [
-    "2026-12-12 18:00",
     "2026-12-12 19:30",
     "2026-12-12 21:00",
     "2026-12-12 21:30",
@@ -1728,6 +1739,7 @@
     "2026-12-19 12:00",
     "2026-12-19 13:30",
     "2026-12-19 15:00",
-    "2026-12-19 16:30"
+    "2026-12-19 16:30",
+    "2026-12-19 18:00"
   ]
 }
