@@ -1750,10 +1750,15 @@
       "link": "https://thedefiant.io/frontier/ai/openai-posts-claimed-proof-of-a-millennium-prize-problem",
       "headline": "",
       "source_title": "OpenAI Posts Claimed Proof of a Millennium Prize Problem"
+    },
+    {
+      "date": "2026-12-20",
+      "link": "https://thedefiant.io/news/blockchains/zcash-draft-sets-out-emergency-freeze-for-shielded-pools",
+      "headline": "Zcash розглядає можливість екстреного заморожування захищених пулів",
+      "source_title": "Zcash Draft Sets Out Emergency Freeze for Shielded Pools"
     }
   ],
   "slots": [
-    "2026-12-13 15:00",
     "2026-12-13 18:00",
     "2026-12-13 19:30",
     "2026-12-13 21:00",
@@ -1812,6 +1817,7 @@
     "2026-12-20 09:00",
     "2026-12-20 10:30",
     "2026-12-20 12:00",
-    "2026-12-20 13:30"
+    "2026-12-20 13:30",
+    "2026-12-20 15:00"
   ]
 }
