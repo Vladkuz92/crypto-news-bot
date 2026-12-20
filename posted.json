@@ -1756,10 +1756,51 @@
       "link": "https://thedefiant.io/news/blockchains/zcash-draft-sets-out-emergency-freeze-for-shielded-pools",
       "headline": "Zcash розглядає можливість екстреного заморожування захищених пулів",
       "source_title": "Zcash Draft Sets Out Emergency Freeze for Shielded Pools"
+    },
+    {
+      "date": "2026-12-20",
+      "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "Microsoft прискорює перехід на постквантову криптографію до кінця 2027 року",
+      "source_title": "Microsoft accelerates post-quantum encryption development: Reuters"
+    },
+    {
+      "date": "2026-12-20",
+      "link": "https://forklog.com/news/canton-network-vnedrila-postkvantovuyu-zashhitu-tranzaktsij",
+      "headline": "",
+      "source_title": "Canton Network внедрила постквантовую защиту транзакций"
+    },
+    {
+      "date": "2026-12-20",
+      "link": "https://forklog.com/anza-zapustila-publichnyj-test-postkvantovyh-tranzaktsij-v-solana",
+      "headline": "",
+      "source_title": "Anza запустила публичный тест постквантовых транзакций в Solana"
+    },
+    {
+      "date": "2026-12-20",
+      "link": "https://forklog.com/microsoft-uskorit-perehod-na-postkvantovuyu-kriptografiyu-iz-za-progressa-ii",
+      "headline": "",
+      "source_title": "Microsoft ускорит переход на постквантовую криптографию из-за прогресса ИИ"
+    },
+    {
+      "date": "2026-12-20",
+      "link": "https://thedefiant.io/news/blockchains/solana-opens-public-testnet-for-post-quantum-signing",
+      "headline": "",
+      "source_title": "Solana Opens Public Testnet for Post-Quantum Signing"
+    },
+    {
+      "date": "2026-12-20",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+      "headline": "",
+      "source_title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout"
+    },
+    {
+      "date": "2026-12-20",
+      "link": "https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet",
+      "headline": "",
+      "source_title": "Canton Network Activates Post-Quantum Signing on Mainnet"
     }
   ],
   "slots": [
-    "2026-12-13 18:00",
     "2026-12-13 19:30",
     "2026-12-13 21:00",
     "2026-12-13 21:30",
@@ -1818,6 +1859,7 @@
     "2026-12-20 10:30",
     "2026-12-20 12:00",
     "2026-12-20 13:30",
-    "2026-12-20 15:00"
+    "2026-12-20 15:00",
+    "2026-12-20 16:30"
   ]
 }
