@@ -1804,10 +1804,21 @@
       "link": "https://cryptoslate.com/coinbase-could-block-your-first-bitcoin-sale-of-2027/",
       "headline": "Coinbase може утримувати 24 відсотки від суми продажу біткоїна через нові правила",
       "source_title": "Coinbase could withhold 24% of your Bitcoin sale even if you sell at a loss"
+    },
+    {
+      "date": "2026-12-20",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+      "headline": "Розробники Bitcoin посперечалися через квантове оновлення Hashstone",
+      "source_title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’"
+    },
+    {
+      "date": "2026-12-20",
+      "link": "https://thedefiant.io/news/security/hashstone-challenges-waystone-on-bitcoin-wallet-choice",
+      "headline": "",
+      "source_title": "Hashstone Challenges Waystone on Bitcoin Wallet Choice"
     }
   ],
   "slots": [
-    "2026-12-13 21:00",
     "2026-12-13 21:30",
     "2026-12-14 09:00",
     "2026-12-14 21:00",
@@ -1866,6 +1877,7 @@
     "2026-12-20 13:30",
     "2026-12-20 15:00",
     "2026-12-20 16:30",
-    "2026-12-20 18:00"
+    "2026-12-20 18:00",
+    "2026-12-20 19:30"
   ]
 }
