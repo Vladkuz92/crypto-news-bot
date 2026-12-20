@@ -1816,10 +1816,21 @@
       "link": "https://thedefiant.io/news/security/hashstone-challenges-waystone-on-bitcoin-wallet-choice",
       "headline": "",
       "source_title": "Hashstone Challenges Waystone on Bitcoin Wallet Choice"
+    },
+    {
+      "date": "2026-12-20",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-delays-capital-vote-after-missing-quorum",
+      "headline": "Metaplanet перенесла голосування щодо капіталу через брак кворуму",
+      "source_title": "Metaplanet Delays Capital Vote After Missing Quorum"
+    },
+    {
+      "date": "2026-12-20",
+      "link": "https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/",
+      "headline": "",
+      "source_title": "Metaplanet fell 371,104 voting rights short of quorum. Which votes still count?"
     }
   ],
   "slots": [
-    "2026-12-13 21:30",
     "2026-12-14 09:00",
     "2026-12-14 21:00",
     "2026-12-14 21:30",
@@ -1878,6 +1889,7 @@
     "2026-12-20 15:00",
     "2026-12-20 16:30",
     "2026-12-20 18:00",
-    "2026-12-20 19:30"
+    "2026-12-20 19:30",
+    "2026-12-20 21:00"
   ]
 }
