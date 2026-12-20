@@ -1696,10 +1696,27 @@
       "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "SEC staff grants relief for Bullish, Equiniti stock tokenization"
+    },
+    {
+      "date": "2026-12-20",
+      "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+      "headline": "Аудійовані DeFi-протоколи Panoptic та EVAA втратили понад $1,5 млн через зломи",
+      "source_title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits"
+    },
+    {
+      "date": "2026-12-20",
+      "link": "https://thedefiant.io/news/hacks/evaa-freezes-all-lending-pools-after-roughly-1-21-million-exploit",
+      "headline": "",
+      "source_title": "EVAA Freezes All Lending Pools After Roughly $1.21 Million Exploit"
+    },
+    {
+      "date": "2026-12-20",
+      "link": "https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained",
+      "headline": "",
+      "source_title": "Panoptic Halts V2 Options Markets After Funds Drained"
     }
   ],
   "slots": [
-    "2026-12-13 09:00",
     "2026-12-13 10:30",
     "2026-12-13 12:00",
     "2026-12-13 13:30",
@@ -1758,6 +1775,7 @@
     "2026-12-19 18:00",
     "2026-12-19 19:30",
     "2026-12-19 21:00",
-    "2026-12-19 21:30"
+    "2026-12-19 21:30",
+    "2026-12-20 09:00"
   ]
 }
