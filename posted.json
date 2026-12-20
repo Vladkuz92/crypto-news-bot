@@ -1714,10 +1714,21 @@
       "link": "https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained",
       "headline": "",
       "source_title": "Panoptic Halts V2 Options Markets After Funds Drained"
+    },
+    {
+      "date": "2026-12-20",
+      "link": "https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning",
+      "headline": "Відтік коштів з Tornado Cash сягнув 118 мільйонів доларів після застереження",
+      "source_title": "Tornado Cash Net Outflows Hit $118 Million After Warning"
+    },
+    {
+      "date": "2026-12-20",
+      "link": "https://bitcoinist.com/tornado-cash-bn254-118-million-outflows/",
+      "headline": "",
+      "source_title": "Tornado Cash’s $118 Million Exodus Leaves $368 Million Exposed"
     }
   ],
   "slots": [
-    "2026-12-13 10:30",
     "2026-12-13 12:00",
     "2026-12-13 13:30",
     "2026-12-13 15:00",
@@ -1776,6 +1787,7 @@
     "2026-12-19 19:30",
     "2026-12-19 21:00",
     "2026-12-19 21:30",
-    "2026-12-20 09:00"
+    "2026-12-20 09:00",
+    "2026-12-20 10:30"
   ]
 }
