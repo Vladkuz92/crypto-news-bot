@@ -1798,10 +1798,15 @@
       "link": "https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet",
       "headline": "",
       "source_title": "Canton Network Activates Post-Quantum Signing on Mainnet"
+    },
+    {
+      "date": "2026-12-20",
+      "link": "https://cryptoslate.com/coinbase-could-block-your-first-bitcoin-sale-of-2027/",
+      "headline": "Coinbase може утримувати 24 відсотки від суми продажу біткоїна через нові правила",
+      "source_title": "Coinbase could withhold 24% of your Bitcoin sale even if you sell at a loss"
     }
   ],
   "slots": [
-    "2026-12-13 19:30",
     "2026-12-13 21:00",
     "2026-12-13 21:30",
     "2026-12-14 09:00",
@@ -1860,6 +1865,7 @@
     "2026-12-20 12:00",
     "2026-12-20 13:30",
     "2026-12-20 15:00",
-    "2026-12-20 16:30"
+    "2026-12-20 16:30",
+    "2026-12-20 18:00"
   ]
 }
