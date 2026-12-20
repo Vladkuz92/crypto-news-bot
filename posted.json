@@ -1726,10 +1726,15 @@
       "link": "https://bitcoinist.com/tornado-cash-bn254-118-million-outflows/",
       "headline": "",
       "source_title": "Tornado Cash’s $118 Million Exodus Leaves $368 Million Exposed"
+    },
+    {
+      "date": "2026-12-20",
+      "link": "https://thedefiant.io/news/regulation/eu-escalates-mica-cases-against-poland-and-romania",
+      "headline": "Єврокомісія вимагає від Польщі та Румунії привести криптоправила у відповідність до MiCA",
+      "source_title": "EU Escalates MiCA Cases Against Poland and Romania"
     }
   ],
   "slots": [
-    "2026-12-13 12:00",
     "2026-12-13 13:30",
     "2026-12-13 15:00",
     "2026-12-13 18:00",
@@ -1788,6 +1793,7 @@
     "2026-12-19 21:00",
     "2026-12-19 21:30",
     "2026-12-20 09:00",
-    "2026-12-20 10:30"
+    "2026-12-20 10:30",
+    "2026-12-20 12:00"
   ]
 }
