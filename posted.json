@@ -1912,10 +1912,39 @@
       "link": "https://www.newsbtc.com/bitcoin-news/adam-back-satoshi-nakamoto-bitcoin/",
       "headline": "",
       "source_title": "Adam Back Thinks Satoshi Nakamoto Will Finally Move His Bitcoin"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://forklog.com/strategy-vtroe-narastila-pokupki-bitkoina",
+      "headline": "Strategy втричі збільшила темпи купівлі біткоїна",
+      "source_title": "Strategy втрое нарастила покупки биткоина"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551",
+      "headline": "",
+      "source_title": "Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
+      "headline": "",
+      "source_title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://thedefiant.io/news/cefi/strategy-sells-common-stock-to-buy-back-328m-of-strc",
+      "headline": "",
+      "source_title": "Strategy Sells Common Stock to Buy Back $328M of STRC"
     }
   ],
   "slots": [
-    "2026-12-15 15:00",
     "2026-12-15 16:30",
     "2026-12-15 18:00",
     "2026-12-15 19:30",
@@ -1974,6 +2003,7 @@
     "2026-12-21 10:30",
     "2026-12-21 12:00",
     "2026-12-21 13:30",
-    "2026-12-21 15:00"
+    "2026-12-21 15:00",
+    "2026-12-21 16:30"
   ]
 }
