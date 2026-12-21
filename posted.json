@@ -1846,10 +1846,27 @@
       "link": "https://thedefiant.io/converge/people/court-backs-allman-as-ondo-ceo-de-bode-stays-for-now",
       "headline": "",
       "source_title": "Court Backs Allman as Ondo CEO; De Bode Stays for Now"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://forklog.com/news/haker-vypustil-2-septilliona-poddelnyh-doge-i-pohitil-5-mln",
+      "headline": "Хакер випустив 2 септильйони підроблених DOGE через міст doge.gay",
+      "source_title": "Хакер выпустил 2 септиллиона поддельных DOGE и похитил $5 млн"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://thedefiant.io/news/hacks/doge-gay-bridge-exploit-yields-1-353-eth-in-one-sale",
+      "headline": "",
+      "source_title": "Doge.gay Bridge Exploit Yields 1,353 ETH in One Sale"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+      "headline": "",
+      "source_title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million"
     }
   ],
   "slots": [
-    "2026-12-14 21:30",
     "2026-12-15 09:00",
     "2026-12-15 10:30",
     "2026-12-15 13:30",
@@ -1908,6 +1925,7 @@
     "2026-12-20 19:30",
     "2026-12-20 21:00",
     "2026-12-20 21:30",
-    "2026-12-21 09:00"
+    "2026-12-21 09:00",
+    "2026-12-21 10:30"
   ]
 }
