@@ -1960,10 +1960,45 @@
       "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "Міст TAC зламали втретє за рік на фоні падіння токена на 88 відсотків",
       "source_title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "Bitmine накопичила 5% від загальної пропозиції Ethereum",
+      "source_title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://incrypted.com/bitmine-dostygla-tsely-po-nakoplenyju-5-ot-predlozhenyja-ethereum/",
+      "headline": "",
+      "source_title": "BitMine достигла цели по накоплению 5% от предложения Ethereum"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://forklog.com/bitmine-nakopila-5-predlozheniya-ethereum",
+      "headline": "",
+      "source_title": "BitMine накопила 5% предложения Ethereum"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
+      "headline": "",
+      "source_title": "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+      "headline": "",
+      "source_title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/bitmine-says-it-reached-its-5-ether-supply-target",
+      "headline": "",
+      "source_title": "BitMine Says It Reached Its 5% Ether Supply Target"
     }
   ],
   "slots": [
-    "2026-12-15 19:30",
     "2026-12-15 21:00",
     "2026-12-15 21:30",
     "2026-12-16 09:00",
@@ -2022,6 +2057,7 @@
     "2026-12-21 15:00",
     "2026-12-21 16:30",
     "2026-12-21 18:00",
-    "2026-12-21 19:30"
+    "2026-12-21 19:30",
+    "2026-12-21 21:00"
   ]
 }
