@@ -1942,10 +1942,21 @@
       "link": "https://thedefiant.io/news/cefi/strategy-sells-common-stock-to-buy-back-328m-of-strc",
       "headline": "",
       "source_title": "Strategy Sells Common Stock to Buy Back $328M of STRC"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://incrypted.com/smy-uznaly-o-sokrashchenyy-rashodov-kucoin-na-fone-sanktsyj-es/",
+      "headline": "KuCoin скорочує витрати через санкції ЄС проти Росії",
+      "source_title": "СМИ узнали о сокращении расходов KuCoin на фоне санкций ЕС"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://cryptonews.com/news/kucoin-bitcoin-holdings-fall-eu-ban/",
+      "headline": "",
+      "source_title": "KuCoin’s bitcoin holdings fall 14% since EU ban as KCS drops 11% on Monday"
     }
   ],
   "slots": [
-    "2026-12-15 16:30",
     "2026-12-15 18:00",
     "2026-12-15 19:30",
     "2026-12-15 21:00",
@@ -2004,6 +2015,7 @@
     "2026-12-21 12:00",
     "2026-12-21 13:30",
     "2026-12-21 15:00",
-    "2026-12-21 16:30"
+    "2026-12-21 16:30",
+    "2026-12-21 18:00"
   ]
 }
