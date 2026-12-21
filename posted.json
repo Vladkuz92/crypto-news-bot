@@ -1876,10 +1876,27 @@
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRXh5blZyS3NZaEdFRnNQa214MmZvSmN3eEJMUGNiQ2p0a2UwOGZURmwtWHFVa0tjZzVTeXRfZVNvRXJkdlpOc2hpcGwwalE5LWVqajFCUmNudWVoV2hFdWZtT0FNcVYzaEdLelFZN1VLLW56Yjl6VktXVHJSa0ktbEppd3VRcnZzWEZQLThpRHRXTy1JN2htLThkWXNqcWpTNVFMcGJmb0pFUEtCaFJXSTYyRXV3dnlNVHJsStIBwgFBVV95cUxQLVh2U3JRZFhFU3FJUExESFZTSkh2d2YxUU45VHVWV2dZQ0hHWHh2cHhzeU0yX2xfV1ZyS25rRjhWVEd3YmNnbG5lbGdkellyNVNqNVFpTTl1Q2IwOTBJSGZ5YVpmYkZVU0RLbkNTV3M1MzBMRXdNLU85alg3bmF6QXNTYkJPTmlsT2Z4QTBIV1hsc2puNHFUajNoMFFwYTdhSXFFRHV2c3NhVDVkdmU4Tnp6VnJXdEU2ODU3TXRNMkh1Zw?oc=5",
       "headline": "",
       "source_title": "Binance запустить українську криптобіржу: які послуги з гривнею отримають користувачі - Politeka"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://forklog.com/news/ai/ii-agenty-openai-sygrali-virtualnuyu-svadbu-i-sozdali-model-doch",
+      "headline": "ІІ-агенти OpenAI провели віртуальне весілля та створили модель-доньку",
+      "source_title": "ИИ-агенты OpenAI сыграли виртуальную «свадьбу» и создали модель-«дочь»"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
+      "headline": "",
+      "source_title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://thedefiant.io/frontier/ai/openai-halts-internal-ai-test-over-unapproved-web-access",
+      "headline": "",
+      "source_title": "OpenAI Halts Internal AI Test Over Unapproved Web Access"
     }
   ],
   "slots": [
-    "2026-12-15 10:30",
     "2026-12-15 13:30",
     "2026-12-15 15:00",
     "2026-12-15 16:30",
@@ -1938,6 +1955,7 @@
     "2026-12-20 21:30",
     "2026-12-21 09:00",
     "2026-12-21 10:30",
-    "2026-12-21 12:00"
+    "2026-12-21 12:00",
+    "2026-12-21 13:30"
   ]
 }
