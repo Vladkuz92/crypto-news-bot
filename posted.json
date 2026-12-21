@@ -1864,10 +1864,21 @@
       "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
       "headline": "",
       "source_title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://www.coindesk.com/uk/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
+      "headline": "Binance називає Україну ключовим ринком та розглядає запуск місцевої біржі",
+      "source_title": "Binance називає Україну ключовим ринком, але не підтверджує планів запуску місцевої біржі у 2027 році - CoinDesk"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRXh5blZyS3NZaEdFRnNQa214MmZvSmN3eEJMUGNiQ2p0a2UwOGZURmwtWHFVa0tjZzVTeXRfZVNvRXJkdlpOc2hpcGwwalE5LWVqajFCUmNudWVoV2hFdWZtT0FNcVYzaEdLelFZN1VLLW56Yjl6VktXVHJSa0ktbEppd3VRcnZzWEZQLThpRHRXTy1JN2htLThkWXNqcWpTNVFMcGJmb0pFUEtCaFJXSTYyRXV3dnlNVHJsStIBwgFBVV95cUxQLVh2U3JRZFhFU3FJUExESFZTSkh2d2YxUU45VHVWV2dZQ0hHWHh2cHhzeU0yX2xfV1ZyS25rRjhWVEd3YmNnbG5lbGdkellyNVNqNVFpTTl1Q2IwOTBJSGZ5YVpmYkZVU0RLbkNTV3M1MzBMRXdNLU85alg3bmF6QXNTYkJPTmlsT2Z4QTBIV1hsc2puNHFUajNoMFFwYTdhSXFFRHV2c3NhVDVkdmU4Tnp6VnJXdEU2ODU3TXRNMkh1Zw?oc=5",
+      "headline": "",
+      "source_title": "Binance запустить українську криптобіржу: які послуги з гривнею отримають користувачі - Politeka"
     }
   ],
   "slots": [
-    "2026-12-15 09:00",
     "2026-12-15 10:30",
     "2026-12-15 13:30",
     "2026-12-15 15:00",
@@ -1926,6 +1937,7 @@
     "2026-12-20 21:00",
     "2026-12-20 21:30",
     "2026-12-21 09:00",
-    "2026-12-21 10:30"
+    "2026-12-21 10:30",
+    "2026-12-21 12:00"
   ]
 }
