@@ -1828,10 +1828,27 @@
       "link": "https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/",
       "headline": "",
       "source_title": "Metaplanet fell 371,104 voting rights short of quorum. Which votes still count?"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+      "headline": "ONDO впав на 14% після рішення суду Делаверу щодо контролю над Ondo Finance",
+      "source_title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://forklog.com/wsj-mat-pokojnogo-osnovatelya-ondo-vyigrala-sud-za-kontrol-nad-kompaniej",
+      "headline": "",
+      "source_title": "WSJ: мать покойного основателя Ondo выиграла суд за контроль над компанией"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://thedefiant.io/converge/people/court-backs-allman-as-ondo-ceo-de-bode-stays-for-now",
+      "headline": "",
+      "source_title": "Court Backs Allman as Ondo CEO; De Bode Stays for Now"
     }
   ],
   "slots": [
-    "2026-12-14 21:00",
     "2026-12-14 21:30",
     "2026-12-15 09:00",
     "2026-12-15 10:30",
@@ -1890,6 +1907,7 @@
     "2026-12-20 18:00",
     "2026-12-20 19:30",
     "2026-12-20 21:00",
-    "2026-12-20 21:30"
+    "2026-12-20 21:30",
+    "2026-12-21 09:00"
   ]
 }
