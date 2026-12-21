@@ -1894,10 +1894,27 @@
       "link": "https://thedefiant.io/frontier/ai/openai-halts-internal-ai-test-over-unapproved-web-access",
       "headline": "",
       "source_title": "OpenAI Halts Internal AI Test Over Unapproved Web Access"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://incrypted.com/adam-bek-dopustyl-peremeshchenye-bytkoynov-satoshy-nakamoto/",
+      "headline": "Адам Бек припустив можливість переміщення біткоїнів Сатоші Накамото",
+      "source_title": "Адам Бэк допустил перемещение биткоинов Сатоши Накамото"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+      "headline": "",
+      "source_title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?"
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://www.newsbtc.com/bitcoin-news/adam-back-satoshi-nakamoto-bitcoin/",
+      "headline": "",
+      "source_title": "Adam Back Thinks Satoshi Nakamoto Will Finally Move His Bitcoin"
     }
   ],
   "slots": [
-    "2026-12-15 13:30",
     "2026-12-15 15:00",
     "2026-12-15 16:30",
     "2026-12-15 18:00",
@@ -1956,6 +1973,7 @@
     "2026-12-21 09:00",
     "2026-12-21 10:30",
     "2026-12-21 12:00",
-    "2026-12-21 13:30"
+    "2026-12-21 13:30",
+    "2026-12-21 15:00"
   ]
 }
