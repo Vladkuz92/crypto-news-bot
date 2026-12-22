@@ -2134,10 +2134,27 @@
       "link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "Russia passes bill with up to 5 years in prison for illegal crypto mining"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
+      "headline": "CFTC судиться з Каліфорнією через блокування спортивних контрактів Kalshi",
+      "source_title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://cryptonews.com/news/cftc-sues-california-kalshi/",
+      "headline": "",
+      "source_title": "CFTC sues California to stop its ban on Kalshi sports contracts"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://thedefiant.io/news/regulation/cftc-sues-california-over-bid-to-block-kalshi-sports-trades",
+      "headline": "",
+      "source_title": "CFTC Sues California Over Bid to Block Kalshi Sports Trades"
     }
   ],
   "slots": [
-    "2026-12-16 18:00",
     "2026-12-16 19:30",
     "2026-12-16 21:00",
     "2026-12-16 21:30",
@@ -2196,6 +2213,7 @@
     "2026-12-22 13:30",
     "2026-12-22 15:00",
     "2026-12-22 16:30",
-    "2026-12-22 18:00"
+    "2026-12-22 18:00",
+    "2026-12-22 19:30"
   ]
 }
