@@ -2152,10 +2152,21 @@
       "link": "https://thedefiant.io/news/regulation/cftc-sues-california-over-bid-to-block-kalshi-sports-trades",
       "headline": "",
       "source_title": "CFTC Sues California Over Bid to Block Kalshi Sports Trades"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+      "headline": "Circle виділяє 300 млн доларів на партнерство з платформою Variational",
+      "source_title": "Circle backs Variational with $300 million as Omni moves to Arc"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational"
     }
   ],
   "slots": [
-    "2026-12-16 19:30",
     "2026-12-16 21:00",
     "2026-12-16 21:30",
     "2026-12-17 09:00",
@@ -2214,6 +2225,7 @@
     "2026-12-22 15:00",
     "2026-12-22 16:30",
     "2026-12-22 18:00",
-    "2026-12-22 19:30"
+    "2026-12-22 19:30",
+    "2026-12-22 21:00"
   ]
 }
