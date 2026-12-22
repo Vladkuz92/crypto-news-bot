@@ -2038,10 +2038,21 @@
       "link": "https://thedefiant.io/converge/cefi/bitgo-wins-100-million-ruling-in-galaxy-merger-fight",
       "headline": "",
       "source_title": "BitGo Wins $100 Million Ruling in Galaxy Merger Fight"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://incrypted.com/bitget-eu-poluchyla-lytsenzyju-micar-v-avstryy-y-otkryla-shtab-kvartyru-v-vene/",
+      "headline": "Bitget EU отримала ліцензію MiCAR в Австрії та відкрила штаб-квартиру у Відні",
+      "source_title": "Bitget EU получила лицензию MiCAR в Австрии и открыла штаб-квартиру в Вене"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss_tag_mica&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Bitget secures MiCA license in Austria, eyes European expansion"
     }
   ],
   "slots": [
-    "2026-12-16 10:30",
     "2026-12-16 12:00",
     "2026-12-16 13:30",
     "2026-12-16 15:00",
@@ -2100,6 +2111,7 @@
     "2026-12-21 21:00",
     "2026-12-21 21:30",
     "2026-12-22 09:00",
-    "2026-12-22 10:30"
+    "2026-12-22 10:30",
+    "2026-12-22 12:00"
   ]
 }
