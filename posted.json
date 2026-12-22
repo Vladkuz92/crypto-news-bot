@@ -2020,10 +2020,27 @@
       "link": "https://thedefiant.io/news/regulation/congress-passes-war-and-death-contracts-bill-for-registered-markets",
       "headline": "",
       "source_title": "Congress Passes War and Death Contracts Bill for Registered Markets"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+      "headline": "Galaxy Digital має виплатити BitGo 100 мільйонів доларів за розірвання угоди",
+      "source_title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "BitGo wins $100M ruling against Galaxy Digital over failed merger"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://thedefiant.io/converge/cefi/bitgo-wins-100-million-ruling-in-galaxy-merger-fight",
+      "headline": "",
+      "source_title": "BitGo Wins $100 Million Ruling in Galaxy Merger Fight"
     }
   ],
   "slots": [
-    "2026-12-16 09:00",
     "2026-12-16 10:30",
     "2026-12-16 12:00",
     "2026-12-16 13:30",
@@ -2082,6 +2099,7 @@
     "2026-12-21 19:30",
     "2026-12-21 21:00",
     "2026-12-21 21:30",
-    "2026-12-22 09:00"
+    "2026-12-22 09:00",
+    "2026-12-22 10:30"
   ]
 }
