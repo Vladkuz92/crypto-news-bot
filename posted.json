@@ -1996,10 +1996,33 @@
       "link": "https://thedefiant.io/converge/tradfi-and-fintech/bitmine-says-it-reached-its-5-ether-supply-target",
       "headline": "",
       "source_title": "BitMine Says It Reached Its 5% Ether Supply Target"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "Конгрес США схвалив законопроект DEATH BETS Act про заборону ставок на смерть і війни",
+      "source_title": "US Congress passes bill to ban prediction market bets on war, death"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://forklog.com/kongress-ssha-odobril-zakonoproekt-death-bets-act",
+      "headline": "",
+      "source_title": "Конгресс США одобрил законопроект DEATH BETS Act"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
+      "headline": "",
+      "source_title": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://thedefiant.io/news/regulation/congress-passes-war-and-death-contracts-bill-for-registered-markets",
+      "headline": "",
+      "source_title": "Congress Passes War and Death Contracts Bill for Registered Markets"
     }
   ],
   "slots": [
-    "2026-12-15 21:30",
     "2026-12-16 09:00",
     "2026-12-16 10:30",
     "2026-12-16 12:00",
@@ -2058,6 +2081,7 @@
     "2026-12-21 18:00",
     "2026-12-21 19:30",
     "2026-12-21 21:00",
-    "2026-12-21 21:30"
+    "2026-12-21 21:30",
+    "2026-12-22 09:00"
   ]
 }
