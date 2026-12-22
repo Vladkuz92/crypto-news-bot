@@ -2068,10 +2068,33 @@
       "link": "https://thedefiant.io/news/blockchains/eclipse-sets-february-eth-bridge-cutoffs-before-shutdown",
       "headline": "",
       "source_title": "Eclipse Sets February ETH Bridge Cutoffs Before Shutdown"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "Bitmax планує продати всі свої біткоїни та перейти у USDT",
+      "source_title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://forklog.com/news/yuzhnokorejskaya-bitmax-reshila-prodat-vse-bitkoiny",
+      "headline": "",
+      "source_title": "Южнокорейская Bitmax решила продать все биткоины"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://bitcoinist.com/solana-price-six-day-gain-december/",
+      "headline": "",
+      "source_title": "Solana Price Falls 4.56% in 24 Hours, Erasing 74% of a 6 Day Gain"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/bitmax-shares-hit-limit-as-it-plans-full-bitcoin-exit",
+      "headline": "",
+      "source_title": "Bitmax Shares Hit Limit as It Plans Full Bitcoin Exit"
     }
   ],
   "slots": [
-    "2026-12-16 13:30",
     "2026-12-16 15:00",
     "2026-12-16 16:30",
     "2026-12-16 18:00",
@@ -2130,6 +2153,7 @@
     "2026-12-22 09:00",
     "2026-12-22 10:30",
     "2026-12-22 12:00",
-    "2026-12-22 13:30"
+    "2026-12-22 13:30",
+    "2026-12-22 15:00"
   ]
 }
