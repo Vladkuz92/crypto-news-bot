@@ -2092,10 +2092,39 @@
       "link": "https://thedefiant.io/converge/tradfi-and-fintech/bitmax-shares-hit-limit-as-it-plans-full-bitcoin-exit",
       "headline": "",
       "source_title": "Bitmax Shares Hit Limit as It Plans Full Bitcoin Exit"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://forklog.com/parlament-ekvadora-odobril-dopusk-stejblkoinov-k-platezhnoj-sisteme",
+      "headline": "Парламент Еквадору схвалив використання стейблкоїнів у платіжній системі",
+      "source_title": "Парламент Эквадора одобрил допуск стейблкоинов к платежной системе"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://thedefiant.io/converge/regulation/ecuador-s-assembly-passes-reform-with-stablecoin-provision",
+      "headline": "",
+      "source_title": "Ecuador’s Assembly Passes Reform With Stablecoin Provision"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://forklog.com/yuzhnaya-koreya-podgotovit-pravila-dlya-transgranichnyh-stejblkoinov",
+      "headline": "",
+      "source_title": "Южная Корея подготовит правила для трансграничных стейблкоинов"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://thedefiant.io/converge/regulation/south-korea-plans-rules-for-cross-border-stablecoins",
+      "headline": "",
+      "source_title": "South Korea Plans Rules for Cross-Border Stablecoins"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://cryptoslate.com/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-to-own-crypto/",
+      "headline": "",
+      "source_title": "Coinbase could bring stablecoins to 43 million users without convincing them to own crypto"
     }
   ],
   "slots": [
-    "2026-12-16 15:00",
     "2026-12-16 16:30",
     "2026-12-16 18:00",
     "2026-12-16 19:30",
@@ -2154,6 +2183,7 @@
     "2026-12-22 10:30",
     "2026-12-22 12:00",
     "2026-12-22 13:30",
-    "2026-12-22 15:00"
+    "2026-12-22 15:00",
+    "2026-12-22 16:30"
   ]
 }
