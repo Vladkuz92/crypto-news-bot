@@ -2122,10 +2122,21 @@
       "link": "https://cryptoslate.com/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-to-own-crypto/",
       "headline": "",
       "source_title": "Coinbase could bring stablecoins to 43 million users without convincing them to own crypto"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://forklog.com/gosduma-rf-odobrila-ugolovnoe-nakazanie-za-nezakonnyj-majning",
+      "headline": "Держдума РФ схвалила кримінальну відповідальність за незаконний майнінг",
+      "source_title": "Госдума РФ одобрила уголовное наказание за незаконный майнинг"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Russia passes bill with up to 5 years in prison for illegal crypto mining"
     }
   ],
   "slots": [
-    "2026-12-16 16:30",
     "2026-12-16 18:00",
     "2026-12-16 19:30",
     "2026-12-16 21:00",
@@ -2184,6 +2195,7 @@
     "2026-12-22 12:00",
     "2026-12-22 13:30",
     "2026-12-22 15:00",
-    "2026-12-22 16:30"
+    "2026-12-22 16:30",
+    "2026-12-22 18:00"
   ]
 }
