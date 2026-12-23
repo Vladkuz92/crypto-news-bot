@@ -2,21 +2,6 @@
   "posted": [
     {
       "date": "2026-12-06",
-      "link": "https://forklog.com/news/bitkoin-otygral-chast-poter-na-fone-zayavleniya-anthropic-i-openai-o-kriptografii",
-      "headline": ""
-    },
-    {
-      "date": "2026-12-06",
-      "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "headline": ""
-    },
-    {
-      "date": "2026-12-06",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
-      "headline": ""
-    },
-    {
-      "date": "2026-12-06",
       "link": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
       "headline": ""
     },
@@ -2382,10 +2367,27 @@
       "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "Crypto exchange Paribu to cover losses after hot wallet theft"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "Австралія, Швейцарія та Японія обмежують онлайн-сервіси через кіберзагрози",
+      "source_title": "Governments take services offline as AI hackers threaten Christmas"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://forklog.com/news/ai/gosuchrezhdeniya-ryada-stran-ogranichili-rabotu-onlajn-servisov-na-prazdniki-iz-za-ugrozy-kiberatak",
+      "headline": "",
+      "source_title": "Госучреждения ряда стран ограничили работу онлайн-сервисов на праздники из-за угрозы кибератак"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://thedefiant.io/frontier/security/agencies-limit-online-services-over-holiday-cyber-risk",
+      "headline": "",
+      "source_title": "Agencies Limit Online Services Over Holiday Cyber Risk"
     }
   ],
   "slots": [
-    "2026-12-17 15:00",
     "2026-12-17 16:30",
     "2026-12-17 18:00",
     "2026-12-17 19:30",
@@ -2444,6 +2446,7 @@
     "2026-12-23 12:00",
     "2026-12-23 13:30",
     "2026-12-23 15:00",
-    "2026-12-23 16:30"
+    "2026-12-23 16:30",
+    "2026-12-23 18:00"
   ]
 }
