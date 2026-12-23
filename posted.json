@@ -2338,10 +2338,33 @@
       "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "China takes another swing at Bitcoin mining, this time targets rig production"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+      "headline": "Інвестор з ОАЕ передав 49% акцій World Liberty Financial американському трасту",
+      "source_title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://forklog.com/wsj-investory-iz-oae-vyshli-iz-kriptoproekta-semi-trampa",
+      "headline": "",
+      "source_title": "WSJ: инвесторы из ОАЭ вышли из криптопроекта семьи Трампа"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "UAE investor exits 49% WLFI stake ahead of US probes: Report"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://www.newsbtc.com/news/world-liberty-financial-uae-stake/",
+      "headline": "",
+      "source_title": "Who Owns the 49% Stake in Trump Crypto Firm World Liberty Financial?"
     }
   ],
   "slots": [
-    "2026-12-17 12:00",
     "2026-12-17 13:30",
     "2026-12-17 15:00",
     "2026-12-17 16:30",
@@ -2400,6 +2423,7 @@
     "2026-12-22 21:30",
     "2026-12-23 10:30",
     "2026-12-23 12:00",
-    "2026-12-23 13:30"
+    "2026-12-23 13:30",
+    "2026-12-23 15:00"
   ]
 }
