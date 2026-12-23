@@ -2320,10 +2320,27 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSHBBMFZBejNDdHpBLU15ajBKdDhGbWF3TGZjNjZIS21XTTdUbUpKaGVTQWxkX2dCMGZUaFRLR2hKTXpSOGRSZ19NV3hPM0pqQnZQOXU3a3JxWER5MzN3SzZjRzZ4d09PS19jdmZiTi1mcS0zbFE3SHl1Mms5aXZZSFc3TEtkNnlQaXJ5anhOWDNVSElVWWpmSdIBngFBVV95cUxQUk5EX1NzTm5ZVUdCODBxa3JrWFZROWdabWlpcjgzSklxVjVGRUZHajJCTnJLSlNlRTBLLXN3ZmNYV0xRVHZ0ZGZ0NlZXakc2d0dVMU4tMG9waklNNGQtMkg1R3BFV0IwMDFPM2VLWVVyV2xXeVh5OW40LU1XMFAzcXA5SWlEaTRpNjRyRk94aDJBbG9qak5jaWRlRmtsQQ?oc=5",
       "headline": "",
       "source_title": "Податок на криптовалюту в Україні 2027: правила закону №10225-д | The Page - The Page"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://cryptonews.com/news/china-ndrc-draft-mining-ban-rigs-pools/",
+      "headline": "Китай планує розширити заборону на виробництво обладнання для майнінгу",
+      "source_title": "China drafts rule extending its crypto mining ban to rig production and mining pools"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://forklog.com/kitaj-predlozhil-zapretit-proizvodstvo-oborudovaniya-dlya-majninga",
+      "headline": "",
+      "source_title": "Китай предложил запретить производство оборудования для майнинга"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "China takes another swing at Bitcoin mining, this time targets rig production"
     }
   ],
   "slots": [
-    "2026-12-17 10:30",
     "2026-12-17 12:00",
     "2026-12-17 13:30",
     "2026-12-17 15:00",
@@ -2382,6 +2399,7 @@
     "2026-12-22 21:00",
     "2026-12-22 21:30",
     "2026-12-23 10:30",
-    "2026-12-23 12:00"
+    "2026-12-23 12:00",
+    "2026-12-23 13:30"
   ]
 }
