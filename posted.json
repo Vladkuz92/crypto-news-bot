@@ -2,16 +2,6 @@
   "posted": [
     {
       "date": "2026-12-06",
-      "link": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
-      "headline": ""
-    },
-    {
-      "date": "2026-12-06",
-      "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-      "headline": ""
-    },
-    {
-      "date": "2026-12-06",
       "link": "https://thedefiant.io/frontier/ai/openai-and-anthropic-say-ai-tests-found-cryptography-flaws",
       "headline": ""
     },
@@ -2385,10 +2375,21 @@
       "link": "https://thedefiant.io/frontier/security/agencies-limit-online-services-over-holiday-cyber-risk",
       "headline": "",
       "source_title": "Agencies Limit Online Services Over Holiday Cyber Risk"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/",
+      "headline": "SOL Strategies взяла мільйони в борг на Solana, а тепер продає її у збиток",
+      "source_title": "SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://thedefiant.io/news/tokens/sol-strategies-posts-c-102-1m-loss-discloses-waived-default",
+      "headline": "",
+      "source_title": "SOL Strategies Posts C$102.1M Loss, Discloses Waived Default"
     }
   ],
   "slots": [
-    "2026-12-17 16:30",
     "2026-12-17 18:00",
     "2026-12-17 19:30",
     "2026-12-17 21:00",
@@ -2447,6 +2448,7 @@
     "2026-12-23 13:30",
     "2026-12-23 15:00",
     "2026-12-23 16:30",
-    "2026-12-23 18:00"
+    "2026-12-23 18:00",
+    "2026-12-23 19:30"
   ]
 }
