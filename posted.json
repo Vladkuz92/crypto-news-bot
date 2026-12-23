@@ -2290,10 +2290,39 @@
       "link": "https://thedefiant.io/frontier/ai/metr-warns-of-sabotage-risk-from-anthropic-s-ai-agents",
       "headline": "",
       "source_title": "METR Warns of Sabotage Risk From Anthropic’s AI Agents"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://epravda.com.ua/biznes/zelenskiy-pidpisav-zakoni-pro-derzhbyudzhet-ta-rinok-kriptovalyut-829017/",
+      "headline": "Володимир Зеленський підписав закони про Держбюджет-2027 та ринок криптовалют",
+      "source_title": "Зеленський підписав закони про Держбюджет та ринок криптовалют"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLTN0TGdWZVMtN3ZmRmppRm1NTjNVeTZPTy1HXy1SUW9VU3NUTWtHRml6UDM5b0U4UnZLNlhrWWRKUEoyWXRjdThMQ1E3d0VEVEZwVHQ2a0FRcC16M1RUNGZXS2N6bjVpTm5nMlltdWJUVWEzYUp6QVV1T1Q4eHFiTXBBcnhaTF8tdU43aHBTeFNLS2l2S2E4M1RIRXVJVEJXWFcyQ0pWNFRqZzVXNFdya2FBckFjdU9kTEhlRzNsNWhCc3J1T09B0gHMAUFVX3lxTFBYQmphZjJwdGJya0RoT3dqT08tY3FTWG11V2I2VXpxOFRqbl9URTA2ckpFSmotMlNNTkIxZllvdVRxaEhkNW8tSGxvWVp3ZHQ4SFloRlRkWGpYVlhkaTVGOVhkWVgtUGxqVjI4QnpxaVo4S21vMUs2bWdVRjUzNExhdzlzUVpsNmpiTDhxZHRmaXlTa3lCdEc2UEZraGwwYXNEcGpHb2pRaHZjTWYtVDVhMlVqeWhGU0VfWC1aejJteFpRNHkxcjBIU0Rnag?oc=5",
+      "headline": "",
+      "source_title": "Українці платитимуть податок за новими правилами: президент підписав закон - Главком"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://incrypted.com/prezydent-podpysal-zakon-o-regulyrovanyy-kryptorynka-v-ukrayne/",
+      "headline": "",
+      "source_title": "Президент подписал закон о регулировании крипторынка в Украине"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV0dlazQ3bkxjODFELUJoNTEzUEdFOEZaaklQc2hIUENiRkhndVV1SDNoNDNURUtpNDRRTE1ZVnVGOUZxMTZXSXNCTGp2ZUpLVzZxQUl6Q2RNZGpqTW52NE0ybUh1d0JhaEQ5c090cmF6eEVEeldaNm4xalZPVFVlR0Vkc2V0MmZWT0lPNF9VSTdIX2czUURLQ0dPeHBXV1JGLVltdk5uU2ZkR3Buck9HRW9uWnlkMFB0VnNVYTlPSGxmWWQtSXFfa05BNTVVWDRqSnYzUHExeXdzTU5nQ0FWWWlndVo?oc=5",
+      "headline": "",
+      "source_title": "Криптовалюта в Україні виходить із тіні: Зеленський підписав закон про легалізацію та оподаткування криптоактивів - Судово-юридична газета"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSHBBMFZBejNDdHpBLU15ajBKdDhGbWF3TGZjNjZIS21XTTdUbUpKaGVTQWxkX2dCMGZUaFRLR2hKTXpSOGRSZ19NV3hPM0pqQnZQOXU3a3JxWER5MzN3SzZjRzZ4d09PS19jdmZiTi1mcS0zbFE3SHl1Mms5aXZZSFc3TEtkNnlQaXJ5anhOWDNVSElVWWpmSdIBngFBVV95cUxQUk5EX1NzTm5ZVUdCODBxa3JrWFZROWdabWlpcjgzSklxVjVGRUZHajJCTnJLSlNlRTBLLXN3ZmNYV0xRVHZ0ZGZ0NlZXakc2d0dVMU4tMG9waklNNGQtMkg1R3BFV0IwMDFPM2VLWVVyV2xXeVh5OW40LU1XMFAzcXA5SWlEaTRpNjRyRk94aDJBbG9qak5jaWRlRmtsQQ?oc=5",
+      "headline": "",
+      "source_title": "Податок на криптовалюту в Україні 2027: правила закону №10225-д | The Page - The Page"
     }
   ],
   "slots": [
-    "2026-12-17 09:00",
     "2026-12-17 10:30",
     "2026-12-17 12:00",
     "2026-12-17 13:30",
@@ -2352,6 +2381,7 @@
     "2026-12-22 19:30",
     "2026-12-22 21:00",
     "2026-12-22 21:30",
-    "2026-12-23 10:30"
+    "2026-12-23 10:30",
+    "2026-12-23 12:00"
   ]
 }
