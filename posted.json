@@ -2,16 +2,6 @@
   "posted": [
     {
       "date": "2026-12-06",
-      "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-      "headline": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI"
-    },
-    {
-      "date": "2026-12-06",
-      "link": "https://cryptoslate.com/openai-and-anthropic-report-cryptographic-weaknesses-did-the-nsa-know-first/",
-      "headline": ""
-    },
-    {
-      "date": "2026-12-06",
       "link": "https://forklog.com/news/bitkoin-otygral-chast-poter-na-fone-zayavleniya-anthropic-i-openai-o-kriptografii",
       "headline": ""
     },
@@ -2362,10 +2352,39 @@
       "link": "https://www.newsbtc.com/news/world-liberty-financial-uae-stake/",
       "headline": "",
       "source_title": "Who Owns the 49% Stake in Trump Crypto Firm World Liberty Financial?"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "Турецька біржа Paribu підтвердила викрадення 13.6 млн доларів з гарячих гаманців",
+      "source_title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://forklog.com/kriptobirzha-paribu-poobeshhala-kompensirovat-poteri-klientov-posle-vzloma",
+      "headline": "",
+      "source_title": "Криптобиржа Paribu пообещала покрыть ущерб от взлома"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://incrypted.com/paribu-objasnyla-kak-ostanovyla-ataku-na-gorjachye-koshelky-byrzha-poobeshchala-kompensyrovat-potery-klyentam/",
+      "headline": "",
+      "source_title": "Paribu объяснила, как остановила атаку на горячие кошельки: биржа пообещала компенсировать потери клиентам"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://thedefiant.io/news/hacks/paribu-halts-withdrawals-after-hot-wallet-incident",
+      "headline": "",
+      "source_title": "Paribu Puts Theft at $13.6M, Starts Reopening Withdrawals"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Crypto exchange Paribu to cover losses after hot wallet theft"
     }
   ],
   "slots": [
-    "2026-12-17 13:30",
     "2026-12-17 15:00",
     "2026-12-17 16:30",
     "2026-12-17 18:00",
@@ -2424,6 +2443,7 @@
     "2026-12-23 10:30",
     "2026-12-23 12:00",
     "2026-12-23 13:30",
-    "2026-12-23 15:00"
+    "2026-12-23 15:00",
+    "2026-12-23 16:30"
   ]
 }
