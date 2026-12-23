@@ -2,31 +2,6 @@
   "posted": [
     {
       "date": "2026-12-06",
-      "link": "https://thedefiant.io/frontier/ai/openai-and-anthropic-say-ai-tests-found-cryptography-flaws",
-      "headline": ""
-    },
-    {
-      "date": "2026-12-06",
-      "link": "https://incrypted.com/bytkoyn-mayner-peremestyl-4650-btc-na-241-mln-posle-pochty-17-let-bezdeyatelnosty/",
-      "headline": "Майнер епохи Сатоші перемістив 4650 BTC після 17 років сну"
-    },
-    {
-      "date": "2026-12-06",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-miner-wallets-10800-btc/",
-      "headline": ""
-    },
-    {
-      "date": "2026-12-06",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
-      "headline": ""
-    },
-    {
-      "date": "2026-12-06",
-      "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-      "headline": "Ethereum Foundation рекомендує вивести кошти з Tornado Cash через вразливість"
-    },
-    {
-      "date": "2026-12-06",
       "link": "https://thedefiant.io/news/security/ethereum-foundation-urges-tornado-cash-withdrawals",
       "headline": ""
     },
@@ -2387,10 +2362,39 @@
       "link": "https://thedefiant.io/news/tokens/sol-strategies-posts-c-102-1m-loss-discloses-waived-default",
       "headline": "",
       "source_title": "SOL Strategies Posts C$102.1M Loss, Discloses Waived Default"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "Bitcoin торгується біля $47 000 через очікування підвищення ставки в США",
+      "source_title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://cryptoslate.com/bitcoins-inflation-selloff-was-twice-as-severe-as-usual-despite-few-surprises-in-the-data/",
+      "headline": "",
+      "source_title": "Bitcoin’s inflation selloff was twice as severe as usual despite few surprises in the data"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
+      "headline": "",
+      "source_title": "Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://thedefiant.io/news/markets/us-core-inflation-rises-to-3-4-as-monthly-pace-slows",
+      "headline": "",
+      "source_title": "US Core Inflation Rises to 3.4% as Monthly Pace Slows"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://cryptoslate.com/bitcoin-short-squeeze-faded-as-spot-sellers-took-the-lead/",
+      "headline": "",
+      "source_title": "Bitcoin short squeeze faded as spot sellers took the lead"
     }
   ],
   "slots": [
-    "2026-12-17 18:00",
     "2026-12-17 19:30",
     "2026-12-17 21:00",
     "2026-12-17 21:30",
@@ -2449,6 +2453,7 @@
     "2026-12-23 15:00",
     "2026-12-23 16:30",
     "2026-12-23 18:00",
-    "2026-12-23 19:30"
+    "2026-12-23 19:30",
+    "2026-12-23 21:00"
   ]
 }
