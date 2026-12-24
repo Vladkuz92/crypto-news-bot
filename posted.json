@@ -2,12 +2,6 @@
   "posted": [
     {
       "date": "2026-12-07",
-      "link": "https://thedefiant.io/news/markets/bitcoin-rebounds-above-47-000-ether-rises-nearly-17",
-      "headline": "",
-      "source_title": "Bitcoin Rebounds Above $47,000, Ether Rises Nearly 17%"
-    },
-    {
-      "date": "2026-12-07",
       "link": "https://www.newsbtc.com/bitcoin-news/binance-bitcoin-quantum-risk/",
       "headline": "Binance ховає $15,8 мільярда від квантових комп'ютерів 🤖",
       "source_title": "Binance Moves $15.8 Billion in Bitcoin. How Real Is the Quantum Threat?"
@@ -2399,10 +2393,15 @@
       "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://incrypted.com/glava-bitmine-objasnyl-voznagrazhdenye-v-188-mln-nesmotrja-na-nerealyzovannye-ubytky-kompanyy-na-myllyardy-dollarov/",
+      "headline": "Глава Bitmine пояснив виплату $188 млн на тлі збитків від Ethereum",
+      "source_title": "Глава Bitmine объяснил вознаграждение в $188 млн, несмотря на нереализованные убытки компании на миллиарды долларов"
     }
   ],
   "slots": [
-    "2026-12-18 10:30",
     "2026-12-18 12:00",
     "2026-12-18 13:30",
     "2026-12-18 15:00",
@@ -2461,6 +2460,7 @@
     "2026-12-23 21:30",
     "2026-12-24 09:00",
     "2026-12-24 10:30",
-    "2026-12-24 12:00"
+    "2026-12-24 12:00",
+    "2026-12-24 13:30"
   ]
 }
