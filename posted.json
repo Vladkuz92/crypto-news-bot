@@ -2,16 +2,6 @@
   "posted": [
     {
       "date": "2026-12-06",
-      "link": "https://thedefiant.io/news/security/ethereum-foundation-urges-tornado-cash-withdrawals",
-      "headline": ""
-    },
-    {
-      "date": "2026-12-06",
-      "link": "https://incrypted.com/bytkoyn-etf-perezhyly-vtoroy-po-velychyne-nedelnyy-ottok-v-ystoryy-ethereum-fondy-desyatuyu-nedelyu-ubytkov/",
-      "headline": "Спотові біткоїн-ETF зафіксували рекордний відтік у $1,8 млрд за тиждень"
-    },
-    {
-      "date": "2026-12-06",
       "link": "https://bitcoinist.com/crypto-liquidations-market-crash/",
       "headline": ""
     },
@@ -2392,10 +2382,21 @@
       "link": "https://cryptoslate.com/bitcoin-short-squeeze-faded-as-spot-sellers-took-the-lead/",
       "headline": "",
       "source_title": "Bitcoin short squeeze faded as spot sellers took the lead"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://incrypted.com/polytsyja-syngapura-s-pomoshchju-tether-vernula-pochty-4-mln-v-ukradennoj-kryptovaljute-za-shest-chasov/",
+      "headline": "Поліція Сингапуру та Tether повернули $3,8 млн викраденої криптовалюти за шість годин",
+      "source_title": "Полиция Сингапура с помощью Tether вернула почти $4 млн в украденной криптовалюте за шесть часов"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours"
     }
   ],
   "slots": [
-    "2026-12-17 21:00",
     "2026-12-17 21:30",
     "2026-12-18 09:00",
     "2026-12-18 10:30",
@@ -2454,6 +2455,7 @@
     "2026-12-23 18:00",
     "2026-12-23 19:30",
     "2026-12-23 21:00",
-    "2026-12-23 21:30"
+    "2026-12-23 21:30",
+    "2026-12-24 09:00"
   ]
 }
