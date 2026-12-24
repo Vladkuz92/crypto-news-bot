@@ -2,18 +2,6 @@
   "posted": [
     {
       "date": "2026-12-07",
-      "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "headline": "",
-      "source_title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse"
-    },
-    {
-      "date": "2026-12-07",
-      "link": "https://bitcoinmagazine.com/news/tesla-tsla-calls-off-spacex-spcx-merger",
-      "headline": "",
-      "source_title": "Tesla (TSLA) Calls Off SpaceX (SPCX) Merger as Musk Spends Weekend Defending Bitcoin"
-    },
-    {
-      "date": "2026-12-07",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
       "headline": "",
       "source_title": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end"
@@ -2399,10 +2387,21 @@
       "link": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
       "headline": "",
       "source_title": "Drift hack lawsuit tests whether Circle had a legal duty to freeze stolen funds"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://incrypted.com/analytyky-soobshchyly-o-vozmozhnom-vzlome-onyx-na-17-mln/",
+      "headline": "Можливий злом проєкту Onyx та зупинка мосту через втрату 17 млн доларів",
+      "source_title": "Аналитики сообщили о возможном взломе Onyx на $17 млн"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://thedefiant.io/news/hacks/onyx-halts-bridge-after-exploit-involving-over-6b-xcn",
+      "headline": "",
+      "source_title": "Onyx Halts Bridge After Exploit Involving Over 6B XCN"
     }
   ],
   "slots": [
-    "2026-12-18 15:00",
     "2026-12-18 16:30",
     "2026-12-18 18:00",
     "2026-12-18 19:30",
@@ -2461,6 +2460,7 @@
     "2026-12-24 12:00",
     "2026-12-24 13:30",
     "2026-12-24 15:00",
-    "2026-12-24 16:30"
+    "2026-12-24 16:30",
+    "2026-12-24 18:00"
   ]
 }
