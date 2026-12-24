@@ -2,18 +2,6 @@
   "posted": [
     {
       "date": "2026-12-07",
-      "link": "https://www.newsbtc.com/bitcoin-news/binance-bitcoin-quantum-risk/",
-      "headline": "Binance ховає $15,8 мільярда від квантових комп'ютерів 🤖",
-      "source_title": "Binance Moves $15.8 Billion in Bitcoin. How Real Is the Quantum Threat?"
-    },
-    {
-      "date": "2026-12-07",
-      "link": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "headline": "",
-      "source_title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M"
-    },
-    {
-      "date": "2026-12-07",
       "link": "https://thedefiant.io/news/security/binance-moves-340-526-btc-to-limit-quantum-exposure",
       "headline": "",
       "source_title": "Binance Moves 340,526 BTC to Limit Quantum Exposure"
@@ -2399,10 +2387,21 @@
       "link": "https://incrypted.com/glava-bitmine-objasnyl-voznagrazhdenye-v-188-mln-nesmotrja-na-nerealyzovannye-ubytky-kompanyy-na-myllyardy-dollarov/",
       "headline": "Глава Bitmine пояснив виплату $188 млн на тлі збитків від Ethereum",
       "source_title": "Глава Bitmine объяснил вознаграждение в $188 млн, несмотря на нереализованные убытки компании на миллиарды долларов"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://forklog.com/vzlom-butter-network-zatronul-okolo-180-koshelkov-ushherb-otsenili-v-2-8-mln",
+      "headline": "Взлом Butter Network торкнувся близько 180 гаманців",
+      "source_title": "Взлом Butter Network затронул около 180 кошельков: ущерб оценили в $2,8 млн"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://thedefiant.io/news/hacks/blockaid-reports-2-8-million-butter-network-exploit",
+      "headline": "",
+      "source_title": "Butter Network Exploit Reaches Tron, Blockaid Says"
     }
   ],
   "slots": [
-    "2026-12-18 12:00",
     "2026-12-18 13:30",
     "2026-12-18 15:00",
     "2026-12-18 16:30",
@@ -2461,6 +2460,7 @@
     "2026-12-24 09:00",
     "2026-12-24 10:30",
     "2026-12-24 12:00",
-    "2026-12-24 13:30"
+    "2026-12-24 13:30",
+    "2026-12-24 15:00"
   ]
 }
