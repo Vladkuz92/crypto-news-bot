@@ -2,18 +2,6 @@
   "posted": [
     {
       "date": "2026-12-07",
-      "link": "https://thedefiant.io/news/security/binance-moves-340-526-btc-to-limit-quantum-exposure",
-      "headline": "",
-      "source_title": "Binance Moves 340,526 BTC to Limit Quantum Exposure"
-    },
-    {
-      "date": "2026-12-07",
-      "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
-      "headline": "Злиття Tesla та SpaceX скасовано, а біткоїни залишилися 🚀",
-      "source_title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?"
-    },
-    {
-      "date": "2026-12-07",
       "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse"
@@ -2399,10 +2387,21 @@
       "link": "https://thedefiant.io/news/hacks/blockaid-reports-2-8-million-butter-network-exploit",
       "headline": "",
       "source_title": "Butter Network Exploit Reaches Tron, Blockaid Says"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://thedefiant.io/news/regulation/drift-hack-suit-tests-circle-s-duty-to-freeze-usdc",
+      "headline": "Позов користувачів Drift проти Circle щодо обов'язку заморозки USDC",
+      "source_title": "Drift Hack Suit Tests Circle’s Duty to Freeze USDC"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
+      "headline": "",
+      "source_title": "Drift hack lawsuit tests whether Circle had a legal duty to freeze stolen funds"
     }
   ],
   "slots": [
-    "2026-12-18 13:30",
     "2026-12-18 15:00",
     "2026-12-18 16:30",
     "2026-12-18 18:00",
@@ -2461,6 +2460,7 @@
     "2026-12-24 10:30",
     "2026-12-24 12:00",
     "2026-12-24 13:30",
-    "2026-12-24 15:00"
+    "2026-12-24 15:00",
+    "2026-12-24 16:30"
   ]
 }
