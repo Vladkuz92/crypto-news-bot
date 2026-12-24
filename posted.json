@@ -2,18 +2,6 @@
   "posted": [
     {
       "date": "2026-12-07",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
-      "headline": "",
-      "source_title": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end"
-    },
-    {
-      "date": "2026-12-07",
-      "link": "https://forklog.com/news/tesla-i-spacex-prekratili-peregovory-ob-obedinenii",
-      "headline": "",
-      "source_title": "Tesla и SpaceX прекратили переговоры об объединении"
-    },
-    {
-      "date": "2026-12-07",
       "link": "https://thedefiant.io/frontier/technology/tesla-and-spacex-end-merger-talks-without-an-agreement",
       "headline": "",
       "source_title": "Tesla and SpaceX End Merger Talks Without an Agreement"
@@ -2399,10 +2387,21 @@
       "link": "https://thedefiant.io/news/hacks/onyx-halts-bridge-after-exploit-involving-over-6b-xcn",
       "headline": "",
       "source_title": "Onyx Halts Bridge After Exploit Involving Over 6B XCN"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://forklog.com/news/microsoft-raskryla-soderzhanie-perepiski-hakerov-s-ii-agentami",
+      "headline": "Microsoft розкрила зміст переписки хакерів з ІІ-агентами",
+      "source_title": "Microsoft раскрыла содержание переписки хакеров с ИИ-агентами"
+    },
+    {
+      "date": "2026-12-24",
+      "link": "https://incrypted.com/yy-ahenty-atakovaly-fynansovye-uchrezhdenyya-za-30-ceo-microsoft-obyasnyl-novuyu-problemu-kyberbezopasnosty/",
+      "headline": "",
+      "source_title": "ИИ-агенты атаковали финансовые учреждения за $30 — CEO Microsoft объяснил новую проблему кибербезопасности"
     }
   ],
   "slots": [
-    "2026-12-18 16:30",
     "2026-12-18 18:00",
     "2026-12-18 19:30",
     "2026-12-18 21:30",
@@ -2461,6 +2460,7 @@
     "2026-12-24 13:30",
     "2026-12-24 15:00",
     "2026-12-24 16:30",
-    "2026-12-24 18:00"
+    "2026-12-24 18:00",
+    "2026-12-24 19:30"
   ]
 }
