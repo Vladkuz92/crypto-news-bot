@@ -2,12 +2,6 @@
   "posted": [
     {
       "date": "2026-12-07",
-      "link": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
-      "headline": "",
-      "source_title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'"
-    },
-    {
-      "date": "2026-12-07",
       "link": "https://bitcoinmagazine.com/news/strategy-buys-500-bitcoin-at-48270",
       "headline": "",
       "source_title": "Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC"
@@ -2399,10 +2393,15 @@
       "link": "https://incrypted.com/eksperty-bloomberg-predupredyly-o-ryske-massovogo-pojavlenyja-zomby-fondov-na-rynke-krypto-etf/",
       "headline": "",
       "source_title": "Эксперты Bloomberg предупредили о риске массового появления «зомби-фондов» на рынке крипто-ETF"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://forklog.com/news/ft-otsenila-poteri-kapitalizatsii-kriptoproektov-trampa-v-8-5-mlrd",
+      "headline": "Криптоімперія сім'ї Трампа втратила $8,5 млрд за рік",
+      "source_title": "FT: за год криптоимперия семьи Трампа подешевела на $8,5 млрд"
     }
   ],
   "slots": [
-    "2026-12-19 09:00",
     "2026-12-19 10:30",
     "2026-12-19 12:00",
     "2026-12-19 13:30",
@@ -2461,6 +2460,7 @@
     "2026-12-24 19:30",
     "2026-12-24 21:00",
     "2026-12-24 21:30",
-    "2026-12-25 09:00"
+    "2026-12-25 09:00",
+    "2026-12-25 10:30"
   ]
 }
