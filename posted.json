@@ -2,12 +2,6 @@
   "posted": [
     {
       "date": "2026-12-08",
-      "link": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
-      "headline": "Злили весь біткоїн заради штучного інтелекту 🤖",
-      "source_title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion"
-    },
-    {
-      "date": "2026-12-08",
       "link": "https://forklog.com/ionic-digital-izbavilas-ot-vseh-bitkoinov-radi-data-tsentrov",
       "headline": "",
       "source_title": "Ionic Digital избавилась от всех биткоинов ради дата-центров"
@@ -2399,10 +2393,15 @@
       "link": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
       "headline": "",
       "source_title": "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://incrypted.com/v-polshe-pryzvaly-grazhdan-zapastys-nalychnymy-na-fone-rosta-chysla-kyberatak/",
+      "headline": "У Польщі закликали громадян запастися готівкою через зростання кібератак",
+      "source_title": "В Польше призвали граждан запастись наличными на фоне роста числа кибератак"
     }
   ],
   "slots": [
-    "2026-12-19 18:00",
     "2026-12-19 19:30",
     "2026-12-19 21:00",
     "2026-12-19 21:30",
@@ -2461,6 +2460,7 @@
     "2026-12-25 13:30",
     "2026-12-25 15:00",
     "2026-12-25 16:30",
-    "2026-12-25 18:00"
+    "2026-12-25 18:00",
+    "2026-12-25 19:30"
   ]
 }
