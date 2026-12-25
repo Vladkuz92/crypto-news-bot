@@ -2,18 +2,6 @@
   "posted": [
     {
       "date": "2026-12-08",
-      "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-      "headline": "Хакери вимагають у Nestlé $80 млн у криптовалюті 🍫",
-      "source_title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero"
-    },
-    {
-      "date": "2026-12-08",
-      "link": "https://thedefiant.io/news/regulation/eu-proposal-targets-kucoin-austria-bars-eu-unit-from-operating",
-      "headline": "ЄС пропонує заборонити транзакції KuCoin, а Австрія зупинила її підрозділ",
-      "source_title": "EU Proposal Targets KuCoin; Austria Bars EU Unit From Operating"
-    },
-    {
-      "date": "2026-12-08",
       "link": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
       "headline": "Злили весь біткоїн заради штучного інтелекту 🤖",
       "source_title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion"
@@ -2399,10 +2387,21 @@
       "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "Coinbase confirms exploit on Christmas, says user funds safe"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://cryptonews.com/news/bitdeer-us-gaap-restatement-179m-loss/",
+      "headline": "Прибуток Bitdeer у 65.6 млн доларів став збитком через правила обліку США",
+      "source_title": "Bitdeer’s $65.6M 2025 profit becomes a $179.2M loss under US accounting rules"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
+      "headline": "",
+      "source_title": "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules"
     }
   ],
   "slots": [
-    "2026-12-19 16:30",
     "2026-12-19 18:00",
     "2026-12-19 19:30",
     "2026-12-19 21:00",
@@ -2461,6 +2460,7 @@
     "2026-12-25 12:00",
     "2026-12-25 13:30",
     "2026-12-25 15:00",
-    "2026-12-25 16:30"
+    "2026-12-25 16:30",
+    "2026-12-25 18:00"
   ]
 }
