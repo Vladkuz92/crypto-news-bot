@@ -2,18 +2,6 @@
   "posted": [
     {
       "date": "2026-12-08",
-      "link": "https://forklog.com/ionic-digital-izbavilas-ot-vseh-bitkoinov-radi-data-tsentrov",
-      "headline": "",
-      "source_title": "Ionic Digital избавилась от всех биткоинов ради дата-центров"
-    },
-    {
-      "date": "2026-12-08",
-      "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "headline": "",
-      "source_title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push"
-    },
-    {
-      "date": "2026-12-08",
       "link": "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252",
       "headline": "Купив біткоїн-гаманець — тримай витік пошти 📦",
       "source_title": "Block’s Bitkey says attacker accessed 8,708 customer email addresses through AfterShip APIs"
@@ -2399,10 +2387,21 @@
       "link": "https://incrypted.com/v-polshe-pryzvaly-grazhdan-zapastys-nalychnymy-na-fone-rosta-chysla-kyberatak/",
       "headline": "У Польщі закликали громадян запастися готівкою через зростання кібератак",
       "source_title": "В Польше призвали граждан запастись наличными на фоне роста числа кибератак"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://incrypted.com/tramp-zajavyl-o-namerenyy-podpysat-zakon-ob-uzhestochenyy-eksporta-yy-chypov/",
+      "headline": "Трамп підпише закон про посилення експортного контролю на ШІ-чіпи",
+      "source_title": "Трамп заявил о намерении подписать закон об ужесточении экспорта ИИ-чипов"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://forklog.com/tramp-poobeshhal-podpisat-zakon-ob-ogranichenii-eksporta-ii-chipov-v-kitaj",
+      "headline": "",
+      "source_title": "Трамп пообещал подписать закон об ограничении экспорта ИИ-чипов в Китай"
     }
   ],
   "slots": [
-    "2026-12-19 19:30",
     "2026-12-19 21:00",
     "2026-12-19 21:30",
     "2026-12-20 09:00",
@@ -2461,6 +2460,7 @@
     "2026-12-25 15:00",
     "2026-12-25 16:30",
     "2026-12-25 18:00",
-    "2026-12-25 19:30"
+    "2026-12-25 19:30",
+    "2026-12-25 21:00"
   ]
 }
