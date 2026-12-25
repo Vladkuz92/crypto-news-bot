@@ -2,18 +2,6 @@
   "posted": [
     {
       "date": "2026-12-08",
-      "link": "https://thedefiant.io/news/security/bitcoin-developers-unveil-post-quantum-upgrade-design",
-      "headline": "",
-      "source_title": "Bitcoin Developers Unveil Post-Quantum Upgrade Design"
-    },
-    {
-      "date": "2026-12-08",
-      "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "headline": "",
-      "source_title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks"
-    },
-    {
-      "date": "2026-12-08",
       "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
       "headline": "Хакери вимагають у Nestlé $80 млн у криптовалюті 🍫",
       "source_title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero"
@@ -2399,10 +2387,21 @@
       "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://forklog.com/news/coinbase-podtverdila-krazhu-korporativnyh-sredstv",
+      "headline": "Coinbase підтвердила помилку платформи та кражу корпоративних коштів",
+      "source_title": "Coinbase подтвердила кражу корпоративных средств"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Coinbase confirms exploit on Christmas, says user funds safe"
     }
   ],
   "slots": [
-    "2026-12-19 15:00",
     "2026-12-19 16:30",
     "2026-12-19 18:00",
     "2026-12-19 19:30",
@@ -2461,6 +2460,7 @@
     "2026-12-25 10:30",
     "2026-12-25 12:00",
     "2026-12-25 13:30",
-    "2026-12-25 15:00"
+    "2026-12-25 15:00",
+    "2026-12-25 16:30"
   ]
 }
