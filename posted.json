@@ -2,18 +2,6 @@
   "posted": [
     {
       "date": "2026-12-07",
-      "link": "https://bitcoinmagazine.com/news/strategy-buys-500-bitcoin-at-48270",
-      "headline": "",
-      "source_title": "Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC"
-    },
-    {
-      "date": "2026-12-07",
-      "link": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "headline": "",
-      "source_title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses"
-    },
-    {
-      "date": "2026-12-07",
       "link": "https://thedefiant.io/news/cefi/strategy-sells-common-stock-to-fund-293m-strc-buyback",
       "headline": "",
       "source_title": "Strategy Sells Common Stock to Fund $293M STRC Buyback"
@@ -2399,10 +2387,21 @@
       "link": "https://forklog.com/news/ft-otsenila-poteri-kapitalizatsii-kriptoproektov-trampa-v-8-5-mlrd",
       "headline": "Криптоімперія сім'ї Трампа втратила $8,5 млрд за рік",
       "source_title": "FT: за год криптоимперия семьи Трампа подешевела на $8,5 млрд"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://forklog.com/dao-scroll-odobrilo-perehod-blokchejna-v-zakrytuyu-set-dlya-ii",
+      "headline": "DAO Scroll схвалила перехід мережі в закритий блокчейн для ШІ",
+      "source_title": "ДАО Scroll одобрило переход блокчейна в закрытую сеть для ИИ"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://thedefiant.io/news/blockchains/scroll-dao-approves-pivot-to-private-ai-network",
+      "headline": "",
+      "source_title": "Scroll DAO Approves Pivot to Private AI Network"
     }
   ],
   "slots": [
-    "2026-12-19 10:30",
     "2026-12-19 12:00",
     "2026-12-19 13:30",
     "2026-12-19 15:00",
@@ -2461,6 +2460,7 @@
     "2026-12-24 21:00",
     "2026-12-24 21:30",
     "2026-12-25 09:00",
-    "2026-12-25 10:30"
+    "2026-12-25 10:30",
+    "2026-12-25 12:00"
   ]
 }
