@@ -2,42 +2,6 @@
   "posted": [
     {
       "date": "2026-12-08",
-      "link": "https://forklog.com/news/blackrock-strategy-i-coinbase-profinansiruyut-postkvantovyj-perehod-bitkoina",
-      "headline": "BlackRock та Coinbase підтримали постквантовий захист Біткоїна",
-      "source_title": "BlackRock, Strategy и Coinbase профинансируют переход биткоина на постквантовую криптографию"
-    },
-    {
-      "date": "2026-12-08",
-      "link": "https://forklog.com/news/razrabotchiki-bitkoina-predstavili-plan-postkvantovogo-obnovleniya-seti",
-      "headline": "",
-      "source_title": "Разработчики биткоина представили план постквантового обновления сети"
-    },
-    {
-      "date": "2026-12-08",
-      "link": "https://cryptoslate.com/bitcoins-quantum-security-push-moves-from-developer-proposals-to-wall-streets-infrastructure/",
-      "headline": "",
-      "source_title": "Bitcoin’s quantum security push moves from developer proposals to Wall Street’s infrastructure"
-    },
-    {
-      "date": "2026-12-08",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
-      "headline": "",
-      "source_title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more"
-    },
-    {
-      "date": "2026-12-08",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
-      "headline": "",
-      "source_title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts"
-    },
-    {
-      "date": "2026-12-08",
-      "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "headline": "",
-      "source_title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography"
-    },
-    {
-      "date": "2026-12-08",
       "link": "https://thedefiant.io/news/security/bitcoin-developers-unveil-post-quantum-upgrade-design",
       "headline": "",
       "source_title": "Bitcoin Developers Unveil Post-Quantum Upgrade Design"
@@ -2399,10 +2363,45 @@
       "link": "https://incrypted.com/eksperty-zapodozryly-vzlom-posle-vyvoda-bolee-86-mln-s-coinbase/",
       "headline": "Підозра на злом через виведення понад $86 млн з Coinbase",
       "source_title": "Эксперты заподозрили взлом после вывода более $86 млн с Coinbase"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://www.newsbtc.com/bitcoin-news/crypto-liquidations-bitcoin-50000-christmas/",
+      "headline": "Біткоїн перетнув 50,000 доларів та спричинив ліквідації на 375 мільйонів",
+      "source_title": "Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://bitcoinist.com/bitcoin-price-50000-whale-accumulation/",
+      "headline": "",
+      "source_title": "Bitcoin Price Breaks $50,000. Did Whales Really Spend $4 Billion?"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-50000-min-band/",
+      "headline": "",
+      "source_title": "Bitcoin Price Breaks $50,000. Why $48,440 Is the Bigger Test"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://forklog.com/news/bitkoin-podorozhal-do-49-700-pered-ekspiratsiej-optsionov-na-10-8-mlrd",
+      "headline": "",
+      "source_title": "Биткоин подорожал до $49 700 перед экспирацией опционов на $10,8 млрд"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks"
     }
   ],
   "slots": [
-    "2026-12-19 13:30",
     "2026-12-19 15:00",
     "2026-12-19 16:30",
     "2026-12-19 18:00",
@@ -2461,6 +2460,7 @@
     "2026-12-25 09:00",
     "2026-12-25 10:30",
     "2026-12-25 12:00",
-    "2026-12-25 13:30"
+    "2026-12-25 13:30",
+    "2026-12-25 15:00"
   ]
 }
