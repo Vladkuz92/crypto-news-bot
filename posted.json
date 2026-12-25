@@ -1,12 +1,6 @@
 {
   "posted": [
     {
-      "date": "2026-12-07",
-      "link": "https://thedefiant.io/news/cefi/strategy-sells-common-stock-to-fund-293m-strc-buyback",
-      "headline": "",
-      "source_title": "Strategy Sells Common Stock to Fund $293M STRC Buyback"
-    },
-    {
       "date": "2026-12-08",
       "link": "https://forklog.com/news/blackrock-strategy-i-coinbase-profinansiruyut-postkvantovyj-perehod-bitkoina",
       "headline": "BlackRock та Coinbase підтримали постквантовий захист Біткоїна",
@@ -2399,10 +2393,15 @@
       "link": "https://thedefiant.io/news/blockchains/scroll-dao-approves-pivot-to-private-ai-network",
       "headline": "",
       "source_title": "Scroll DAO Approves Pivot to Private AI Network"
+    },
+    {
+      "date": "2026-12-25",
+      "link": "https://incrypted.com/eksperty-zapodozryly-vzlom-posle-vyvoda-bolee-86-mln-s-coinbase/",
+      "headline": "Підозра на злом через виведення понад $86 млн з Coinbase",
+      "source_title": "Эксперты заподозрили взлом после вывода более $86 млн с Coinbase"
     }
   ],
   "slots": [
-    "2026-12-19 12:00",
     "2026-12-19 13:30",
     "2026-12-19 15:00",
     "2026-12-19 16:30",
@@ -2461,6 +2460,7 @@
     "2026-12-24 21:30",
     "2026-12-25 09:00",
     "2026-12-25 10:30",
-    "2026-12-25 12:00"
+    "2026-12-25 12:00",
+    "2026-12-25 13:30"
   ]
 }
