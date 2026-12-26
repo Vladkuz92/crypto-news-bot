@@ -2,18 +2,6 @@
   "posted": [
     {
       "date": "2026-12-08",
-      "link": "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252",
-      "headline": "Купив біткоїн-гаманець — тримай витік пошти 📦",
-      "source_title": "Block’s Bitkey says attacker accessed 8,708 customer email addresses through AfterShip APIs"
-    },
-    {
-      "date": "2026-12-08",
-      "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
-      "headline": "",
-      "source_title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach"
-    },
-    {
-      "date": "2026-12-08",
       "link": "https://forklog.com/hakery-poluchili-dannye-pokupatelej-bitkey-cherez-servis-dostavki",
       "headline": "",
       "source_title": "Хакеры получили данные покупателей Bitkey через сервис доставки"
@@ -2399,10 +2387,21 @@
       "link": "https://forklog.com/tramp-poobeshhal-podpisat-zakon-ob-ogranichenii-eksporta-ii-chipov-v-kitaj",
       "headline": "",
       "source_title": "Трамп пообещал подписать закон об ограничении экспорта ИИ-чипов в Китай"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/",
+      "headline": "OCC переглядає вимоги до резервів емітентів стейблкоїнів",
+      "source_title": "US regulator rethinks stablecoin rule that could make some business models financially unviable"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://cryptonews.com/news/occ-stablecoin-buffer-review-genius-act/",
+      "headline": "",
+      "source_title": "OCC weighs changes to $1.3 billion stablecoin expense rule weeks before GENIUS Act starts"
     }
   ],
   "slots": [
-    "2026-12-19 21:30",
     "2026-12-20 09:00",
     "2026-12-20 10:30",
     "2026-12-20 12:00",
@@ -2461,6 +2460,7 @@
     "2026-12-25 18:00",
     "2026-12-25 19:30",
     "2026-12-25 21:00",
-    "2026-12-25 21:30"
+    "2026-12-25 21:30",
+    "2026-12-26 09:00"
   ]
 }
