@@ -2,18 +2,6 @@
   "posted": [
     {
       "date": "2026-12-08",
-      "link": "https://bitcoinist.com/sec-crypto-rules-broker-dealers/",
-      "headline": "",
-      "source_title": "SEC Crypto Rules Set to Change How Wall Street Safeguards Your Bitcoin"
-    },
-    {
-      "date": "2026-12-08",
-      "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "headline": "",
-      "source_title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof"
-    },
-    {
-      "date": "2026-12-08",
       "link": "https://thedefiant.io/converge/regulation/sec-proposes-crypto-custody-rules-for-broker-dealers",
       "headline": "",
       "source_title": "SEC Proposes Crypto Custody Rules for Broker-Dealers"
@@ -2399,10 +2387,21 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd0s1dkV2blU1NjBuMm5VZG81Q2d4dHRZVlNUUXdkcjNFLTBOcGlWQV9RVW1fbFZtOTh4TTBoR19UZlpGQ05BSVMzY3pLaWRSUmtaTkN0V016Zm51V1pTT3VUZkJGY3V6TXhhbnhnOXdpRXV4TDNTeXNQVWNndmdESXhncjdJZVVxSEJKUg?oc=5",
       "headline": "",
       "source_title": "Зеленський підписав закон про ринок віртуальних активів - Фінансовий клуб"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://forklog.com/news/operator-lido-otklyuchil-1164-validatora-ethereum-posle-vzloma-infrastruktury",
+      "headline": "Launchnodes відключив 1164 валідатори Ethereum через інцидент з безпекою",
+      "source_title": "Оператор Lido отключил 1164 валидатора Ethereum после взлома инфраструктуры"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Lido operator Launchnodes to exit Ethereum validators following security breach"
     }
   ],
   "slots": [
-    "2026-12-20 12:00",
     "2026-12-20 13:30",
     "2026-12-20 15:00",
     "2026-12-20 16:30",
@@ -2461,6 +2460,7 @@
     "2026-12-25 21:30",
     "2026-12-26 09:00",
     "2026-12-26 10:30",
-    "2026-12-26 12:00"
+    "2026-12-26 12:00",
+    "2026-12-26 13:30"
   ]
 }
