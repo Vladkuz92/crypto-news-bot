@@ -2,12 +2,6 @@
   "posted": [
     {
       "date": "2026-12-09",
-      "link": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin",
-      "headline": "",
-      "source_title": "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost"
-    },
-    {
-      "date": "2026-12-09",
       "link": "https://thedefiant.io/converge/cefi/gamestop-reports-no-bitcoin-at-end-of-third-quarter",
       "headline": "",
       "source_title": "GameStop Reports No Bitcoin at End of Third Quarter"
@@ -2399,10 +2393,15 @@
       "link": "https://incrypted.com/chetyrekhletnyy-tsykl-bytkoyna-okazalsya-pod-uhrozoy-chto-mozhet-yzmenytsya-v-2027-hodu/",
       "headline": "",
       "source_title": "Четырехлетний цикл биткоина оказался под угрозой: что может измениться в 2027 году"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://incrypted.com/ochered-na-vykhod-yz-steykynha-ethereum-prevysyla-23-mlrd-cryptoquant-nazvala-datu/",
+      "headline": "Черга на вихід зі стейкингу Ethereum перевищила 2,3 мільярда доларів",
+      "source_title": "Очередь на выход из стейкинга Ethereum превысила $2,3 млрд: CryptoQuant назвала дату"
     }
   ],
   "slots": [
-    "2026-12-20 18:00",
     "2026-12-20 19:30",
     "2026-12-20 21:00",
     "2026-12-20 21:30",
@@ -2461,6 +2460,7 @@
     "2026-12-26 13:30",
     "2026-12-26 15:00",
     "2026-12-26 16:30",
-    "2026-12-26 18:00"
+    "2026-12-26 18:00",
+    "2026-12-26 19:30"
   ]
 }
