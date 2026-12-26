@@ -2,12 +2,6 @@
   "posted": [
     {
       "date": "2026-12-09",
-      "link": "https://thedefiant.io/converge/cefi/gamestop-reports-no-bitcoin-at-end-of-third-quarter",
-      "headline": "",
-      "source_title": "GameStop Reports No Bitcoin at End of Third Quarter"
-    },
-    {
-      "date": "2026-12-09",
       "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
       "headline": "«Заткніться вже»: криптоспільнота розпекла очільника Cloudflare 🤫",
       "source_title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning"
@@ -2399,10 +2393,15 @@
       "link": "https://incrypted.com/ochered-na-vykhod-yz-steykynha-ethereum-prevysyla-23-mlrd-cryptoquant-nazvala-datu/",
       "headline": "Черга на вихід зі стейкингу Ethereum перевищила 2,3 мільярда доларів",
       "source_title": "Очередь на выход из стейкинга Ethereum превысила $2,3 млрд: CryptoQuant назвала дату"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+      "headline": "Північнокорейські хакери зламали комп'ютери топменеджерів Binance",
+      "source_title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ"
     }
   ],
   "slots": [
-    "2026-12-20 19:30",
     "2026-12-20 21:00",
     "2026-12-20 21:30",
     "2026-12-21 09:00",
@@ -2461,6 +2460,7 @@
     "2026-12-26 15:00",
     "2026-12-26 16:30",
     "2026-12-26 18:00",
-    "2026-12-26 19:30"
+    "2026-12-26 19:30",
+    "2026-12-26 21:00"
   ]
 }
