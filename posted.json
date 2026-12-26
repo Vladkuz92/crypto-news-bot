@@ -2,24 +2,6 @@
   "posted": [
     {
       "date": "2026-12-09",
-      "link": "https://bitcoinist.com/gamestop-bitcoin-sale/",
-      "headline": "GameStop повністю продала свій біткоїн-резерв із 20% збитком",
-      "source_title": "GameStop Dumps $329 Million in Bitcoin, Selling Nearly 20% Below Cost"
-    },
-    {
-      "date": "2026-12-09",
-      "link": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
-      "headline": "",
-      "source_title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin"
-    },
-    {
-      "date": "2026-12-09",
-      "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "headline": "",
-      "source_title": "GameStop empties Bitcoin holdings less than 18 months after first buy"
-    },
-    {
-      "date": "2026-12-09",
       "link": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin",
       "headline": "",
       "source_title": "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost"
@@ -2399,10 +2381,27 @@
       "link": "https://incrypted.com/charles-schwab-otsenyla-shest-kryptosetey/",
       "headline": "Charles Schwab оцінила перспективи шести криптовалютних мереж",
       "source_title": "Charles Schwab оценила шесть криптосетей"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://cryptonews.com/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026/",
+      "headline": "Американські спотові біткоїн-ETF зафіксували перший рік чистих відтоків",
+      "source_title": "US spot bitcoin ETFs head for first year of net outflows after $7.45 billion exit"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://bitcoinist.com/bitcoin-halving-returns/",
+      "headline": "",
+      "source_title": "Bitcoin Halving Returns Flip From a 143% Gain to a 23% Loss"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://incrypted.com/chetyrekhletnyy-tsykl-bytkoyna-okazalsya-pod-uhrozoy-chto-mozhet-yzmenytsya-v-2027-hodu/",
+      "headline": "",
+      "source_title": "Четырехлетний цикл биткоина оказался под угрозой: что может измениться в 2027 году"
     }
   ],
   "slots": [
-    "2026-12-20 16:30",
     "2026-12-20 18:00",
     "2026-12-20 19:30",
     "2026-12-20 21:00",
@@ -2461,6 +2460,7 @@
     "2026-12-26 12:00",
     "2026-12-26 13:30",
     "2026-12-26 15:00",
-    "2026-12-26 16:30"
+    "2026-12-26 16:30",
+    "2026-12-26 18:00"
   ]
 }
