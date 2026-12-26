@@ -2,18 +2,6 @@
   "posted": [
     {
       "date": "2026-12-08",
-      "link": "https://forklog.com/hakery-poluchili-dannye-pokupatelej-bitkey-cherez-servis-dostavki",
-      "headline": "",
-      "source_title": "Хакеры получили данные покупателей Bitkey через сервис доставки"
-    },
-    {
-      "date": "2026-12-08",
-      "link": "https://incrypted.com/tether-obyavyla-ob-ynvestytsyyakh-v-ethena-labs-token-ena-vyros-na-8/",
-      "headline": "Tether інвестує в Ethena Labs: токен ENA зріс на 8%",
-      "source_title": "Tether объявила об инвестициях в Ethena Labs: токен ENA вырос на 8%"
-    },
-    {
-      "date": "2026-12-08",
       "link": "https://forklog.com/tether-namerena-investirovat-v-ethena-labs",
       "headline": "",
       "source_title": "Tether намерена инвестировать в Ethena Labs"
@@ -2399,10 +2387,21 @@
       "link": "https://cryptonews.com/news/occ-stablecoin-buffer-review-genius-act/",
       "headline": "",
       "source_title": "OCC weighs changes to $1.3 billion stablecoin expense rule weeks before GENIUS Act starts"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://cryptonews.com/news/xrp-ledger-escrowburn-proposal/",
+      "headline": "Пропозиція знищити 30.8 мільярда XRP з ескроу-рахунків Ripple",
+      "source_title": "XRP Ledger proposal would burn $25 billion of Ripple’s own escrowed XRP"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/",
+      "headline": "",
+      "source_title": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings"
     }
   ],
   "slots": [
-    "2026-12-20 09:00",
     "2026-12-20 10:30",
     "2026-12-20 12:00",
     "2026-12-20 13:30",
@@ -2461,6 +2460,7 @@
     "2026-12-25 19:30",
     "2026-12-25 21:00",
     "2026-12-25 21:30",
-    "2026-12-26 09:00"
+    "2026-12-26 09:00",
+    "2026-12-26 10:30"
   ]
 }
