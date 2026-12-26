@@ -2,48 +2,6 @@
   "posted": [
     {
       "date": "2026-12-08",
-      "link": "https://forklog.com/tether-namerena-investirovat-v-ethena-labs",
-      "headline": "",
-      "source_title": "Tether намерена инвестировать в Ethena Labs"
-    },
-    {
-      "date": "2026-12-08",
-      "link": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
-      "headline": "",
-      "source_title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment"
-    },
-    {
-      "date": "2026-12-08",
-      "link": "https://thedefiant.io/news/defi/ethena-says-planned-tether-deal-includes-token-option",
-      "headline": "",
-      "source_title": "Ethena Says Planned Tether Deal Includes Token Option"
-    },
-    {
-      "date": "2026-12-08",
-      "link": "https://forklog.com/news/yuga-labs-perezapustit-apechain-posle-vzloma-blokchejna-pochti-na-10-mln",
-      "headline": "OpenAI рятує ApeChain після злому на $10 мільйонів 🤖",
-      "source_title": "Yuga Labs перезапустит ApeChain после взлома блокчейна почти на $10 млн"
-    },
-    {
-      "date": "2026-12-08",
-      "link": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "headline": "",
-      "source_title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks"
-    },
-    {
-      "date": "2026-12-08",
-      "link": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
-      "headline": "SEC раптово втратила інтерес до проєкту Трампа 🪄",
-      "source_title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds"
-    },
-    {
-      "date": "2026-12-08",
-      "link": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
-      "headline": "SEC запропонувала нові правила кастодіального зберігання криптоактивів для брокерів",
-      "source_title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut"
-    },
-    {
-      "date": "2026-12-08",
       "link": "https://bitcoinist.com/sec-crypto-rules-broker-dealers/",
       "headline": "",
       "source_title": "SEC Crypto Rules Set to Change How Wall Street Safeguards Your Bitcoin"
@@ -2399,10 +2357,51 @@
       "link": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/",
       "headline": "",
       "source_title": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://enovosty.com/uk/news-ukr/news_economy-ukr/full/ukraina-zminit-zakon-pro-kriptovalyuti-do-kincya-bereznya-2027-roku-za-domovlenistyu-z-mvf",
+      "headline": "Україна змінить закон про віртуальні активи до березня 2027 року за вимогами МВФ",
+      "source_title": "Україна змінить закон про криптовалюти до кінця березня 2027 року за домовленістю з МВФ - Экономические новости"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbU9Nd01iSmVQeHlqM0dvN0hZZk9FUEE1aUdVT2R5ZFZGWVNaS3c4Ul9lMVVnQWFDLVdObVdTY0hleGRXU0dpd0VDQzVfaGMyWEphUko4WVZsVEhpd0JvSUlORENlZlI1UlJvZllpOEpPaTZDZDlaT2NqSmhHbTRVT3oyT21TaTFaUnVLc2dBQ1pNZkU1NGhtc0M1dWFLTUJxX2poUw?oc=5",
+      "headline": "",
+      "source_title": "Криптовалюта виходить з тіні: які податки на неї встановили? - 20 хвилин - Новини Вінниці"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaHk1YWE1NEdrVDREbWJSVTRMbVdtSkh0dG44cnlMVmlPOVIxWDBGQVFtZ0xORGZBZHZyaWcxRlZBTEppOVZJbGw1OG4zOWstTDg2WjMxOHNNcnV0b2Y2T0tPVzdVT0RhRm9YWW9naldTdmN3OHRkcnA1ZTNWWUtBR1E3TXc1cmRUU1E?oc=5",
+      "headline": "",
+      "source_title": "МВФ висунув п’ять вимог до закону про віртуальні активи - Finance.ua"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORm5IMFBRN3U1NTg2T1ZQMWlEQTBfOVIyazEzNi1wc0loSE9MYzIxdEV4a2xXS2UzVEpxdWNZMkRDN2E2aXRXOHBxYnV3U191NlpuNzl0eXBuVG5uOW5MdkdaQjFmdl9EakJGanFCWDRJYWwwSGNyaGkwWWs2RTJGczBDZTY0WnBWR0hVTHc3amJfTGxsLUlYQ3puTE91THJaOFRDZ3JNTW8?oc=5",
+      "headline": "",
+      "source_title": "МВФ вимагає доопрацювати підписаний Зеленським закон про віртуальні активи - Фінансовий клуб"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZaW5BU3kyaXZSWUVqQWRRSGNkUHoxTWwwaDdzY0FjdXgxVEMzYzFOU0VRNExKTXFNRDl4aU5wUk9iVXJhcHo0UHg0cjFYOGpuVExtRnp5R2x3R1RsSVI4bnhld1FJVE8x?oc=5",
+      "headline": "",
+      "source_title": "Нові правила крипторинку: оподаткування та нагляд в Україні - io.ua"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd0s1dkV2blU1NjBuMm5VZG81Q2d4dHRZVlNUUXdkcjNFLTBOcGlWQV9RVW1fbFZtOTh4TTBoR19UZlpGQ05BSVMzY3pLaWRSUmtaTkN0V016Zm51V1pTT3VUZkJGY3V6TXhhbnhnOXdpRXV4TDNTeXNQVWNndmdESXhncjdJZVVxSEJKUg?oc=5",
+      "headline": "",
+      "source_title": "Зеленський підписав закон про ринок віртуальних активів - Фінансовий клуб"
     }
   ],
   "slots": [
-    "2026-12-20 10:30",
     "2026-12-20 12:00",
     "2026-12-20 13:30",
     "2026-12-20 15:00",
@@ -2461,6 +2460,7 @@
     "2026-12-25 21:00",
     "2026-12-25 21:30",
     "2026-12-26 09:00",
-    "2026-12-26 10:30"
+    "2026-12-26 10:30",
+    "2026-12-26 12:00"
   ]
 }
