@@ -2,12 +2,6 @@
   "posted": [
     {
       "date": "2026-12-08",
-      "link": "https://thedefiant.io/converge/regulation/sec-proposes-crypto-custody-rules-for-broker-dealers",
-      "headline": "",
-      "source_title": "SEC Proposes Crypto Custody Rules for Broker-Dealers"
-    },
-    {
-      "date": "2026-12-08",
       "link": "https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers",
       "headline": "",
       "source_title": "SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks"
@@ -2399,10 +2393,15 @@
       "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "Lido operator Launchnodes to exit Ethereum validators following security breach"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://forklog.com/news/v-yaponii-planiruyut-dobyvat-bitkoin-na-gaze-iz-goryachih-istochnikov",
+      "headline": "В Японії планують видобувати біткоїн на газі з гарячих джерел",
+      "source_title": "В Японии планируют добывать биткоин на газе из горячих источников"
     }
   ],
   "slots": [
-    "2026-12-20 13:30",
     "2026-12-20 15:00",
     "2026-12-20 16:30",
     "2026-12-20 18:00",
@@ -2461,6 +2460,7 @@
     "2026-12-26 09:00",
     "2026-12-26 10:30",
     "2026-12-26 12:00",
-    "2026-12-26 13:30"
+    "2026-12-26 13:30",
+    "2026-12-26 15:00"
   ]
 }
