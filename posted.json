@@ -1,12 +1,6 @@
 {
   "posted": [
     {
-      "date": "2026-12-08",
-      "link": "https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers",
-      "headline": "",
-      "source_title": "SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks"
-    },
-    {
       "date": "2026-12-09",
       "link": "https://bitcoinist.com/gamestop-bitcoin-sale/",
       "headline": "GameStop повністю продала свій біткоїн-резерв із 20% збитком",
@@ -2399,10 +2393,15 @@
       "link": "https://forklog.com/news/v-yaponii-planiruyut-dobyvat-bitkoin-na-gaze-iz-goryachih-istochnikov",
       "headline": "В Японії планують видобувати біткоїн на газі з гарячих джерел",
       "source_title": "В Японии планируют добывать биткоин на газе из горячих источников"
+    },
+    {
+      "date": "2026-12-26",
+      "link": "https://incrypted.com/charles-schwab-otsenyla-shest-kryptosetey/",
+      "headline": "Charles Schwab оцінила перспективи шести криптовалютних мереж",
+      "source_title": "Charles Schwab оценила шесть криптосетей"
     }
   ],
   "slots": [
-    "2026-12-20 15:00",
     "2026-12-20 16:30",
     "2026-12-20 18:00",
     "2026-12-20 19:30",
@@ -2461,6 +2460,7 @@
     "2026-12-26 10:30",
     "2026-12-26 12:00",
     "2026-12-26 13:30",
-    "2026-12-26 15:00"
+    "2026-12-26 15:00",
+    "2026-12-26 16:30"
   ]
 }
