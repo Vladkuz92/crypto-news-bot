@@ -2,18 +2,6 @@
   "posted": [
     {
       "date": "2026-12-09",
-      "link": "https://incrypted.com/vo-frantsyy-predlozhyly-sazhat-v-tjurmu-na-srok-do-5-let-za-yspolzovanye-mykserov/",
-      "headline": "Франція пропонує до 5 років в'язниці за використання криптоміксерів 🇫🇷",
-      "source_title": "Во Франции предложили сажать в тюрьму на срок до 5 лет за использование миксеров"
-    },
-    {
-      "date": "2026-12-09",
-      "link": "https://forklog.com/news/issledovateli-google-smodelirovali-kvantovuyu-ataku-na-klyuchi-bitkoina-za-21-sekundu",
-      "headline": "Дослідники Google смоделювали квантову атаку на ключі Біткоїна за 21 секунду",
-      "source_title": "Исследователи Google смоделировали квантовую атаку на ключи биткоина за 21 секунду"
-    },
-    {
-      "date": "2026-12-09",
       "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines"
@@ -2399,10 +2387,21 @@
       "link": "https://thedefiant.io/news/hacks/paribu-links-13-6-million-theft-to-security-tool-flaw",
       "headline": "",
       "source_title": "Paribu Links $13.6 Million Theft to Security Tool Flaw"
+    },
+    {
+      "date": "2026-12-27",
+      "link": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+      "headline": "Шейх з ОАЕ передає 49 відсотків часток у World Liberty Financial",
+      "source_title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports"
+    },
+    {
+      "date": "2026-12-27",
+      "link": "https://thedefiant.io/news/regulation/propublica-traces-366m-to-trump-linked-crypto-wallets",
+      "headline": "",
+      "source_title": "ProPublica Traces $366M to Trump-Linked Crypto Wallets"
     }
   ],
   "slots": [
-    "2026-12-21 09:00",
     "2026-12-21 10:30",
     "2026-12-21 12:00",
     "2026-12-21 13:30",
@@ -2461,6 +2460,7 @@
     "2026-12-26 19:30",
     "2026-12-26 21:00",
     "2026-12-26 21:30",
-    "2026-12-27 09:00"
+    "2026-12-27 09:00",
+    "2026-12-27 10:30"
   ]
 }
