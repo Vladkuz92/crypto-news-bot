@@ -2,24 +2,6 @@
   "posted": [
     {
       "date": "2026-12-09",
-      "link": "https://incrypted.com/google-quantum-ai-otsenyla-vozmozhnost-kvantovoy-ataky-na-bytkoyn-za-21-sekundu/",
-      "headline": "",
-      "source_title": "Google Quantum AI оценила возможность квантовой атаки на биткоин за 21 секунду"
-    },
-    {
-      "date": "2026-12-09",
-      "link": "https://bitcoinmagazine.com/news/google-researchers-estimate-13-quantum",
-      "headline": "",
-      "source_title": "Google Researchers Say Cracking a Bitcoin Key in 21 Seconds Would Take 13 Quantum Computers That Don’t Exist Yet"
-    },
-    {
-      "date": "2026-12-09",
-      "link": "https://bitcoinist.com/bitcoin-quantum-threat-21-seconds/",
-      "headline": "",
-      "source_title": "Bitcoin Quantum Threat: Future Machines Could Crack Keys in 21 Seconds"
-    },
-    {
-      "date": "2026-12-09",
       "link": "https://thedefiant.io/news/security/bitcoin-group-sees-no-immediate-threat-in-quantum-study",
       "headline": "",
       "source_title": "Bitcoin Group Sees No Immediate Threat in Quantum Study"
@@ -2399,10 +2381,27 @@
       "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss_tag_mica&utm_campaign=rss_partner_inbound",
       "headline": "Реєстр MiCA від ESMA містить технічні помилки та потребує оновлення",
       "source_title": "EU’s MiCA crypto register shows cracks 2 years after rollout"
+    },
+    {
+      "date": "2026-12-27",
+      "link": "https://incrypted.com/khakery-s-pomoshchyu-yy-atakovaly-bolee-50-platezhnykh-kompanyy-v-kytae-ukradeny-myllyony-yuaney/",
+      "headline": "Хакери за допомогою ІІ атакували понад 50 платіжних компаній у Китаї",
+      "source_title": "Хакеры с помощью ИИ атаковали более 50 платежных компаний в Китае — украдены миллионы юаней"
+    },
+    {
+      "date": "2026-12-27",
+      "link": "https://forklog.com/news/ai/smi-volna-ii-atak-zatronula-bolee-50-platezhnyh-organizatsij-kitaya",
+      "headline": "",
+      "source_title": "СМИ: волна ИИ-атак затронула более 50 платежных организаций Китая"
+    },
+    {
+      "date": "2026-12-27",
+      "link": "https://thedefiant.io/frontier/ai/caixin-ai-assisted-attacks-hit-china-payment-accounts",
+      "headline": "",
+      "source_title": "Caixin: AI-Assisted Attacks Hit China Payment Accounts"
     }
   ],
   "slots": [
-    "2026-12-21 12:00",
     "2026-12-21 13:30",
     "2026-12-21 15:00",
     "2026-12-21 16:30",
@@ -2461,6 +2460,7 @@
     "2026-12-26 21:30",
     "2026-12-27 09:00",
     "2026-12-27 10:30",
-    "2026-12-27 12:00"
+    "2026-12-27 12:00",
+    "2026-12-27 13:30"
   ]
 }
