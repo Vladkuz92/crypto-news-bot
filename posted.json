@@ -2,12 +2,6 @@
   "posted": [
     {
       "date": "2026-12-09",
-      "link": "https://thedefiant.io/news/security/bitcoin-group-sees-no-immediate-threat-in-quantum-study",
-      "headline": "",
-      "source_title": "Bitcoin Group Sees No Immediate Threat in Quantum Study"
-    },
-    {
-      "date": "2026-12-09",
       "link": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
       "headline": "Військовим у США закривають доступ до інсайдів на ринках передбачень 🎯",
       "source_title": "Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets"
@@ -2399,10 +2393,15 @@
       "link": "https://thedefiant.io/frontier/ai/caixin-ai-assisted-attacks-hit-china-payment-accounts",
       "headline": "",
       "source_title": "Caixin: AI-Assisted Attacks Hit China Payment Accounts"
+    },
+    {
+      "date": "2026-12-27",
+      "link": "https://incrypted.com/pyter-shyff-pryzval-vladeltsev-bytkoyna-vospolzovatsja-rally-y-postavyl-pod-somnenye-ego-rol-tsyfrovogo-zolota/",
+      "headline": "Пітер Шифф закликав продавати біткоїн вище $50 000 та розкритикував його цінність",
+      "source_title": "Питер Шифф призвал владельцев биткоина воспользоваться ралли и поставил под сомнение его роль цифрового золота"
     }
   ],
   "slots": [
-    "2026-12-21 13:30",
     "2026-12-21 15:00",
     "2026-12-21 16:30",
     "2026-12-21 18:00",
@@ -2461,6 +2460,7 @@
     "2026-12-27 09:00",
     "2026-12-27 10:30",
     "2026-12-27 12:00",
-    "2026-12-27 13:30"
+    "2026-12-27 13:30",
+    "2026-12-27 15:00"
   ]
 }
