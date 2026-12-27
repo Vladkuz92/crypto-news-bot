@@ -2,18 +2,6 @@
   "posted": [
     {
       "date": "2026-12-09",
-      "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
-      "headline": "«Заткніться вже»: криптоспільнота розпекла очільника Cloudflare 🤫",
-      "source_title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning"
-    },
-    {
-      "date": "2026-12-09",
-      "link": "https://zib.com.ua/ua/175756.html",
-      "headline": "В Україні обговорили нові правила оподаткування та регулювання криптоактивів",
-      "source_title": "Як оподатковуватимуть криптовалюту та що зміниться для адвокатів із підписанням законопроєкту №10225-д - Закон і Бізнес"
-    },
-    {
-      "date": "2026-12-09",
       "link": "https://incrypted.com/vo-frantsyy-predlozhyly-sazhat-v-tjurmu-na-srok-do-5-let-za-yspolzovanye-mykserov/",
       "headline": "Франція пропонує до 5 років в'язниці за використання криптоміксерів 🇫🇷",
       "source_title": "Во Франции предложили сажать в тюрьму на срок до 5 лет за использование миксеров"
@@ -2399,10 +2387,21 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
       "headline": "Північнокорейські хакери зламали комп'ютери топменеджерів Binance",
       "source_title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ"
+    },
+    {
+      "date": "2026-12-27",
+      "link": "https://forklog.com/v-paribu-zayavili-ob-ispolzovanii-ii-pri-vzlome-birzhi-na-13-mln",
+      "headline": "Злам турецької біржі Paribu на 13,6 млн доларів за допомогою ШІ",
+      "source_title": "В Paribu заявили об использовании ИИ при взломе биржи на $13 млн"
+    },
+    {
+      "date": "2026-12-27",
+      "link": "https://thedefiant.io/news/hacks/paribu-links-13-6-million-theft-to-security-tool-flaw",
+      "headline": "",
+      "source_title": "Paribu Links $13.6 Million Theft to Security Tool Flaw"
     }
   ],
   "slots": [
-    "2026-12-20 21:30",
     "2026-12-21 09:00",
     "2026-12-21 10:30",
     "2026-12-21 12:00",
@@ -2461,6 +2460,7 @@
     "2026-12-26 18:00",
     "2026-12-26 19:30",
     "2026-12-26 21:00",
-    "2026-12-26 21:30"
+    "2026-12-26 21:30",
+    "2026-12-27 09:00"
   ]
 }
