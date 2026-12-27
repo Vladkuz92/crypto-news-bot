@@ -541,10 +541,13 @@ NEWS_TASK = """Напиши пост {lang} з двох частин:
    2 короткі абзаци (розділи їх порожнім рядком), 4-6 речень разом — що ця новина
    означає і що вона може принести далі звичайним людям та інвесторам, на що звернути увагу.
    Не обіцяй прибутків і не давай прямих порад «купуй/продавай».
+3) "summary" — 1-2 короткі речення (до 200 символів): суть новини для тих, хто не розгортає повний текст
+   (з 27.12.2026 повна новина в каналі згорнута, видно лише заголовок і "summary"). Не повторюй дослівно перше речення "news".
 """ + STYLE_RULES + """
 Поверни ТІЛЬКИ JSON такого вигляду:
 {{
   "headline": "<короткий заголовок без емодзі, до 90 символів>",
+  "summary": "<1-2 речення суті, до 200 символів>",
   "news": "<суха новина>",
   "discussion": "<обговорення>",
   "tickers": ["BTC", "..."],
@@ -564,10 +567,13 @@ LIVELY_TASK = """Напиши КОРОТКИЙ пост {lang} — як реда
   суть простими словами, важливі деталі, що це означає для читачів.
 Без хештегів і тікерів у самому тексті, без посилань, без закликів купувати/продавати.
 Не копіюй чужі пости — пиши своїми словами.
+Окремо "summary" — 1-2 короткі речення (до 200 символів) суті: з 27.12.2026 текст "body" в каналі згорнутий,
+видно лише заголовок і "summary". Не повторюй дослівно перший абзац "body".
 """ + STYLE_RULES + """
 Поверни ТІЛЬКИ JSON такого вигляду:
 {{
   "headline": "<заголовок без емодзі, до 80 символів>",
+  "summary": "<1-2 речення суті, до 200 символів>",
   "body": "<короткі абзаци, розділені порожнім рядком>",
   "tickers": ["BTC", "..."],
   "hashtags": ["#Bitcoin", "..."]
@@ -723,15 +729,36 @@ def tag_line(tickers, hashtags):
     return " ".join(out)
 
 
+# с 27.12.2026 (решение пользователя): видно заголовок + 1-2 предложения сути, полный текст — свёрнутая цитата
+# Telegram (раскрывается по нажатию). Новости, рубрика 🇺🇦 и живые посты; итог дня — открытый (build_summary).
+COLLAPSE_FULL_TEXT = True
+
+
+def _summary(choice, style):
+    s = str(choice.get("summary") or "").strip()
+    if s:
+        return s
+    src = str(choice.get("body" if style == "lively" else "news") or "").strip()
+    m = re.match(r"(.+?[.!?])(\s|$)", src, re.S)
+    return (m.group(1) if m else src[:200]).strip()
+
+
 def format_post(choice, item, style="news"):
     esc = lambda s: html.escape(str(s or "").strip())
     tags = tag_line(choice.get("tickers"), choice.get("hashtags"))
+    headline = f"<b>{esc(EMOJI_RE.sub('', str(choice.get('headline') or '')))}</b>"
     if style == "lively":
-        return f"<b>{esc(EMOJI_RE.sub('', str(choice.get('headline') or '')))}</b>\n\n{esc(choice.get('body'))}\n\n{esc(tags)}"
+        body = esc(choice.get("body"))
+        if COLLAPSE_FULL_TEXT and body:
+            body = f"{esc(_summary(choice, style))}\n\n<blockquote expandable>{body}</blockquote>"
+        return f"{headline}\n\n{body}\n\n{esc(tags)}"
+    full = "\n\n".join(p for p in (esc(choice.get("news")),
+                                    esc(choice.get('discussion')) if str(choice.get("discussion") or "").strip() else "") if p)
+    if COLLAPSE_FULL_TEXT and full:
+        full = f"{esc(_summary(choice, style))}\n\n<blockquote expandable>{full}</blockquote>"
     parts = [
-        f"<b>{esc(EMOJI_RE.sub('', str(choice.get('headline') or '')))}</b>",
-        esc(choice.get("news")),
-        esc(choice.get('discussion')) if str(choice.get("discussion") or "").strip() else "",
+        headline,
+        full,
         f'🔗 <a href="{html.escape(item["link"], quote=True)}">Джерело: {esc(item["source"])}</a>',
     ]
     if tags:
