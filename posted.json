@@ -1,30 +1,6 @@
 {
   "posted": [
     {
-      "date": "2026-12-09",
-      "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "headline": "",
-      "source_title": "Fed raises rates by 25 basis points, projects further hikes in 2027"
-    },
-    {
-      "date": "2026-12-10",
-      "link": "https://forklog.com/news/es-soglasoval-sozdanie-tsifrovogo-evro-lagard-nazvala-ego-luchshe-stejblkoinov",
-      "headline": "ЄС узгодив створення цифрового євро: деталі та терміни",
-      "source_title": "ЕС согласовал создание цифрового евро. Лагард назвала его лучше стейблкоинов"
-    },
-    {
-      "date": "2026-12-10",
-      "link": "https://thedefiant.io/converge/regulation/eu-reaches-deal-on-digital-euro-and-cash-safeguards",
-      "headline": "",
-      "source_title": "EU Reaches Deal on Digital Euro and Cash Safeguards"
-    },
-    {
-      "date": "2026-12-10",
-      "link": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "headline": "",
-      "source_title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance"
-    },
-    {
       "date": "2026-12-10",
       "link": "https://forklog.com/materinskaya-kompaniya-kraken-prisoedinilas-k-ukrainskoj-kriptoassotsiatsii",
       "headline": "Материнська компанія Kraken приєдналася до асоціації «Віртуальні активи України»",
@@ -2399,10 +2375,33 @@
       "link": "https://thedefiant.io/news/markets/mt-gox-linked-wallets-move-34-358-bitcoin",
       "headline": "",
       "source_title": "Mt. Gox-Linked Wallets Move 34,358 Bitcoin"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://incrypted.com/ssha-nanesli-udar-po-kube-fondovyj-i-kriptovalyutnyj-rynki-otreagirovali-snizheniem/",
+      "headline": "США завдали удару по Кубі: фондовий та криптовалютний ринки відреагували зниженням",
+      "source_title": "США нанесли удар по Кубе. Фондовый и криптовалютный рынки отреагировали снижением"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://forklog.com/news/bitkoin-upal-nizhe-48-000-posle-zayavleniya-trampa-ob-udare-po-kube",
+      "headline": "",
+      "source_title": "Биткоин упал ниже $48 000 после заявления Трампа об ударе по Кубе"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://thedefiant.io/news/markets/bitcoin-slides-back-below-48-000-after-holiday-rally",
+      "headline": "",
+      "source_title": "Bitcoin Slides Back Below $48,000 After Holiday Rally"
     }
   ],
   "slots": [
-    "2026-12-21 18:00",
     "2026-12-21 19:30",
     "2026-12-21 21:00",
     "2026-12-21 21:30",
@@ -2461,6 +2460,7 @@
     "2026-12-27 13:30",
     "2026-12-27 15:00",
     "2026-12-27 16:30",
-    "2026-12-28 10:30"
+    "2026-12-28 10:30",
+    "2026-12-28 12:00"
   ]
 }
