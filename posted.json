@@ -2,48 +2,6 @@
   "posted": [
     {
       "date": "2026-12-11",
-      "link": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
-      "headline": "",
-      "source_title": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://bitcoinist.com/ledger-wallet-security-alert/",
-      "headline": "",
-      "source_title": "Ledger Wallet Security Alert: Is Your Bitcoin at Risk?"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "headline": "",
-      "source_title": "Ledger users urged to update devices over Bitcoin Taproot flaw"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
-      "headline": "Хтось згадав пароль після 10 років сплячки 😴",
-      "source_title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://forklog.com/news/hakery-vzlomali-nestle-i-potrebovali-80-mln-v-bitkoine-ili-monero",
-      "headline": "Хакери вимагають у Nestle $80 млн у біткоїні чи Monero 🍫",
-      "source_title": "Хакеры взломали Nestle и потребовали $80 млн в биткоине или Monero"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://forklog.com/news/fdic-utverdila-pravila-vypuska-stejblkoinov-dochernimi-kompaniyami-bankov",
-      "headline": "FDIC затвердила правила випуску стейблкоїнів для дочірніх структур банків",
-      "source_title": "FDIC утвердила правила выпуска стейблкоинов дочерними компаниями банков"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://cryptoslate.com/the-genius-act-has-opened-an-unexpected-opportunity-for-banks-issuing-stablecoins/",
-      "headline": "",
-      "source_title": "The GENIUS Act has opened an unexpected opportunity for banks issuing stablecoins"
-    },
-    {
-      "date": "2026-12-11",
       "link": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
       "headline": "",
       "source_title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins"
@@ -2399,10 +2357,51 @@
       "link": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit",
       "headline": "Coinbase зазнала експлойту на 86 мільйонів доларів через помилку депозитів",
       "source_title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://forklog.com/strategy-priostanovila-pokupki-bitkoina-posle-vosmi-nedel-nakopleniya",
+      "headline": "Strategy призупинила купівлю біткоїна після восьми тижнів накопичення",
+      "source_title": "Strategy приостановила покупки биткоина после восьми недель накопления"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
+      "headline": "",
+      "source_title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://cryptonews.com/news/strategy-no-bitcoin-purchases-strc-buyback/",
+      "headline": "",
+      "source_title": "Strategy buys no Bitcoin for a week, spends $242.6M on STRC buyback"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+      "headline": "",
+      "source_title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases",
+      "headline": "",
+      "source_title": "Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://thedefiant.io/news/cefi/strategy-raises-300m-skips-bitcoin-buys-for-a-week",
+      "headline": "",
+      "source_title": "Strategy Raises $300M, Skips Bitcoin Buys for a Week"
     }
   ],
   "slots": [
-    "2026-12-22 10:30",
     "2026-12-22 12:00",
     "2026-12-22 13:30",
     "2026-12-22 15:00",
@@ -2461,6 +2460,7 @@
     "2026-12-28 13:30",
     "2026-12-28 15:00",
     "2026-12-28 16:30",
-    "2026-12-28 18:00"
+    "2026-12-28 18:00",
+    "2026-12-28 19:30"
   ]
 }
