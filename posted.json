@@ -2,24 +2,6 @@
   "posted": [
     {
       "date": "2026-12-11",
-      "link": "https://www.newsbtc.com/crypto-news/coinbase-staking-washington-ruling/",
-      "headline": "",
-      "source_title": "Coinbase Claims Major Legal Victory in 3-Year Crypto Staking Fight"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://cryptonews.com/news/ledger-taproot-private-key-flaw/",
-      "headline": "«Найнадійніший» спосіб зберігати крипту знову здивував 🔓",
-      "source_title": "Ledger silent as researcher reports Taproot private-key flaw on pre-2.6.0 firmware"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://incrypted.com/yssledovately-predupredyly-ob-ujazvymosty-v-koshelkah-ledger/",
-      "headline": "",
-      "source_title": "Исследователи предупредили об уязвимости в кошельках Ledger"
-    },
-    {
-      "date": "2026-12-11",
       "link": "https://forklog.com/news/razrabotchik-predupredil-ob-ugroze-dlya-taproot-adresov-na-staryh-ledger",
       "headline": "",
       "source_title": "Разработчик предупредил об угрозе для Taproot-адресов на старых Ledger"
@@ -2399,10 +2381,27 @@
       "link": "https://forklog.com/salvador-planiruet-otmenit-vydachu-grazhdanstva-za-kriptovalyutu",
       "headline": "Сальвадор планує скасувати видачу громадянства за криптовалюту",
       "source_title": "Сальвадор планирует отменить выдачу гражданства за криптовалюту"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://forklog.com/nomura-prodast-kriptopodrazdelenie-laser-digital-britanskoj-kompanii-marex",
+      "headline": "Nomura продасть криптопідрозділ Laser Digital британській компанії Marex",
+      "source_title": "Nomura продаст криптоподразделение Laser Digital британской компании Marex"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+      "headline": "",
+      "source_title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability"
     }
   ],
   "slots": [
-    "2026-12-21 21:30",
     "2026-12-22 09:00",
     "2026-12-22 10:30",
     "2026-12-22 12:00",
@@ -2461,6 +2460,7 @@
     "2026-12-28 10:30",
     "2026-12-28 12:00",
     "2026-12-28 13:30",
-    "2026-12-28 15:00"
+    "2026-12-28 15:00",
+    "2026-12-28 16:30"
   ]
 }
