@@ -2,24 +2,6 @@
   "posted": [
     {
       "date": "2026-12-11",
-      "link": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
-      "headline": "",
-      "source_title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
-      "headline": "Японські гіганти теж уміють «купувати на хаях» 📉",
-      "source_title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://forklog.com/news/investitsii-sbi-v-xrp-kaznachejstvo-evernorth-obestsenilis-na-111-mln",
-      "headline": "",
-      "source_title": "Инвестиции SBI в XRP-казначейство Evernorth обесценились на $111 млн"
-    },
-    {
-      "date": "2026-12-11",
       "link": "https://thedefiant.io/news/blockchains/ethereum-s-staking-exit-queue-tops-1-5-million-eth",
       "headline": "Хтось забув вимкнути світло в стейкінгу Ethereum 🚪",
       "source_title": "Ethereum’s Staking Exit Queue Tops 1.5 Million ETH"
@@ -2399,10 +2381,27 @@
       "link": "https://thedefiant.io/news/cefi/strategy-raises-300m-skips-bitcoin-buys-for-a-week",
       "headline": "",
       "source_title": "Strategy Raises $300M, Skips Bitcoin Buys for a Week"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to",
+      "headline": "Складність майнінгу Bitcoin вперше зафіксувала річне зниження",
+      "source_title": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://cryptoslate.com/bitcoin-mining-difficulty-ends-the-year-lower-for-the-first-time-as-miners-struggle-to-cover-power-costs/",
+      "headline": "",
+      "source_title": "Bitcoin mining difficulty ends the year lower for the first time as miners struggle to cover power costs"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://forklog.com/news/slozhnost-majninga-bitkoina-vpervye-v-istorii-snizilas-po-itogam-goda",
+      "headline": "",
+      "source_title": "Сложность майнинга биткоина впервые в истории снизилась по итогам года"
     }
   ],
   "slots": [
-    "2026-12-22 12:00",
     "2026-12-22 13:30",
     "2026-12-22 15:00",
     "2026-12-22 16:30",
@@ -2461,6 +2460,7 @@
     "2026-12-28 15:00",
     "2026-12-28 16:30",
     "2026-12-28 18:00",
-    "2026-12-28 19:30"
+    "2026-12-28 19:30",
+    "2026-12-28 21:00"
   ]
 }
