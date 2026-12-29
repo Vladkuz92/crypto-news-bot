@@ -2,12 +2,6 @@
   "posted": [
     {
       "date": "2026-12-11",
-      "link": "https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin",
-      "headline": "",
-      "source_title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch"
-    },
-    {
-      "date": "2026-12-11",
       "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook"
@@ -2399,10 +2393,15 @@
       "link": "https://thedefiant.io/news/regulation/putin-signs-law-targeting-unregistered-crypto-mining",
       "headline": "",
       "source_title": "Putin Signs Law Targeting Unregistered Crypto Mining"
+    },
+    {
+      "date": "2026-12-29",
+      "link": "https://incrypted.com/ekspert-predrek-krupnejshij-raskol-bitkoin-soobshestva-za-poslednee-desyatiletie/",
+      "headline": "Спільноті біткоїна прогнозують масштабний розкол через монети Сатоші",
+      "source_title": "Эксперт предрек крупнейший раскол биткоин-сообщества за последнее десятилетие"
     }
   ],
   "slots": [
-    "2026-12-22 15:00",
     "2026-12-22 16:30",
     "2026-12-22 18:00",
     "2026-12-22 19:30",
@@ -2461,6 +2460,7 @@
     "2026-12-28 18:00",
     "2026-12-28 19:30",
     "2026-12-28 21:00",
-    "2026-12-29 09:00"
+    "2026-12-29 09:00",
+    "2026-12-29 10:30"
   ]
 }
