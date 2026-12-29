@@ -2,24 +2,6 @@
   "posted": [
     {
       "date": "2026-12-12",
-      "link": "https://thedefiant.io/news/hacks/hylo-offers-10-bounty-to-recover-funds-from-exploit",
-      "headline": "Протокол Hylo зазнав атаки на $5,19 млн та пропонує 10% винагороди хакеру",
-      "source_title": "Hylo Offers 10% Bounty to Recover Funds From Exploit"
-    },
-    {
-      "date": "2026-12-12",
-      "link": "https://thedefiant.io/news/hacks/hyusd-falls-to-84-cents-after-hylo-announces-emergency-pause",
-      "headline": "",
-      "source_title": "hyUSD Falls to 84 Cents After Hylo Announces Emergency Pause"
-    },
-    {
-      "date": "2026-12-12",
-      "link": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
-      "headline": "У ФРС нагадали: від довіри криптанам не втекти 🤝",
-      "source_title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust"
-    },
-    {
-      "date": "2026-12-12",
       "link": "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
       "headline": "TD Cowen знизив прогноз ціни Bitcoin на 2027 рік до $104 000 через квантовий розпродаж",
       "source_title": "TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff"
@@ -2399,10 +2381,27 @@
       "link": "https://forbes.ua/money/vid-novogo-mitnogo-kodeksu-do-legalizaciyi-kripti-u-2026-roci-parlament-uxvaliv-sim-vazlivix-zakoniv-dlia-biznesu-shho-voni-zminiat-28122026-44955",
       "headline": "В Україні ухвалили закони про легалізацію криптовалют та новий Митний кодекс",
       "source_title": "Від нового Митного кодексу до легалізації «крипти». У 2026 році парламент ухвалив сім важливих законів для бізнесу. Що вони змінять? - Forbes.ua"
+    },
+    {
+      "date": "2026-12-29",
+      "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "Казахстан поповнює державний крипторезерв за рахунок майнінгу",
+      "source_title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says"
+    },
+    {
+      "date": "2026-12-29",
+      "link": "https://incrypted.com/kazahstan-nachal-popolnyat-gosudarstvennyj-kriptorezerv-za-schet-majninga-bitkoina/",
+      "headline": "",
+      "source_title": "Казахстан начал пополнять государственный крипторезерв за счет майнинга биткоина"
+    },
+    {
+      "date": "2026-12-29",
+      "link": "https://forklog.com/news/kazahstan-nachal-popolnyat-gosudarstvennyj-kriptorezerv-dobytymi-bitkoinami",
+      "headline": "",
+      "source_title": "Казахстан начал пополнять государственный крипторезерв добытыми биткоинами"
     }
   ],
   "slots": [
-    "2026-12-22 18:00",
     "2026-12-22 19:30",
     "2026-12-22 21:00",
     "2026-12-22 21:30",
@@ -2461,6 +2460,7 @@
     "2026-12-28 21:00",
     "2026-12-29 09:00",
     "2026-12-29 10:30",
-    "2026-12-29 12:00"
+    "2026-12-29 12:00",
+    "2026-12-29 13:30"
   ]
 }
