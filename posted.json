@@ -2,24 +2,6 @@
   "posted": [
     {
       "date": "2026-12-11",
-      "link": "https://thedefiant.io/news/blockchains/ethereum-s-staking-exit-queue-tops-1-5-million-eth",
-      "headline": "Хтось забув вимкнути світло в стейкінгу Ethereum 🚪",
-      "source_title": "Ethereum’s Staking Exit Queue Tops 1.5 Million ETH"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://www.newsbtc.com/altcoin-news/ethereum-staking-exit-queue/",
-      "headline": "",
-      "source_title": "Ethereum Staking: 1.5 Million ETH Is Now Waiting to Exit"
-    },
-    {
-      "date": "2026-12-11",
-      "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
-      "headline": "Goldman Sachs відкликає заявку на запуск Bitcoin Premium Income ETF",
-      "source_title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition"
-    },
-    {
-      "date": "2026-12-11",
       "link": "https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin",
       "headline": "",
       "source_title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch"
@@ -2399,10 +2381,27 @@
       "link": "https://forklog.com/news/slozhnost-majninga-bitkoina-vpervye-v-istorii-snizilas-po-itogam-goda",
       "headline": "",
       "source_title": "Сложность майнинга биткоина впервые в истории снизилась по итогам года"
+    },
+    {
+      "date": "2026-12-29",
+      "link": "https://forklog.com/putin-podpisal-zakon-ob-ugolovnoj-otvetstvennosti-za-nelegalnyj-majning",
+      "headline": "Путін підписав закон про кримінальну відповідальність за нелегальний майнінг",
+      "source_title": "Путин подписал закон об уголовной ответственности за нелегальный майнинг"
+    },
+    {
+      "date": "2026-12-29",
+      "link": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+      "headline": "",
+      "source_title": "Putin signs law imposing up to five years in prison for illegal crypto mining"
+    },
+    {
+      "date": "2026-12-29",
+      "link": "https://thedefiant.io/news/regulation/putin-signs-law-targeting-unregistered-crypto-mining",
+      "headline": "",
+      "source_title": "Putin Signs Law Targeting Unregistered Crypto Mining"
     }
   ],
   "slots": [
-    "2026-12-22 13:30",
     "2026-12-22 15:00",
     "2026-12-22 16:30",
     "2026-12-22 18:00",
@@ -2461,6 +2460,7 @@
     "2026-12-28 16:30",
     "2026-12-28 18:00",
     "2026-12-28 19:30",
-    "2026-12-28 21:00"
+    "2026-12-28 21:00",
+    "2026-12-29 09:00"
   ]
 }
