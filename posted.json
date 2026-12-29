@@ -1,18 +1,6 @@
 {
   "posted": [
     {
-      "date": "2026-12-12",
-      "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
-      "headline": "Bitcoin-ETF перервали шеститижневу серію відтоків із припливом у $571 млн",
-      "source_title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses"
-    },
-    {
-      "date": "2026-12-13",
-      "link": "https://thedefiant.io/news/regulation/kremlin-backed-a7-took-in-10-4-billion-in-usdt-ft-says",
-      "headline": "Підконтрольна Кремлю A7 отримала $10,4 млрд у USDT за пів року",
-      "source_title": "Kremlin-Backed A7 Took In $10.4 Billion in USDT, FT Says"
-    },
-    {
       "date": "2026-12-13",
       "link": "https://cryptonews.com/news/maxine-waters-financial-services-gavel-153-107/",
       "headline": "Максін Вотерс повертається: Трампу приготуватися 🍿",
@@ -2399,10 +2387,21 @@
       "link": "https://thedefiant.io/news/blockchains/initia-shuts-down-layer-1-plans-init-move-to-ethereum",
       "headline": "",
       "source_title": "Initia Shuts Down Layer 1, Plans INIT Move to Ethereum"
+    },
+    {
+      "date": "2026-12-29",
+      "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "Бразильська біржа Brasil Bitcoin зупинила роботу через підозру на злам",
+      "source_title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack"
+    },
+    {
+      "date": "2026-12-29",
+      "link": "https://incrypted.com/kriptobirzhu-brasil-bitcoin-zapodozrili-vo-vzlome-na-67-mln/",
+      "headline": "",
+      "source_title": "Криптобиржу Brasil Bitcoin заподозрили во взломе на $6,7 млн"
     }
   ],
   "slots": [
-    "2026-12-23 10:30",
     "2026-12-23 12:00",
     "2026-12-23 13:30",
     "2026-12-23 15:00",
@@ -2461,6 +2460,7 @@
     "2026-12-29 13:30",
     "2026-12-29 15:00",
     "2026-12-29 16:30",
-    "2026-12-29 18:00"
+    "2026-12-29 18:00",
+    "2026-12-29 19:30"
   ]
 }
