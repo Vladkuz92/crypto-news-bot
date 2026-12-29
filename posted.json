@@ -2,18 +2,6 @@
   "posted": [
     {
       "date": "2026-12-12",
-      "link": "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
-      "headline": "TD Cowen знизив прогноз ціни Bitcoin на 2027 рік до $104 000 через квантовий розпродаж",
-      "source_title": "TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff"
-    },
-    {
-      "date": "2026-12-12",
-      "link": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
-      "headline": "",
-      "source_title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff"
-    },
-    {
-      "date": "2026-12-12",
       "link": "https://thedefiant.io/news/defi/metamask-to-end-validator-and-pooled-staking-jan-31",
       "headline": "Лисичка передумала: MetaMask згортає стейкінг 🦊",
       "source_title": "MetaMask to End Validator and Pooled Staking Jan. 31"
@@ -2399,10 +2387,21 @@
       "link": "https://forklog.com/news/kazahstan-nachal-popolnyat-gosudarstvennyj-kriptorezerv-dobytymi-bitkoinami",
       "headline": "",
       "source_title": "Казахстан начал пополнять государственный крипторезерв добытыми биткоинами"
+    },
+    {
+      "date": "2026-12-29",
+      "link": "https://forklog.com/news/chislo-tranzaktsij-v-seti-bitkoina-vpervye-prevysilo-1-mln-za-sutki",
+      "headline": "Число транзакцій у мережі біткоїна вперше перевищило 1 мільйон за добу",
+      "source_title": "Число транзакций в сети биткоина впервые превысило 1 млн за сутки"
+    },
+    {
+      "date": "2026-12-29",
+      "link": "https://thedefiant.io/news/blockchains/bitcoin-tops-1-million-daily-transactions-for-first-time",
+      "headline": "",
+      "source_title": "Bitcoin Tops 1 Million Daily Transactions for First Time"
     }
   ],
   "slots": [
-    "2026-12-22 19:30",
     "2026-12-22 21:00",
     "2026-12-22 21:30",
     "2026-12-23 10:30",
@@ -2461,6 +2460,7 @@
     "2026-12-29 09:00",
     "2026-12-29 10:30",
     "2026-12-29 12:00",
-    "2026-12-29 13:30"
+    "2026-12-29 13:30",
+    "2026-12-29 15:00"
   ]
 }
