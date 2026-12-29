@@ -2,30 +2,6 @@
   "posted": [
     {
       "date": "2026-12-13",
-      "link": "https://cryptonews.com/news/maxine-waters-financial-services-gavel-153-107/",
-      "headline": "Максін Вотерс повертається: Трампу приготуватися 🍿",
-      "source_title": "Maxine Waters wins Financial Services chair nod 153-107, vows Trump crypto scrutiny"
-    },
-    {
-      "date": "2026-12-13",
-      "link": "https://forklog.com/razrabotchiki-conflux-gotovyat-ekstrennyj-hardfork-posle-sboya-v-blokchejne",
-      "headline": "Conflux готує екстрений хардфорк через збій у виробництві блоків",
-      "source_title": "Разработчики Conflux готовят экстренный хардфорк после сбоя в блокчейне"
-    },
-    {
-      "date": "2026-12-13",
-      "link": "https://thedefiant.io/news/blockchains/conflux-plans-emergency-hard-fork-after-block-disruption",
-      "headline": "",
-      "source_title": "Conflux Plans Emergency Hard Fork After Block Disruption"
-    },
-    {
-      "date": "2026-12-13",
-      "link": "https://forklog.com/majner-zabral-23-2-btc-na-1-1-mln-iz-za-oshibki-pri-perevode",
-      "headline": "Хтось втратив $1,1 млн через помилку: майнер забрав 23,2 BTC 💸",
-      "source_title": "Майнер забрал 23,2 BTC на $1,1 млн из-за ошибки при переводе"
-    },
-    {
-      "date": "2026-12-13",
       "link": "https://cryptoslate.com/xrp-ledger-lending-validator-vote/",
       "headline": "Запуск лендингу в XRP Ledger відклали через ризик подвійного списання",
       "source_title": "XRP Ledger came days away from activating lending software that could double-charge borrowers"
@@ -2399,10 +2375,33 @@
       "link": "https://incrypted.com/kriptobirzhu-brasil-bitcoin-zapodozrili-vo-vzlome-na-67-mln/",
       "headline": "",
       "source_title": "Криптобиржу Brasil Bitcoin заподозрили во взломе на $6,7 млн"
+    },
+    {
+      "date": "2026-12-29",
+      "link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+      "headline": "Суд заблокував схвалення CFTC для контрактів на акції на Coinbase та Kalshi",
+      "source_title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’"
+    },
+    {
+      "date": "2026-12-29",
+      "link": "https://www.newsbtc.com/news/coinbase-kalshi-stock-perps-court-order/",
+      "headline": "",
+      "source_title": "Judge Blocks Coinbase and Kalshi Stock Perps. What Happens to Open Trades?"
+    },
+    {
+      "date": "2026-12-29",
+      "link": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
+      "headline": "",
+      "source_title": "Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks"
+    },
+    {
+      "date": "2026-12-29",
+      "link": "https://thedefiant.io/converge/regulation/judge-suspends-cftc-approvals-for-single-stock-perps",
+      "headline": "",
+      "source_title": "Judge Suspends CFTC Approvals for Single-Stock Perps"
     }
   ],
   "slots": [
-    "2026-12-23 12:00",
     "2026-12-23 13:30",
     "2026-12-23 15:00",
     "2026-12-23 16:30",
@@ -2461,6 +2460,7 @@
     "2026-12-29 15:00",
     "2026-12-29 16:30",
     "2026-12-29 18:00",
-    "2026-12-29 19:30"
+    "2026-12-29 19:30",
+    "2026-12-29 21:00"
   ]
 }
