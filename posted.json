@@ -2,30 +2,6 @@
   "posted": [
     {
       "date": "2026-12-12",
-      "link": "https://thedefiant.io/news/defi/metamask-to-end-validator-and-pooled-staking-jan-31",
-      "headline": "Лисичка передумала: MetaMask згортає стейкінг 🦊",
-      "source_title": "MetaMask to End Validator and Pooled Staking Jan. 31"
-    },
-    {
-      "date": "2026-12-12",
-      "link": "https://forklog.com/dohodnost-bitkoin-majninga-upala-do-rekordnogo-minimuma",
-      "headline": "Дохідність біткоїн-майнінгу впала до рекордного мінімуму 📉",
-      "source_title": "Доходность биткоин-майнинга упала до рекордного минимума"
-    },
-    {
-      "date": "2026-12-12",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
-      "headline": "",
-      "source_title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows"
-    },
-    {
-      "date": "2026-12-12",
-      "link": "https://thedefiant.io/news/people/ton-core-leaders-and-foundation-vp-to-step-away",
-      "headline": "Керівники TON Core та віцепрезидент Foundation залишають посади",
-      "source_title": "TON Core Leaders and Foundation VP to Step Away"
-    },
-    {
-      "date": "2026-12-12",
       "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "Штучний інтелект обере крипту замість фіату? 🤖",
       "source_title": "Coinbase chief Armstrong says crypto will become preferred currency of AI"
@@ -2399,10 +2375,33 @@
       "link": "https://thedefiant.io/news/blockchains/bitcoin-tops-1-million-daily-transactions-for-first-time",
       "headline": "",
       "source_title": "Bitcoin Tops 1 Million Daily Transactions for First Time"
+    },
+    {
+      "date": "2026-12-29",
+      "link": "https://forklog.com/razvedka-yuzhnoj-korei-otsenila-kriptokrazhi-kndr-v-rekordnye-6-95-mlrd-za-god",
+      "headline": "Розвідка Південної Кореї оцінила криптокрадіжки КНДР у 6,95 млрд доларів за рік",
+      "source_title": "Разведка Южной Кореи оценила криптокражи КНДР в рекордные $6,95 млрд за год"
+    },
+    {
+      "date": "2026-12-29",
+      "link": "https://incrypted.com/kak-yzmenylys-kryptoataky-v-2026-hodu/",
+      "headline": "",
+      "source_title": "Более $9 млрд потерь и активизация хакеров: как изменились криптоатаки в 2026 году"
+    },
+    {
+      "date": "2026-12-29",
+      "link": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026",
+      "headline": "",
+      "source_title": "North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns"
+    },
+    {
+      "date": "2026-12-29",
+      "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+      "headline": "",
+      "source_title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups"
     }
   ],
   "slots": [
-    "2026-12-22 21:00",
     "2026-12-22 21:30",
     "2026-12-23 10:30",
     "2026-12-23 12:00",
@@ -2461,6 +2460,7 @@
     "2026-12-29 10:30",
     "2026-12-29 12:00",
     "2026-12-29 13:30",
-    "2026-12-29 15:00"
+    "2026-12-29 15:00",
+    "2026-12-29 16:30"
   ]
 }
