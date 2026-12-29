@@ -1,12 +1,6 @@
 {
   "posted": [
     {
-      "date": "2026-12-11",
-      "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "headline": "",
-      "source_title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook"
-    },
-    {
       "date": "2026-12-12",
       "link": "https://thedefiant.io/news/hacks/hylo-offers-10-bounty-to-recover-funds-from-exploit",
       "headline": "Протокол Hylo зазнав атаки на $5,19 млн та пропонує 10% винагороди хакеру",
@@ -2399,10 +2393,15 @@
       "link": "https://incrypted.com/ekspert-predrek-krupnejshij-raskol-bitkoin-soobshestva-za-poslednee-desyatiletie/",
       "headline": "Спільноті біткоїна прогнозують масштабний розкол через монети Сатоші",
       "source_title": "Эксперт предрек крупнейший раскол биткоин-сообщества за последнее десятилетие"
+    },
+    {
+      "date": "2026-12-29",
+      "link": "https://forbes.ua/money/vid-novogo-mitnogo-kodeksu-do-legalizaciyi-kripti-u-2026-roci-parlament-uxvaliv-sim-vazlivix-zakoniv-dlia-biznesu-shho-voni-zminiat-28122026-44955",
+      "headline": "В Україні ухвалили закони про легалізацію криптовалют та новий Митний кодекс",
+      "source_title": "Від нового Митного кодексу до легалізації «крипти». У 2026 році парламент ухвалив сім важливих законів для бізнесу. Що вони змінять? - Forbes.ua"
     }
   ],
   "slots": [
-    "2026-12-22 16:30",
     "2026-12-22 18:00",
     "2026-12-22 19:30",
     "2026-12-22 21:00",
@@ -2461,6 +2460,7 @@
     "2026-12-28 19:30",
     "2026-12-28 21:00",
     "2026-12-29 09:00",
-    "2026-12-29 10:30"
+    "2026-12-29 10:30",
+    "2026-12-29 12:00"
   ]
 }
