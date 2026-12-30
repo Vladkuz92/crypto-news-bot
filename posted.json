@@ -2,24 +2,6 @@
   "posted": [
     {
       "date": "2026-12-13",
-      "link": "https://cryptoslate.com/xrp-ledger-lending-validator-vote/",
-      "headline": "Запуск лендингу в XRP Ledger відклали через ризик подвійного списання",
-      "source_title": "XRP Ledger came days away from activating lending software that could double-charge borrowers"
-    },
-    {
-      "date": "2026-12-13",
-      "link": "https://cryptonews.com/news/gamestop-bitcoin-exit-q3-filing/",
-      "headline": "GameStop повністю продав усі 3 858 BTC за $328,7 млн у третьому кварталі",
-      "source_title": "GameStop confirms full Bitcoin exit in Q3 filing: 3,858 BTC sold for $328.7M"
-    },
-    {
-      "date": "2026-12-13",
-      "link": "https://cryptonews.com/news/ledger-key-flaw-widens-seven-apps/",
-      "headline": "Ledger розширив попередження про вразливість на ще сім додатків",
-      "source_title": "Ledger Widens Key-Flaw Warning to Seven More Apps Including Kaspa and Qtum"
-    },
-    {
-      "date": "2026-12-13",
       "link": "https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/",
       "headline": "",
       "source_title": "A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet"
@@ -2399,10 +2381,27 @@
       "link": "https://thedefiant.io/converge/regulation/judge-suspends-cftc-approvals-for-single-stock-perps",
       "headline": "",
       "source_title": "Judge Suspends CFTC Approvals for Single-Stock Perps"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://forklog.com/news/razrabotchiki-ostanovili-set-bittensor-posle-podozritelnyh-perevodov-na-39-mln",
+      "headline": "Розробники зупинили мережу Bittensor через підозрілі транзакції на $39 млн",
+      "source_title": "Разработчики остановили сеть Bittensor после подозрительных переводов на $39 млн"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://thedefiant.io/news/blockchains/bittensor-mainnet-stalls-for-more-than-45-minutes",
+      "headline": "",
+      "source_title": "Bittensor Mainnet Stalls for More Than 45 Minutes"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://thedefiant.io/news/hacks/wallet-sells-6-46-million-in-wrapped-tao-in-under-an-hour",
+      "headline": "",
+      "source_title": "Wallet Sells $6.46 Million in Wrapped TAO in Under an Hour"
     }
   ],
   "slots": [
-    "2026-12-23 15:00",
     "2026-12-23 16:30",
     "2026-12-23 18:00",
     "2026-12-23 19:30",
@@ -2461,6 +2460,7 @@
     "2026-12-29 18:00",
     "2026-12-29 19:30",
     "2026-12-29 21:00",
-    "2026-12-29 21:30"
+    "2026-12-29 21:30",
+    "2026-12-30 09:00"
   ]
 }
