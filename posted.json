@@ -1,18 +1,6 @@
 {
   "posted": [
     {
-      "date": "2026-12-13",
-      "link": "https://forklog.com/news/bitkoin-razrabotchik-predupredil-o-riske-vzloma-privatnyh-klyuchej-uzhe-v-2027-godu",
-      "headline": "",
-      "source_title": "Биткоин-разработчик предупредил о риске взлома приватных ключей уже в 2027 году"
-    },
-    {
-      "date": "2026-12-13",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
-      "headline": "",
-      "source_title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’"
-    },
-    {
       "date": "2026-12-14",
       "link": "https://thedefiant.io/news/tokens/crypto-com-exchange-to-delist-wbtc-at-10-p-m-et-dec-17",
       "headline": "Crypto.com вилучає WBTC з лістингу 17 грудня",
@@ -2399,10 +2387,21 @@
       "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "21Shares to shutter 9 US crypto ETFs in January"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound",
+      "headline": "Нові вимоги до збору податкових даних користувачів у ЄС та ОАЕ",
+      "source_title": "What EU crypto users need to know about the Jan. 1 tax deadline"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://thedefiant.io/news/regulation/uae-targets-jan-1-start-for-crypto-tax-data-collection",
+      "headline": "",
+      "source_title": "UAE Targets Jan. 1 Start for Crypto Tax Data Collection"
     }
   ],
   "slots": [
-    "2026-12-23 18:00",
     "2026-12-23 19:30",
     "2026-12-23 21:00",
     "2026-12-23 21:30",
@@ -2461,6 +2460,7 @@
     "2026-12-29 21:00",
     "2026-12-29 21:30",
     "2026-12-30 09:00",
-    "2026-12-30 10:30"
+    "2026-12-30 10:30",
+    "2026-12-30 12:00"
   ]
 }
