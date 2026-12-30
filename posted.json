@@ -2,30 +2,6 @@
   "posted": [
     {
       "date": "2026-12-14",
-      "link": "https://thedefiant.io/news/tokens/crypto-com-exchange-to-delist-wbtc-at-10-p-m-et-dec-17",
-      "headline": "Crypto.com вилучає WBTC з лістингу 17 грудня",
-      "source_title": "Crypto.com Exchange to Delist WBTC at 10 p.m. ET Dec. 17"
-    },
-    {
-      "date": "2026-12-14",
-      "link": "https://www.newsbtc.com/crypto-news/trezor-data-breach-114000-customers/",
-      "headline": "Витік даних Trezor торкнувся 114,133 клієнтів через партнера Skladon",
-      "source_title": "Trezor Data Breach Hits 114,133 Customers: Are Crypto Wallets Safe?"
-    },
-    {
-      "date": "2026-12-14",
-      "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
-      "headline": "",
-      "source_title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed"
-    },
-    {
-      "date": "2026-12-14",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-14-trezor-shipping-partner-leak-widens-include-114000-customers-455151",
-      "headline": "",
-      "source_title": "Trezor shipping partner leak widens to include 114,000 customers"
-    },
-    {
-      "date": "2026-12-14",
       "link": "https://bitcoinmagazine.com/news/trezor-says-skladon-leaked-two-datsets",
       "headline": "",
       "source_title": "Trezor Says Skladon Leaked Two More Datasets Covering 114,133 Customers"
@@ -2399,10 +2375,33 @@
       "link": "https://thedefiant.io/news/regulation/uae-targets-jan-1-start-for-crypto-tax-data-collection",
       "headline": "",
       "source_title": "UAE Targets Jan. 1 Start for Crypto Tax Data Collection"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://incrypted.com/yuzhnaya-koreya-zablokyrovala-sdelku-naver-po-pokupke-operatora-upbit-za-113-mlrd/",
+      "headline": "Південна Корея заблокувала угоду Naver з купівлі оператора Upbit на $11,3 млрд",
+      "source_title": "Южная Корея заблокировала сделку Naver по покупке оператора Upbit за $11,3 млрд"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://forklog.com/antimonopolnaya-sluzhba-yuzhnoj-korei-zapretila-sdelku-naver-i-operatora-upbit",
+      "headline": "",
+      "source_title": "Антимонопольная служба Южной Кореи запретила сделку Naver и оператора Upbit"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://www.newsbtc.com/crypto-news/naver-upbit-deal-blocked/",
+      "headline": "",
+      "source_title": "Why South Korea Blocked Naver’s $11 Billion Upbit Deal"
     }
   ],
   "slots": [
-    "2026-12-23 19:30",
     "2026-12-23 21:00",
     "2026-12-23 21:30",
     "2026-12-24 09:00",
@@ -2461,6 +2460,7 @@
     "2026-12-29 21:30",
     "2026-12-30 09:00",
     "2026-12-30 10:30",
-    "2026-12-30 12:00"
+    "2026-12-30 12:00",
+    "2026-12-30 13:30"
   ]
 }
