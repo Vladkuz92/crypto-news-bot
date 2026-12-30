@@ -2,18 +2,6 @@
   "posted": [
     {
       "date": "2026-12-15",
-      "link": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "headline": "OCC розпочала ліцензування емітентів стейблкоїнів перед набранням чинності GENIUS Act",
-      "source_title": "US regulator kicks off stablecoin licensing under new federal rules"
-    },
-    {
-      "date": "2026-12-15",
-      "link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
-      "headline": "",
-      "source_title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors"
-    },
-    {
-      "date": "2026-12-15",
       "link": "https://thedefiant.io/converge/regulation/occ-opens-stablecoin-licensing-ahead-of-jan-18-rule",
       "headline": "",
       "source_title": "OCC Opens Stablecoin Licensing Ahead of Jan. 18 Rule"
@@ -2399,10 +2387,21 @@
       "link": "https://forklog.com/news/mnenie-satoshi-nakamoto-majnil-bitkoin-na-playstation-3",
       "headline": "",
       "source_title": "Мнение: Сатоши Накамото майнил биткоин на PlayStation 3"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "Zcash готує оновлення Hinoki для впровадження постквантового захисту",
+      "source_title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://forklog.com/news/razrabotchiki-zcash-predstavili-postkvantovoe-reshenie-hinoki",
+      "headline": "",
+      "source_title": "Разработчики Zcash представили постквантовое решение Hinoki"
     }
   ],
   "slots": [
-    "2026-12-23 21:30",
     "2026-12-24 09:00",
     "2026-12-24 10:30",
     "2026-12-24 12:00",
@@ -2461,6 +2460,7 @@
     "2026-12-30 10:30",
     "2026-12-30 12:00",
     "2026-12-30 13:30",
-    "2026-12-30 15:00"
+    "2026-12-30 15:00",
+    "2026-12-30 16:30"
   ]
 }
