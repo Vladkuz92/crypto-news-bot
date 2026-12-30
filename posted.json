@@ -2,36 +2,6 @@
   "posted": [
     {
       "date": "2026-12-15",
-      "link": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
-      "headline": "",
-      "source_title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting"
-    },
-    {
-      "date": "2026-12-15",
-      "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "headline": "",
-      "source_title": "Bitcoin falls below $45K as tech sell-off spreads to Asia"
-    },
-    {
-      "date": "2026-12-15",
-      "link": "https://forklog.com/news/bitkoin-upal-nizhe-44-000-na-fone-ukrepleniya-dollara",
-      "headline": "",
-      "source_title": "Биткоин упал ниже $44 000 на фоне укрепления доллара"
-    },
-    {
-      "date": "2026-12-15",
-      "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-futures-selling-pressure/",
-      "headline": "",
-      "source_title": "Bitcoin Price Crashes Below $45,000, Wiping Out Most of December’s Gains"
-    },
-    {
-      "date": "2026-12-15",
-      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000",
-      "headline": "",
-      "source_title": "Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain"
-    },
-    {
-      "date": "2026-12-15",
       "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-46-000-as-ether-slips-under-1-400",
       "headline": "",
       "source_title": "Bitcoin Falls Below $46,000 as Ether Slips Under $1,400"
@@ -2399,10 +2369,39 @@
       "link": "https://cryptoslate.com/kraken-struggles-to-restore-bank-transfers-across-brazil-mexico-and-argentina/",
       "headline": "",
       "source_title": "Kraken struggles to restore bank transfers across Brazil, Mexico and Argentina"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://thedefiant.io/news/markets/fed-minutes-show-broad-support-for-further-rate-hikes",
+      "headline": "ФРС розглядає подальше підвищення ставок згідно з протоколами грудневого засідання",
+      "source_title": "Fed Minutes Show Broad Support for Further Rate Hikes"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://thedefiant.io/news/markets/fed-officials-see-case-for-more-hikes-minutes-show",
+      "headline": "",
+      "source_title": "Fed Officials See Case for More Hikes, Minutes Show"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://cryptoslate.com/bitcoins-30-minute-rally-beat-every-two-hour-net-move-after-fed-minutes-this-year/",
+      "headline": "",
+      "source_title": "Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Bitcoin price tests $49K as markets brace for Fed minutes"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
+      "headline": "",
+      "source_title": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom"
     }
   ],
   "slots": [
-    "2026-12-24 12:00",
     "2026-12-24 13:30",
     "2026-12-24 15:00",
     "2026-12-24 16:30",
@@ -2461,6 +2460,7 @@
     "2026-12-30 15:00",
     "2026-12-30 16:30",
     "2026-12-30 18:00",
-    "2026-12-30 19:30"
+    "2026-12-30 19:30",
+    "2026-12-30 21:00"
   ]
 }
