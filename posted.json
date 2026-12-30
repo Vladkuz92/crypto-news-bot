@@ -2,24 +2,6 @@
   "posted": [
     {
       "date": "2026-12-13",
-      "link": "https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/",
-      "headline": "",
-      "source_title": "A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet"
-    },
-    {
-      "date": "2026-12-13",
-      "link": "https://incrypted.com/ynvestory-peremestyly-bolee-30-mlrd-v-bytkoynakh-s-uyazvymykh-k-kvantovym-atakam-adresov-chainalysis/",
-      "headline": "Інвестори перевели понад $30 млрд у Bitcoin через квантову загрозу",
-      "source_title": "Инвесторы переместили более $30 млрд в биткоинах с уязвимых к квантовым атакам адресов — Chainalysis"
-    },
-    {
-      "date": "2026-12-13",
-      "link": "https://www.newsbtc.com/bitcoin-news/coinbase-bitcoin-quantum-wallet-upgrade/",
-      "headline": "",
-      "source_title": "Bitcoin Quantum Threat: Coinbase Plans Full Cold Wallet Upgrade by January 19"
-    },
-    {
-      "date": "2026-12-13",
       "link": "https://forklog.com/news/bitkoin-razrabotchik-predupredil-o-riske-vzloma-privatnyh-klyuchej-uzhe-v-2027-godu",
       "headline": "",
       "source_title": "Биткоин-разработчик предупредил о риске взлома приватных ключей уже в 2027 году"
@@ -2399,10 +2381,27 @@
       "link": "https://thedefiant.io/news/hacks/wallet-sells-6-46-million-in-wrapped-tao-in-under-an-hour",
       "headline": "",
       "source_title": "Wallet Sells $6.46 Million in Wrapped TAO in Under an Hour"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://forklog.com/21shares-reshila-zakryt-etf-na-ethereum-solana-i-dogecoin-v-ssha",
+      "headline": "21Shares ліквідує ETF на Ethereum, Solana та Dogecoin у США",
+      "source_title": "21Shares решила закрыть ETF на Ethereum, Solana и Dogecoin в США"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/21shares-to-liquidate-ethereum-solana-and-dogecoin-etfs",
+      "headline": "",
+      "source_title": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "21Shares to shutter 9 US crypto ETFs in January"
     }
   ],
   "slots": [
-    "2026-12-23 16:30",
     "2026-12-23 18:00",
     "2026-12-23 19:30",
     "2026-12-23 21:00",
@@ -2461,6 +2460,7 @@
     "2026-12-29 19:30",
     "2026-12-29 21:00",
     "2026-12-29 21:30",
-    "2026-12-30 09:00"
+    "2026-12-30 09:00",
+    "2026-12-30 10:30"
   ]
 }
