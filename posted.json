@@ -2,18 +2,6 @@
   "posted": [
     {
       "date": "2026-12-15",
-      "link": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
-      "headline": "",
-      "source_title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers"
-    },
-    {
-      "date": "2026-12-15",
-      "link": "https://incrypted.com/obem-lykvydatsyy-prevysyl-700-mln-na-fone-padenyya-bytkoyna-nyzhe-44-000/",
-      "headline": "Обсяг ліквідацій перевищив $700 млн на тлі падіння Bitcoin нижче $44 000",
-      "source_title": "Объем ликвидаций превысил $700 млн на фоне падения биткоина ниже $44 000"
-    },
-    {
-      "date": "2026-12-15",
       "link": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
       "headline": "",
       "source_title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting"
@@ -2399,10 +2387,21 @@
       "link": "https://thedefiant.io/news/hacks/bitcoin-tax-discloses-breach-of-customer-data-backups",
       "headline": "Bitcoin.Tax повідомив про витік бекапів даних клієнтів",
       "source_title": "Bitcoin.Tax Discloses Breach of Customer Data Backups"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://thedefiant.io/news/cefi/kraken-bank-transfer-disruption-persists-in-latin-america",
+      "headline": "Kraken має труднощі з банківськими переказами в Латинській Америці",
+      "source_title": "Kraken Bank Transfer Disruption Persists in Latin America"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://cryptoslate.com/kraken-struggles-to-restore-bank-transfers-across-brazil-mexico-and-argentina/",
+      "headline": "",
+      "source_title": "Kraken struggles to restore bank transfers across Brazil, Mexico and Argentina"
     }
   ],
   "slots": [
-    "2026-12-24 10:30",
     "2026-12-24 12:00",
     "2026-12-24 13:30",
     "2026-12-24 15:00",
@@ -2461,6 +2460,7 @@
     "2026-12-30 13:30",
     "2026-12-30 15:00",
     "2026-12-30 16:30",
-    "2026-12-30 18:00"
+    "2026-12-30 18:00",
+    "2026-12-30 19:30"
   ]
 }
