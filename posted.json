@@ -2,12 +2,6 @@
   "posted": [
     {
       "date": "2026-12-15",
-      "link": "https://thedefiant.io/converge/regulation/occ-opens-stablecoin-licensing-ahead-of-jan-18-rule",
-      "headline": "",
-      "source_title": "OCC Opens Stablecoin Licensing Ahead of Jan. 18 Rule"
-    },
-    {
-      "date": "2026-12-15",
       "link": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
       "headline": "",
       "source_title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers"
@@ -2399,10 +2393,15 @@
       "link": "https://forklog.com/news/razrabotchiki-zcash-predstavili-postkvantovoe-reshenie-hinoki",
       "headline": "",
       "source_title": "Разработчики Zcash представили постквантовое решение Hinoki"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://thedefiant.io/news/hacks/bitcoin-tax-discloses-breach-of-customer-data-backups",
+      "headline": "Bitcoin.Tax повідомив про витік бекапів даних клієнтів",
+      "source_title": "Bitcoin.Tax Discloses Breach of Customer Data Backups"
     }
   ],
   "slots": [
-    "2026-12-24 09:00",
     "2026-12-24 10:30",
     "2026-12-24 12:00",
     "2026-12-24 13:30",
@@ -2461,6 +2460,7 @@
     "2026-12-30 12:00",
     "2026-12-30 13:30",
     "2026-12-30 15:00",
-    "2026-12-30 16:30"
+    "2026-12-30 16:30",
+    "2026-12-30 18:00"
   ]
 }
