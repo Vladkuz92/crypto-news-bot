@@ -1,18 +1,6 @@
 {
   "posted": [
     {
-      "date": "2026-12-14",
-      "link": "https://bitcoinmagazine.com/news/trezor-says-skladon-leaked-two-datsets",
-      "headline": "",
-      "source_title": "Trezor Says Skladon Leaked Two More Datasets Covering 114,133 Customers"
-    },
-    {
-      "date": "2026-12-14",
-      "link": "https://thedefiant.io/news/security/trezor-says-skladon-breach-exposed-114-133-customers-data",
-      "headline": "",
-      "source_title": "Trezor Says Skladon Breach Exposed 114,133 Customers’ Data"
-    },
-    {
       "date": "2026-12-15",
       "link": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "OCC розпочала ліцензування емітентів стейблкоїнів перед набранням чинності GENIUS Act",
@@ -2399,10 +2387,21 @@
       "link": "https://www.newsbtc.com/crypto-news/naver-upbit-deal-blocked/",
       "headline": "",
       "source_title": "Why South Korea Blocked Naver’s $11 Billion Upbit Deal"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "Директор Coinbase пов'язав із Satoshi Nakamoto ще 20,800 BTC",
+      "source_title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto"
+    },
+    {
+      "date": "2026-12-30",
+      "link": "https://forklog.com/news/mnenie-satoshi-nakamoto-majnil-bitkoin-na-playstation-3",
+      "headline": "",
+      "source_title": "Мнение: Сатоши Накамото майнил биткоин на PlayStation 3"
     }
   ],
   "slots": [
-    "2026-12-23 21:00",
     "2026-12-23 21:30",
     "2026-12-24 09:00",
     "2026-12-24 10:30",
@@ -2461,6 +2460,7 @@
     "2026-12-30 09:00",
     "2026-12-30 10:30",
     "2026-12-30 12:00",
-    "2026-12-30 13:30"
+    "2026-12-30 13:30",
+    "2026-12-30 15:00"
   ]
 }
