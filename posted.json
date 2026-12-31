@@ -2,12 +2,6 @@
   "posted": [
     {
       "date": "2026-12-15",
-      "link": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
-      "headline": "",
-      "source_title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms"
-    },
-    {
-      "date": "2026-12-15",
       "link": "https://incrypted.com/buteryn-predlozhyl-povysyt-uroven-kryptografycheskoj-bezopasnosty-ethereum-do-160-byt/",
       "headline": "",
       "source_title": "Бутерин предложил повысить уровень криптографической безопасности Ethereum до 160 бит"
@@ -2399,10 +2393,15 @@
       "link": "https://incrypted.com/evropeyskye-kryptobyrzhy-budut-ohranychyvat-torhovlyu-y-vyvod-sredstv-yz-za-trebovanyy-dac8/",
       "headline": "Європейські криптобіржі обмежать доступ клієнтам через вимоги директиви DAC8",
       "source_title": "Европейские криптобиржи будут ограничивать торговлю и вывод средств из-за требований DAC8"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://forklog.com/dzhastin-drejk-v-tretij-raz-za-mesyats-prizval-vyvesti-sredstva-iz-tornado-cash",
+      "headline": "Джастін Дрейк втретє за місяць закликав вивести кошти з Tornado Cash",
+      "source_title": "Джастин Дрейк в третий раз за месяц призвал вывести средства из Tornado Cash"
     }
   ],
   "slots": [
-    "2026-12-24 19:30",
     "2026-12-24 21:00",
     "2026-12-24 21:30",
     "2026-12-25 09:00",
@@ -2461,6 +2460,7 @@
     "2026-12-30 21:30",
     "2026-12-31 09:00",
     "2026-12-31 10:30",
-    "2026-12-31 12:00"
+    "2026-12-31 12:00",
+    "2026-12-31 13:30"
   ]
 }
