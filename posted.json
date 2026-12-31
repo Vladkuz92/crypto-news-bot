@@ -1,66 +1,6 @@
 {
   "posted": [
     {
-      "date": "2026-12-15",
-      "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "headline": "",
-      "source_title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK"
-    },
-    {
-      "date": "2026-12-15",
-      "link": "https://incrypted.com/obval-bytkoyna-y-zolota-moh-sokratyt-yzbytochnye-rezervy-tether-na-76-bloomberg/",
-      "headline": "Обвал ціни биткоина і золота міг скоротити надлишкові резерви Tether на 76%",
-      "source_title": "Обвал биткоина и золота мог сократить избыточные резервы Tether на 76% — Bloomberg"
-    },
-    {
-      "date": "2026-12-15",
-      "link": "https://www.newsbtc.com/bitcoin-news/tether-bitcoin-gold-reserves/",
-      "headline": "",
-      "source_title": "Tether’s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?"
-    },
-    {
-      "date": "2026-12-15",
-      "link": "https://forklog.com/news/sud-kajmanovyh-ostrovov-peredal-materinskuyu-kompaniyu-bitmart-pod-kontrol-likvidatorov",
-      "headline": "Суд Кайманових островів передав BitMart під контроль ліквідаторів",
-      "source_title": "Суд Каймановых островов передал материнскую компанию BitMart под контроль ликвидаторов"
-    },
-    {
-      "date": "2026-12-15",
-      "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
-      "headline": "SEC дозволила WisdomTree випускати акції ETF безпосередньо у блокчейні",
-      "source_title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain"
-    },
-    {
-      "date": "2026-12-15",
-      "link": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
-      "headline": "",
-      "source_title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF"
-    },
-    {
-      "date": "2026-12-15",
-      "link": "https://thedefiant.io/converge/regulation/sec-staff-give-wisdomtree-s-tokenized-etf-no-action-relief",
-      "headline": "",
-      "source_title": "SEC Staff Give WisdomTree’s Tokenized ETF No-Action Relief"
-    },
-    {
-      "date": "2026-12-16",
-      "link": "https://incrypted.com/zcash-vnedryt-postkvantovuju-zashchytu-tranzaktsyj-v-ramkah-obnovlenyja-nu8/",
-      "headline": "Zcash впровадить постквантовий захист транзакцій у рамках оновлення NU8",
-      "source_title": "Zcash внедрит постквантовую защиту транзакций в рамках обновления NU8"
-    },
-    {
-      "date": "2026-12-16",
-      "link": "https://cryptoslate.com/zcash-activates-quantum-protection-but-roughly-12-million-zec-may-need-to-move/",
-      "headline": "",
-      "source_title": "Zcash schedules opt-in quantum-resistant payments for its next upgrade"
-    },
-    {
-      "date": "2026-12-16",
-      "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
-      "headline": "",
-      "source_title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How"
-    },
-    {
       "date": "2026-12-16",
       "link": "https://incrypted.com/sud-ssha-nazval-datu-ohlashenyya-reshenyya-po-opravdanyyu-soosnovatelya-tornado-cash/",
       "headline": "Суд США назвав дату рішення щодо виправдання співзасновника Tornado Cash",
@@ -2399,10 +2339,69 @@
       "link": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
       "headline": "",
       "source_title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration",
+      "headline": "АНБ США закликає прискорити перехід на постквантову криптографію через ризики для Bitcoin",
+      "source_title": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://thedefiant.io/frontier/technology/google-targets-january-for-android-post-quantum-upgrade",
+      "headline": "",
+      "source_title": "Google Targets January for Android Post-Quantum Upgrade"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+      "headline": "",
+      "source_title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://forklog.com/news/ai/ssha-nazvali-kriptograficheskie-algoritmy-kotorye-nuzhno-zamenit-iz-za-novyh-issledovanij-ii",
+      "headline": "",
+      "source_title": "США назвали криптографические алгоритмы, которые нужно заменить из-за новых исследований ИИ"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://thedefiant.io/news/security/corallo-backs-bitcoin-draft-s-standalone-signing-option",
+      "headline": "",
+      "source_title": "Corallo Backs Bitcoin Draft’s Standalone Signing Option"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Bitcoin dev stands by Waystone compromise despite NSA warning"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://cryptoslate.com/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accepting-vulnerable-signatures/",
+      "headline": "",
+      "source_title": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "NSA names cryptographic algorithms at risk from AI advances"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
+      "headline": "",
+      "source_title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+      "headline": "",
+      "source_title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets"
     }
   ],
   "slots": [
-    "2026-12-24 21:30",
     "2026-12-25 09:00",
     "2026-12-25 10:30",
     "2026-12-25 12:00",
@@ -2461,6 +2460,7 @@
     "2026-12-31 10:30",
     "2026-12-31 12:00",
     "2026-12-31 13:30",
-    "2026-12-31 15:00"
+    "2026-12-31 15:00",
+    "2026-12-31 16:30"
   ]
 }
