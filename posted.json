@@ -2,18 +2,6 @@
   "posted": [
     {
       "date": "2026-12-16",
-      "link": "https://forklog.com/sud-naznachil-datu-resheniya-po-delu-romana-shtorma",
-      "headline": "",
-      "source_title": "Суд назначил дату решения по делу Романа Шторма"
-    },
-    {
-      "date": "2026-12-16",
-      "link": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
-      "headline": "",
-      "source_title": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm’s motion for acquittal"
-    },
-    {
-      "date": "2026-12-16",
       "link": "https://forklog.com/esma-prizvalo-otkazatsya-ot-uslug-nelitsenzirovannyh-kriptoplatform",
       "headline": "ESMA закликає відмовитися від послуг неліцензованих криптоплатформ",
       "source_title": "ESMA призвало отказаться от услуг нелицензированных криптоплатформ"
@@ -2399,10 +2387,21 @@
       "link": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
       "headline": "Шкідливий VPN для Android викрадає приватні ключі криптогаманців",
       "source_title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
+      "headline": "Сенатор США тисне на Polymarket через підозрілі ставки перед ударами по Кубі",
+      "source_title": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://thedefiant.io/news/regulation/blumenthal-presses-polymarket-over-cuba-strike-bets",
+      "headline": "",
+      "source_title": "Blumenthal Presses Polymarket Over Cuba Strike Bets"
     }
   ],
   "slots": [
-    "2026-12-25 10:30",
     "2026-12-25 12:00",
     "2026-12-25 13:30",
     "2026-12-25 15:00",
@@ -2461,6 +2460,7 @@
     "2026-12-31 13:30",
     "2026-12-31 15:00",
     "2026-12-31 16:30",
-    "2026-12-31 18:00"
+    "2026-12-31 18:00",
+    "2026-12-31 19:30"
   ]
 }
