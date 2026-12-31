@@ -2,18 +2,6 @@
   "posted": [
     {
       "date": "2026-12-15",
-      "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-46-000-as-ether-slips-under-1-400",
-      "headline": "",
-      "source_title": "Bitcoin Falls Below $46,000 as Ether Slips Under $1,400"
-    },
-    {
-      "date": "2026-12-15",
-      "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
-      "headline": "Стрімер Clavicular відмовився розкривати особу творця Bitcoin",
-      "source_title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't."
-    },
-    {
-      "date": "2026-12-15",
       "link": "https://cryptoslate.com/clavicular-promised-to-solve-bitcoins-biggest-mystery-and-now-refuses-to-reveal-his-findings/",
       "headline": "",
       "source_title": "Clavicular promised to solve Bitcoin’s biggest mystery and now refuses to reveal his findings"
@@ -2399,10 +2387,21 @@
       "link": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
       "headline": "",
       "source_title": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "Трамп підписав закон про заборону ставок на війни на ринках передбачень",
+      "source_title": "Trump signs law banning war, death bets on US prediction markets: Report"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+      "headline": "",
+      "source_title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination"
     }
   ],
   "slots": [
-    "2026-12-24 15:00",
     "2026-12-24 16:30",
     "2026-12-24 18:00",
     "2026-12-24 19:30",
@@ -2461,6 +2460,7 @@
     "2026-12-30 18:00",
     "2026-12-30 19:30",
     "2026-12-30 21:00",
-    "2026-12-30 21:30"
+    "2026-12-30 21:30",
+    "2026-12-31 09:00"
   ]
 }
