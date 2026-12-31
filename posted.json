@@ -2,12 +2,6 @@
   "posted": [
     {
       "date": "2026-12-15",
-      "link": "https://cryptoslate.com/clavicular-promised-to-solve-bitcoins-biggest-mystery-and-now-refuses-to-reveal-his-findings/",
-      "headline": "",
-      "source_title": "Clavicular promised to solve Bitcoin’s biggest mystery and now refuses to reveal his findings"
-    },
-    {
-      "date": "2026-12-15",
       "link": "https://forklog.com/news/ai/buterin-prizval-podnyat-planku-zashhity-ethereum-do-160-bit",
       "headline": "Віталік Бутерін запропонував підвищити планку безпеки Ethereum до 160 біт",
       "source_title": "Бутерин призвал поднять планку защиты Ethereum до 160 бит"
@@ -2399,10 +2393,15 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
       "headline": "",
       "source_title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+      "headline": "У Камбоджі затримали громадянина КНДР за відмивання 1.2 мільярда доларів у BTC",
+      "source_title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report"
     }
   ],
   "slots": [
-    "2026-12-24 16:30",
     "2026-12-24 18:00",
     "2026-12-24 19:30",
     "2026-12-24 21:00",
@@ -2461,6 +2460,7 @@
     "2026-12-30 19:30",
     "2026-12-30 21:00",
     "2026-12-30 21:30",
-    "2026-12-31 09:00"
+    "2026-12-31 09:00",
+    "2026-12-31 10:30"
   ]
 }
