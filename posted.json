@@ -2,12 +2,6 @@
   "posted": [
     {
       "date": "2026-12-15",
-      "link": "https://forklog.com/news/ai/buterin-prizval-podnyat-planku-zashhity-ethereum-do-160-bit",
-      "headline": "Віталік Бутерін запропонував підвищити планку безпеки Ethereum до 160 біт",
-      "source_title": "Бутерин призвал поднять планку защиты Ethereum до 160 бит"
-    },
-    {
-      "date": "2026-12-15",
       "link": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
       "headline": "",
       "source_title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms"
@@ -2399,10 +2393,15 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
       "headline": "У Камбоджі затримали громадянина КНДР за відмивання 1.2 мільярда доларів у BTC",
       "source_title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report"
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://incrypted.com/evropeyskye-kryptobyrzhy-budut-ohranychyvat-torhovlyu-y-vyvod-sredstv-yz-za-trebovanyy-dac8/",
+      "headline": "Європейські криптобіржі обмежать доступ клієнтам через вимоги директиви DAC8",
+      "source_title": "Европейские криптобиржи будут ограничивать торговлю и вывод средств из-за требований DAC8"
     }
   ],
   "slots": [
-    "2026-12-24 18:00",
     "2026-12-24 19:30",
     "2026-12-24 21:00",
     "2026-12-24 21:30",
@@ -2461,6 +2460,7 @@
     "2026-12-30 21:00",
     "2026-12-30 21:30",
     "2026-12-31 09:00",
-    "2026-12-31 10:30"
+    "2026-12-31 10:30",
+    "2026-12-31 12:00"
   ]
 }
