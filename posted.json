@@ -2,18 +2,6 @@
   "posted": [
     {
       "date": "2026-12-16",
-      "link": "https://thedefiant.io/news/regulation/prosecutors-press-soldier-on-400-000-polymarket-profit",
-      "headline": "Прокурори розслідують заробіток військового на $400,000 на Polymarket",
-      "source_title": "Prosecutors Press Soldier on $400,000 Polymarket Profit"
-    },
-    {
-      "date": "2026-12-16",
-      "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
-      "headline": "Robinhood подала заявку на банківську ліцензію США для зберігання криптовалют",
-      "source_title": "Robinhood seeks OCC national trust bank charter to provide crypto custody"
-    },
-    {
-      "date": "2026-12-16",
       "link": "https://bitcoinist.com/robinhood-bank-charter-crypto-custody/",
       "headline": "",
       "source_title": "Robinhood Bank Charter Bid Could Challenge Crypto Custody Giants"
@@ -2399,10 +2387,21 @@
       "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
       "headline": "Гаманці епохи Сатоші активно переміщують Bitcoin у 2026 році",
       "source_title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026"
+    },
+    {
+      "date": "2027-01-01",
+      "link": "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-posts-its-first-annual-drop",
+      "headline": "Складність майнінгу Bitcoin зафіксувала перше річне падіння",
+      "source_title": "Bitcoin Mining Difficulty Posts Its First Annual Drop"
+    },
+    {
+      "date": "2027-01-01",
+      "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "",
+      "source_title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry"
     }
   ],
   "slots": [
-    "2026-12-26 12:00",
     "2026-12-26 13:30",
     "2026-12-26 15:00",
     "2026-12-26 16:30",
@@ -2461,6 +2460,7 @@
     "2027-01-01 15:00",
     "2027-01-01 16:30",
     "2027-01-01 18:00",
-    "2027-01-01 19:30"
+    "2027-01-01 19:30",
+    "2027-01-01 21:00"
   ]
 }
