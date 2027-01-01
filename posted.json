@@ -2,12 +2,6 @@
   "posted": [
     {
       "date": "2026-12-16",
-      "link": "https://forklog.com/metaplanet-perevela-na-coinbase-bitkoiny-na-381-mln",
-      "headline": "Metaplanet перевела 8410 BTC на Coinbase Prime",
-      "source_title": "Metaplanet перевела на Coinbase биткоины на $381 млн"
-    },
-    {
-      "date": "2026-12-16",
       "link": "https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-linked-wallets-sent-8-410-btc-to-coinbase-prime-kairos-says",
       "headline": "",
       "source_title": "Metaplanet-Linked Wallets Sent 8,410 BTC to Coinbase Prime, Kairos Says"
@@ -2399,10 +2393,15 @@
       "link": "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/",
       "headline": "Нью-Йорк пом'якшить обмеження на лістинг стейблкоїнів для бірж з 2027 року",
       "source_title": "New York eases stablecoin listing restrictions that have been in place since 2023"
+    },
+    {
+      "date": "2027-01-01",
+      "link": "https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit",
+      "headline": "Relay призупинив кросчейн-сервіс через підозру на експлойт",
+      "source_title": "Relay Pauses Crosschain Service Amid Suspected Exploit"
     }
   ],
   "slots": [
-    "2026-12-25 16:30",
     "2026-12-25 18:00",
     "2026-12-25 19:30",
     "2026-12-25 21:00",
@@ -2461,6 +2460,7 @@
     "2026-12-31 19:30",
     "2026-12-31 21:00",
     "2026-12-31 21:30",
-    "2027-01-01 09:00"
+    "2027-01-01 09:00",
+    "2027-01-01 10:30"
   ]
 }
