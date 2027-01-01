@@ -2,18 +2,6 @@
   "posted": [
     {
       "date": "2026-12-16",
-      "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-      "headline": "",
-      "source_title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup"
-    },
-    {
-      "date": "2026-12-16",
-      "link": "https://forklog.com/news/initia-ostanovila-blokchejn-posle-tretego-vzloma-za-dva-mesyatsa",
-      "headline": "Initia зупинила блокчейн після третього зламу за два місяці",
-      "source_title": "Initia остановила блокчейн после третьего взлома за два месяца"
-    },
-    {
-      "date": "2026-12-16",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
       "headline": "",
       "source_title": "Initia hit with $3.5 million exploit in third attack in less than two months"
@@ -2399,10 +2387,21 @@
       "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "Спотові Bitcoin-ETF у США зафіксували річний відтік капіталу у 7,3 млрд доларів",
       "source_title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B"
+    },
+    {
+      "date": "2027-01-01",
+      "link": "https://cryptonews.com/news/kalshi-contempt-washington-brokers-120000-daily/",
+      "headline": "Суд Вашингтона оштрафував Kalshi за порушення заборони на ставки",
+      "source_title": "Washington judge holds Kalshi in contempt, fines it $125,000 plus $120,000 a day"
+    },
+    {
+      "date": "2027-01-01",
+      "link": "https://thedefiant.io/news/regulation/washington-judge-fines-kalshi-120-000-a-day-for-contempt",
+      "headline": "",
+      "source_title": "Washington Judge Fines Kalshi $120,000 a Day for Contempt"
     }
   ],
   "slots": [
-    "2026-12-26 09:00",
     "2026-12-26 10:30",
     "2026-12-26 12:00",
     "2026-12-26 13:30",
@@ -2461,6 +2460,7 @@
     "2027-01-01 12:00",
     "2027-01-01 13:30",
     "2027-01-01 15:00",
-    "2027-01-01 16:30"
+    "2027-01-01 16:30",
+    "2027-01-01 18:00"
   ]
 }
