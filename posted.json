@@ -2,12 +2,6 @@
   "posted": [
     {
       "date": "2026-12-16",
-      "link": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss_tag_mica&utm_campaign=rss_partner_inbound",
-      "headline": "",
-      "source_title": "EU regulator urges crypto users to avoid unauthorized providers"
-    },
-    {
-      "date": "2026-12-16",
       "link": "https://forklog.com/metaplanet-perevela-na-coinbase-bitkoiny-na-381-mln",
       "headline": "Metaplanet перевела 8410 BTC на Coinbase Prime",
       "source_title": "Metaplanet перевела на Coinbase биткоины на $381 млн"
@@ -2399,10 +2393,15 @@
       "link": "https://thedefiant.io/news/blockchains/bitcoin-active-addresses-fall-11-as-transactions-rise",
       "headline": "",
       "source_title": "Bitcoin Active Addresses Fall 11% as Transactions Rise"
+    },
+    {
+      "date": "2027-01-01",
+      "link": "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/",
+      "headline": "Нью-Йорк пом'якшить обмеження на лістинг стейблкоїнів для бірж з 2027 року",
+      "source_title": "New York eases stablecoin listing restrictions that have been in place since 2023"
     }
   ],
   "slots": [
-    "2026-12-25 15:00",
     "2026-12-25 16:30",
     "2026-12-25 18:00",
     "2026-12-25 19:30",
@@ -2461,6 +2460,7 @@
     "2026-12-31 18:00",
     "2026-12-31 19:30",
     "2026-12-31 21:00",
-    "2026-12-31 21:30"
+    "2026-12-31 21:30",
+    "2027-01-01 09:00"
   ]
 }
