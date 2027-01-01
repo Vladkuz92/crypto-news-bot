@@ -2,12 +2,6 @@
   "posted": [
     {
       "date": "2026-12-16",
-      "link": "https://bitcoinmagazine.com/news/coinbase-launches-11-tokens-tracking",
-      "headline": "",
-      "source_title": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base"
-    },
-    {
-      "date": "2026-12-16",
       "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
       "headline": "",
       "source_title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup"
@@ -2399,10 +2393,15 @@
       "link": "https://thedefiant.io/news/cefi/seoul-police-probe-bithumb-s-crypto-lending-reports-say",
       "headline": "Поліція Сеула розслідує діяльність Bithumb з криптокредитування",
       "source_title": "Seoul Police Probe Bithumb’s Crypto Lending, Reports Say"
+    },
+    {
+      "date": "2027-01-01",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "headline": "Спотові Bitcoin-ETF у США зафіксували річний відтік капіталу у 7,3 млрд доларів",
+      "source_title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B"
     }
   ],
   "slots": [
-    "2026-12-25 21:30",
     "2026-12-26 09:00",
     "2026-12-26 10:30",
     "2026-12-26 12:00",
@@ -2461,6 +2460,7 @@
     "2027-01-01 10:30",
     "2027-01-01 12:00",
     "2027-01-01 13:30",
-    "2027-01-01 15:00"
+    "2027-01-01 15:00",
+    "2027-01-01 16:30"
   ]
 }
