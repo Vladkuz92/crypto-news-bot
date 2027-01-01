@@ -2,12 +2,6 @@
   "posted": [
     {
       "date": "2026-12-16",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-linked-wallets-sent-8-410-btc-to-coinbase-prime-kairos-says",
-      "headline": "",
-      "source_title": "Metaplanet-Linked Wallets Sent 8,410 BTC to Coinbase Prime, Kairos Says"
-    },
-    {
-      "date": "2026-12-16",
       "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "CEO Ava Labs заперечує звинувачення у просуванні ринків передбачень у Туреччині",
       "source_title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe"
@@ -2399,10 +2393,15 @@
       "link": "https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit",
       "headline": "Relay призупинив кросчейн-сервіс через підозру на експлойт",
       "source_title": "Relay Pauses Crosschain Service Amid Suspected Exploit"
+    },
+    {
+      "date": "2027-01-01",
+      "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss_tag_mica&utm_campaign=rss_partner_inbound",
+      "headline": "Польські компанії шукають криптоліцензії в Латвії через затримку впровадження MiCA",
+      "source_title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock"
     }
   ],
   "slots": [
-    "2026-12-25 18:00",
     "2026-12-25 19:30",
     "2026-12-25 21:00",
     "2026-12-25 21:30",
@@ -2461,6 +2460,7 @@
     "2026-12-31 21:00",
     "2026-12-31 21:30",
     "2027-01-01 09:00",
-    "2027-01-01 10:30"
+    "2027-01-01 10:30",
+    "2027-01-01 12:00"
   ]
 }
