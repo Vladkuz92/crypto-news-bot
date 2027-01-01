@@ -2,12 +2,6 @@
   "posted": [
     {
       "date": "2026-12-16",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
-      "headline": "",
-      "source_title": "Initia hit with $3.5 million exploit in third attack in less than two months"
-    },
-    {
-      "date": "2026-12-16",
       "link": "https://thedefiant.io/news/regulation/prosecutors-press-soldier-on-400-000-polymarket-profit",
       "headline": "Прокурори розслідують заробіток військового на $400,000 на Polymarket",
       "source_title": "Prosecutors Press Soldier on $400,000 Polymarket Profit"
@@ -2399,10 +2393,15 @@
       "link": "https://thedefiant.io/news/regulation/washington-judge-fines-kalshi-120-000-a-day-for-contempt",
       "headline": "",
       "source_title": "Washington Judge Fines Kalshi $120,000 a Day for Contempt"
+    },
+    {
+      "date": "2027-01-01",
+      "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+      "headline": "Гаманці епохи Сатоші активно переміщують Bitcoin у 2026 році",
+      "source_title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026"
     }
   ],
   "slots": [
-    "2026-12-26 10:30",
     "2026-12-26 12:00",
     "2026-12-26 13:30",
     "2026-12-26 15:00",
@@ -2461,6 +2460,7 @@
     "2027-01-01 13:30",
     "2027-01-01 15:00",
     "2027-01-01 16:30",
-    "2027-01-01 18:00"
+    "2027-01-01 18:00",
+    "2027-01-01 19:30"
   ]
 }
