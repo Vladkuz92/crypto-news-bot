@@ -2,30 +2,6 @@
   "posted": [
     {
       "date": "2026-12-17",
-      "link": "https://incrypted.com/oshibka-v-prigovore-na-5-let-i-smartfon-za-reshyotkoj-detali-rassledovaniya-v-otnoshenii-do-kvona/",
-      "headline": "До Квону виправили помилку у вироку та виявили смартфон у в'язниці",
-      "source_title": "Ошибка в приговоре на 5 лет и смартфон за решеткой: детали расследования в отношении До Квона"
-    },
-    {
-      "date": "2026-12-17",
-      "link": "https://incrypted.com/es-zapretyl-tranzaktsyy-s-kryptoplatformamy-kyrgyzstana-y-kucoin-v-ramkah-22-go-paketa-sanktsyj/",
-      "headline": "ЄС запровадив санкції проти криптоплатформ Киргизстану та біржі KuCoin",
-      "source_title": "ЕС запретил транзакции с криптоплатформами Кыргызстана и KuCoin в рамках 22-го пакета санкций"
-    },
-    {
-      "date": "2026-12-17",
-      "link": "https://thedefiant.io/news/regulation/eu-targets-kucoin-and-kyrgyz-crypto-in-russia-sanctions",
-      "headline": "",
-      "source_title": "EU Targets KuCoin and Kyrgyz Crypto in Russia Sanctions"
-    },
-    {
-      "date": "2026-12-17",
-      "link": "https://forklog.com/es-vpervye-rasprostranil-sanktsii-na-kriptorynok-kyrgyzstana",
-      "headline": "",
-      "source_title": "ЕС впервые распространил санкции на крипторынок Кыргызстана"
-    },
-    {
-      "date": "2026-12-17",
       "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "EU adopts 22nd Russia sanctions package targeting crypto firms"
@@ -2399,10 +2375,33 @@
       "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
       "headline": "",
       "source_title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check"
+    },
+    {
+      "date": "2027-01-02",
+      "link": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+      "headline": "Новий склад Конгресу США змінить підхід до регулювання криптовалют",
+      "source_title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge"
+    },
+    {
+      "date": "2027-01-02",
+      "link": "https://thedefiant.io/news/regulation/trump-crypto-records-in-focus-ahead-of-democratic-house-takeover",
+      "headline": "",
+      "source_title": "Trump Crypto Records in Focus Ahead of Democratic House Takeover"
+    },
+    {
+      "date": "2027-01-02",
+      "link": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+      "headline": "",
+      "source_title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points"
+    },
+    {
+      "date": "2027-01-02",
+      "link": "https://thedefiant.io/news/regulation/china-targets-crypto-transfers-tied-to-cross-border-gambling",
+      "headline": "",
+      "source_title": "China Targets Crypto Transfers Tied to Cross-Border Gambling"
     }
   ],
   "slots": [
-    "2026-12-27 09:00",
     "2026-12-27 10:30",
     "2026-12-27 12:00",
     "2026-12-27 13:30",
@@ -2461,6 +2460,7 @@
     "2027-01-02 12:00",
     "2027-01-02 13:30",
     "2027-01-02 15:00",
-    "2027-01-02 16:30"
+    "2027-01-02 16:30",
+    "2027-01-02 18:00"
   ]
 }
