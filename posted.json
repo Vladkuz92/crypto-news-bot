@@ -2,12 +2,6 @@
   "posted": [
     {
       "date": "2026-12-17",
-      "link": "https://forklog.com/news/dzhastin-drejk-prizval-polzovatelej-tornado-cash-srochno-vyvesti-sredstva",
-      "headline": "Джастін Дрейк закликав користувачів Tornado Cash терміново вивести кошти",
-      "source_title": "Джастин Дрейк призвал пользователей Tornado Cash срочно вывести средства"
-    },
-    {
-      "date": "2026-12-17",
       "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’"
@@ -2399,10 +2393,15 @@
       "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "headline": "",
       "source_title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks"
+    },
+    {
+      "date": "2027-01-02",
+      "link": "https://thedefiant.io/news/security/alby-says-it-shut-down-systems-after-a-security-breach",
+      "headline": "Alby призупинив роботу систем через порушення безпеки",
+      "source_title": "Alby Says It Shut Down Systems After a Security Breach"
     }
   ],
   "slots": [
-    "2026-12-26 16:30",
     "2026-12-26 18:00",
     "2026-12-26 19:30",
     "2026-12-26 21:00",
@@ -2461,6 +2460,7 @@
     "2027-01-01 19:30",
     "2027-01-01 21:00",
     "2027-01-01 21:30",
-    "2027-01-02 09:00"
+    "2027-01-02 09:00",
+    "2027-01-02 10:30"
   ]
 }
