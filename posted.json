@@ -2,12 +2,6 @@
   "posted": [
     {
       "date": "2026-12-17",
-      "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "headline": "",
-      "source_title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’"
-    },
-    {
-      "date": "2026-12-17",
       "link": "https://forbes.ua/news/binance-podast-zaiavku-na-licenziiu-i-buduvatime-lokalnu-platformu-v-ukrayini-16122026-44663",
       "headline": "Binance планує отримати ліцензію та запустити локальну платформу в Україні",
       "source_title": "Binance подасть заявку на ліцензію і будуватиме локальну платформу в Україні - Forbes.ua"
@@ -2399,10 +2393,15 @@
       "link": "https://thedefiant.io/news/security/alby-says-it-shut-down-systems-after-a-security-breach",
       "headline": "Alby призупинив роботу систем через порушення безпеки",
       "source_title": "Alby Says It Shut Down Systems After a Security Breach"
+    },
+    {
+      "date": "2027-01-02",
+      "link": "https://thedefiant.io/news/regulation/romania-gives-asf-crypto-licensing-powers-under-mica",
+      "headline": "Румунія надала ASF повноваження з ліцензування криптоактивів згідно з MiCA",
+      "source_title": "Romania Gives ASF Crypto Licensing Powers Under MiCA"
     }
   ],
   "slots": [
-    "2026-12-26 18:00",
     "2026-12-26 19:30",
     "2026-12-26 21:00",
     "2026-12-26 21:30",
@@ -2461,6 +2460,7 @@
     "2027-01-01 21:00",
     "2027-01-01 21:30",
     "2027-01-02 09:00",
-    "2027-01-02 10:30"
+    "2027-01-02 10:30",
+    "2027-01-02 12:00"
   ]
 }
