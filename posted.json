@@ -2,12 +2,6 @@
   "posted": [
     {
       "date": "2026-12-17",
-      "link": "https://forbes.ua/news/binance-podast-zaiavku-na-licenziiu-i-buduvatime-lokalnu-platformu-v-ukrayini-16122026-44663",
-      "headline": "Binance планує отримати ліцензію та запустити локальну платформу в Україні",
-      "source_title": "Binance подасть заявку на ліцензію і будуватиме локальну платформу в Україні - Forbes.ua"
-    },
-    {
-      "date": "2026-12-17",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03NlVYX0Fidng0OWZBSHpqUmNXSnU5Z1Z2ckw3RUtGemhjaDhEQVZvZThxaXFWZmZhODNoTld0Nkh3c1V2M01fQUt0WGt2bkF1c0JkZzZZd3ZYTTZRN2hKVVlTZThhdmdlR25Rd2o0bTU4aTd3NzN0dQ?oc=5",
       "headline": "",
       "source_title": "Binance готує локальну криптоплатформу для України - finway.com.ua"
@@ -2399,10 +2393,15 @@
       "link": "https://thedefiant.io/news/regulation/romania-gives-asf-crypto-licensing-powers-under-mica",
       "headline": "Румунія надала ASF повноваження з ліцензування криптоактивів згідно з MiCA",
       "source_title": "Romania Gives ASF Crypto Licensing Powers Under MiCA"
+    },
+    {
+      "date": "2027-01-02",
+      "link": "https://cryptonews.com/news/crypto-com-scylladb-exchange-transaction-data/",
+      "headline": "Витік даних клієнтів Crypto.com через інцидент у ScyllaDB",
+      "source_title": "Crypto.com says ScyllaDB breach may have exposed Exchange transaction data"
     }
   ],
   "slots": [
-    "2026-12-26 19:30",
     "2026-12-26 21:00",
     "2026-12-26 21:30",
     "2026-12-27 09:00",
@@ -2461,6 +2460,7 @@
     "2027-01-01 21:30",
     "2027-01-02 09:00",
     "2027-01-02 10:30",
-    "2027-01-02 12:00"
+    "2027-01-02 12:00",
+    "2027-01-02 13:30"
   ]
 }
